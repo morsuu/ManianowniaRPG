@@ -2221,6 +2221,11 @@ file = "mods/manianownia-ui-1.0.0.jar"
 hash = "6e35a35fde39f2ea0f6c8265491886fe8f96c900d95f7b4a30302dae0fb97b3f"
 
 [[files]]
+file = "mods/mc2discord.pw.toml"
+hash = "94d1a8a34e1e0b1d1e351224fc3175c8257758da39020496180b9e69116efae1"
+metafile = true
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "37692d1d56ae39f5c1cac0901b2b1c88a96e598238bdf9bb4ab6c4c7da951bf9"
 metafile = true

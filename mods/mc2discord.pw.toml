@@ -1,0 +1,8 @@
+name = "Mc2Discord"
+filename = "mc2discord-neoforge-1.21.1-4.4.2.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cfbcv7uF/versions/l3VLRovZ/mc2discord-neoforge-1.21.1-4.4.2.jar"
+hash-format = "sha512"
+hash = "a5958971d11fc6a306d7fdfcc2bfba0ae2343e02e1040d921d5fb2f7b04710c559ebb522e214455442f841ff0784a7f394b4efb95508e8015edd3f80c10d94fa"

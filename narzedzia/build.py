@@ -5,7 +5,7 @@ VER=open('narzedzia/wersja.txt').read().strip(); q=json.dumps
 os.makedirs('mods',exist_ok=True)
 for f in glob.glob('mods/*.pw.toml'): os.remove(f)
 for pid,v in json.load(open('narzedzia/lock.json')).items():
-    side='client' if v['server']=='unsupported' else 'both'
+    side=v.get('side') or ('client' if v['server']=='unsupported' else 'both')
     t=f'name = {q(v["title"],ensure_ascii=False)}\nfilename = {q(v["file"])}\nside = "{side}"\n\n[download]\nurl = {q(v["url"])}\nhash-format = "sha512"\nhash = "{v["sha"]}"\n'
     open(f'mods/{v["slug"]}.pw.toml','w',encoding='utf-8',newline='\n').write(t)
 PRES={'options.txt'}

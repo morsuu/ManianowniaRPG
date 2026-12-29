@@ -72,3 +72,7 @@
 
 ## 0.9.6
 - Logo (instalacja/logo.png) w statusie Discorda, server-icon z logo. Przy zmianie obrazka zmienic NAZWE pliku, bo Discord trzyma stary w pamieci.
+
+## 0.9.7: czat gra <-> Discord
+- mc2discord (side = "server" w lock.json, gracze go nie pobieraja). Ustawienia z tokenem istnieja TYLKO na serwerze w config/mc2discord.toml, NIGDY w repo (publiczne).
+- broadcast_commands bez tellraw, bo skrypty wysylaja nim prywatne komunikaty.
