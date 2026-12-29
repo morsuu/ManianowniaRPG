@@ -63,3 +63,6 @@
 ## 0.9.3: lista TAB i status na Discordzie
 - `ui/TabLista.java` + `server_scripts/tab.js`: dane co 2 s kanalem `manianownia` (klucz `t`), `client_scripts/karta.js` rozdziela. Bez danych przez 15 s wraca zwykla lista.
 - `ui/Discord.java`: IPC w osobnym watku, bez dodatkowego moda; Application ID w `config/manianownia-discord.properties` (pusty = wylaczone). Wylacznik w karcie postaci (Ustawienia).
+
+## 0.9.4
+- Wpisany Application ID statusu na Discordzie.
