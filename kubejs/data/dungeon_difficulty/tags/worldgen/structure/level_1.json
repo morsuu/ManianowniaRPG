@@ -1,6 +1,54 @@
 {
  "values": [
   {
+   "id": "structory:old_manor",
+   "required": false
+  },
+  {
+   "id": "structory:ruin_grassy",
+   "required": false
+  },
+  {
+   "id": "structory:jungle_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:swamp_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:northern_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:dense_forest_ruin",
+   "required": false
+  },
+  {
+   "id": "structory:taiga_ruin_surface",
+   "required": false
+  },
+  {
+   "id": "structory:taiga_ruin_underground",
+   "required": false
+  },
+  {
+   "id": "structory:graveyard",
+   "required": false
+  },
+  {
+   "id": "structory:abandoned_camp",
+   "required": false
+  },
+  {
+   "id": "aquamirae:pirate_shelter",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mushroom_village",
+   "required": false
+  },
+  {
    "id": "#bettermineshafts:better_mineshafts",
    "required": false
   },

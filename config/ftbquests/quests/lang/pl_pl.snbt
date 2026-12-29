@@ -35,7 +35,7 @@
 	"task.5062D6FC65D5EEC4.title": "Księga założona"
 	"quest.15DFD45A4F0E68A4.title": "Pierwszy czar"
 	"quest.15DFD45A4F0E68A4.quest_desc": [
-		"Otwórz ekwipunek i włóż księgę zaklęć do slotu na księgę. Weź do ręki broń swojej klasy: nad paskiem pojawią się umiejętności."
+		"Księgę zaklęć masz już założoną (slot na księgę w ekwipunku, możesz ją tam wymieniać). Weź do ręki broń swojej klasy, a obok paska pojawią się czary z ich klawiszami: czar broni i czar z księgi. Część czarów trzeba przytrzymać."
 		""
 		"Czary magów, paladynów i kapłanów zużywają runy, resztę robisz „z palca”."
 	]
@@ -58,7 +58,7 @@
 	"task.5FFA2193B24FC7ED.title": "Rozumiem"
 	"quest.36D2F9D680208F01.title": "Dokąd teraz?"
 	"quest.36D2F9D680208F01.quest_desc": [
-		"Oto Kompas Odkrywcy. Prawy klik otwiera listę wszystkich budowli: wpisujesz nazwę, a on pokazuje drogę. Każdy quest o miejscu podaje nazwę do wpisania."
+		"Oto Kompas Odkrywcy. Prawy klik otwiera listę wszystkich budowli: wpisujesz nazwę, a on pokazuje drogę. Każdy quest o miejscu podaje dokładną nazwę do wpisania."
 		""
 		"Do tego masz minimapę i mapę świata (M)."
 	]
@@ -97,7 +97,8 @@
 	"quest.39EAB67FB94E78BA.title": "Zardzewiały strażnik"
 	"quest.39EAB67FB94E78BA.quest_desc": [
 		"Głęboko pod ziemią stoi opancerzony kolos. Ciosy odbijają się od niego, więc daj mu uderzyć, a potem bij w ODSŁONIĘTE PLECY."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: wrought_chamber"
+		""
+		"Kompas Odkrywcy: wpisz „Komnata Strażnika”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -105,7 +106,8 @@
 	"quest.7C4DA032EA4215CE.title": "Nie budź go"
 	"quest.7C4DA032EA4215CE.quest_desc": [
 		"Frostmaw śpi w śniegu. Możesz ukraść mu lodowy kryształ albo go obudzić i wygrać uczciwie. Weź jedzenie i kogoś do towarzystwa."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostmaw_spawn"
+		""
+		"Kompas Odkrywcy: wpisz „Legowisko Frostmawa”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -113,7 +115,8 @@
 	"quest.3EBCBA1BBC8A4AAC.title": "Omszały kolos"
 	"quest.3EBCBA1BBC8A4AAC.quest_desc": [
 		"W świątyni w dżungli drzemie kolos porośnięty mchem."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mossy_temple"
+		""
+		"Kompas Odkrywcy: wpisz „Omszała Świątynia”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -121,25 +124,29 @@
 	"quest.56D583D9E6B51489.title": "Skor, pan śniegów"
 	"quest.56D583D9E6B51489.quest_desc": [
 		"Pierwszy prawdziwy boss kampanii. Kryjówka yeti leży na śnieżnych równinach. Trzymaj dystans, gdy skacze, i turlaj się W BOK."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: yeti_hideout"
+		""
+		"Kompas Odkrywcy: wpisz „Kryjówka Yeti”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"quest.560BFABFCA1D780E.title": "Gwiazda dusz"
 	"quest.560BFABFCA1D780E.quest_desc": [
-		"Nocny Licz karmi się duszami. Zabijaj nieumarłych, a co jakiś czas wypadnie Gwiazda dusz (Soul Star). Rzuć jedną jak oko Endera, a pokaże drogę do jego wieży."
+		"Nocny Licz karmi się duszami. Zabijaj zombie, szkielety i inne nieumarłe: mniej więcej co dwunasty zostawia Gwiazdę dusz."
+		""
+		"Potrzebujesz CZTERECH na ołtarze w jego wieży. Piątą możesz rzucić jak oko Endera, a poleci w stronę wieży."
 	]
 	"task.736A03DC6994828E.title": "Dotrzyj do wieży"
 	"quest.117AE881C30ABB4C.title": "Wieża Licza"
 	"quest.117AE881C30ABB4C.quest_desc": [
 		"Wieża stoi w zimnych krainach. Przygotuj się na dole: na szczycie nie będzie czasu."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: lich_tower"
+		""
+		"Kompas Odkrywcy: wpisz „Wieża Licza”"
 	]
 	"task.3671E90B56559EDB.title": "Pokonaj: Night Lich"
 	"reward.178FC49CDCAEA2DB.title": "Odblokuj podklasę"
 	"quest.323F98DB01676D14.title": "Koniec wiecznej nocy"
 	"quest.323F98DB01676D14.quest_desc": [
-		"Włóż Gwiazdy dusz w ołtarze na szczycie wieży. Licz teleportuje się, rzuca kometami i woła pomocników. Najpierw pomocnicy, potem on. Komety da się odbić ciosem."
+		"W wieży stoją CZTERY ołtarze ustawione w krzyż. Kliknij każdy Gwiazdą dusz, a Licz się pojawi. Gwiazdy na ekipę wystarczą jednej osoby. Licz teleportuje się, rzuca kometami i woła pomocników. Najpierw pomocnicy, potem on. Komety da się odbić ciosem."
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -154,7 +161,8 @@
 	"quest.512491AFF6261507.title": "Ptak słońca"
 	"quest.512491AFF6261507.quest_desc": [
 		"Umvuthi to nie zawsze wróg. Możesz z nim handlować (lubi złoto) i zdobyć błogosławieństwo słońca. Ale ma też świetną maskę."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: umvuthana_grove"
+		""
+		"Kompas Odkrywcy: wpisz „Gaj Umvuthana”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -162,7 +170,8 @@
 	"quest.3BC238047643266F.title": "Próba rzeźbiarza"
 	"quest.3BC238047643266F.quest_desc": [
 		"Mistrz geomancji mieszka na szczycie klasztoru w górach. Daj mu Bluff Rod (z kamiennych Bluffów), żeby zacząć próbę, albo go pokonaj."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: monastery (mowziesmobs)"
+		""
+		"Kompas Odkrywcy: wpisz „Górski Klasztor”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -186,7 +195,8 @@
 	"quest.77B1E5A8C1D5B769.title": "Sirok, czerw pustyni"
 	"quest.77B1E5A8C1D5B769.quest_desc": [
 		"Gniazdo jest na pustyni. Patrz na piasek: gdy się rusza, uciekaj w bok. Bij, kiedy głowa jest na wierzchu."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sandworm_nest"
+		""
+		"Kompas Odkrywcy: wpisz „Gniazdo Czerwia”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -194,14 +204,16 @@
 	"quest.19938CD259734B2B.title": "Nerakyss, Kraken"
 	"quest.19938CD259734B2B.quest_desc": [
 		"Statek-widmo dryfuje na głębokim oceanie. Walczycie na pokładzie: używajcie armat i odcinajcie macki."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: kraken_ship"
+		""
+		"Kompas Odkrywcy: wpisz „Statek Krakena”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"quest.3FD6841746AFD710.title": "Lodowy labirynt"
 	"quest.3FD6841746AFD710.quest_desc": [
 		"Głęboki zamarznięty ocean to cmentarzysko statków. Na pirackich statkach leży Róg z muszli (Shell Horn). Ubierz coś na oddychanie pod wodą."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: pirate_ship"
+		""
+		"Kompas Odkrywcy: wpisz „Statek Piratów”"
 	]
 	"task.7F1CC3909708A7A5.title": "Pokonaj: Kapitan Cornelia"
 	"quest.5F7F654575918A03.title": "Duch kapitan Cornelii"
@@ -221,7 +233,8 @@
 	"quest.31BB53430005F1FC.title": "Kwiat pustki"
 	"quest.31BB53430005F1FC.quest_desc": [
 		"Zrób Void Lily (konwalia + odłamek ametystu) i patrz, dokąd lecą pyłki. Kwiat rośnie na samym dnie jaskiń. Niszcz pąki, bo go leczą."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: void_blossom"
+		""
+		"Kompas Odkrywcy: wpisz „Kwiat Pustki”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -229,7 +242,8 @@
 	"quest.7560EB0554D2D993.title": "Wydmowy wartownik"
 	"quest.7560EB0554D2D993.quest_desc": [
 		"Starożytna machina wojenna pilnuje zrujnowanej piramidy."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_pyramid"
+		""
+		"Kompas Odkrywcy: wpisz „Zrujnowana Piramida”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -237,7 +251,8 @@
 	"quest.52F1E9D7A4A49EC1.title": "Najzimniejszy golem"
 	"quest.52F1E9D7A4A49EC1.quest_desc": [
 		"Świątynia w śniegach, a w środku golem, który zamraża na kość."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostbitten_temple"
+		""
+		"Kompas Odkrywcy: wpisz „Zamarznięta Świątynia”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -245,7 +260,8 @@
 	"quest.527C4ADD111D96BF.title": "Jednoręki strażnik"
 	"quest.527C4ADD111D96BF.quest_desc": [
 		"Naciekowa twierdza kryje się w ciemnych lasach i tajdze."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_stronghold"
+		""
+		"Kompas Odkrywcy: wpisz „Naciekowa Twierdza”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -253,7 +269,8 @@
 	"quest.1251E070F23174E6.title": "Przeklęta piramida"
 	"quest.1251E070F23174E6.quest_desc": [
 		"Największa budowla pustyni. W środku pułapki, Kobolediator i Wadjet. Pędzlem wykop z podejrzanego piasku Naszyjnik pustyni."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: cursed_pyramid"
+		""
+		"Kompas Odkrywcy: wpisz „Przeklęta Piramida”"
 	]
 	"task.32D01CD7A1528F9C.title": "Pokonaj: Ancient Remnant"
 	"quest.327F9C73A43704A0.title": "Śmierć znajdzie sposób"
@@ -279,7 +296,8 @@
 	"quest.5F4F203D593B7B44.title": "Helvar, rycerz podziemi"
 	"quest.5F4F203D593B7B44.quest_desc": [
 		"Arena w Netherze, w środku rycerz, który nie odpuszcza. Uczcie się jego kombinacji: po trzecim ciosie jest okienko."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: underworld_arena"
+		""
+		"Kompas Odkrywcy: wpisz „Arena Podziemi”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -287,7 +305,8 @@
 	"quest.7905BDE0221D6862.title": "Ashlord, smok piekieł"
 	"quest.7905BDE0221D6862.quest_desc": [
 		"Smocza wieża stoi na POWIERZCHNI, wśród równin, dżungli i bagien. Łucznicy i magowie robią tu robotę, reszta bije, gdy ląduje."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: dragon_tower"
+		""
+		"Kompas Odkrywcy: wpisz „Smocza Wieża”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -295,7 +314,8 @@
 	"quest.757C4323DAC51DBB.title": "Kuźnia dusz"
 	"quest.757C4323DAC51DBB.quest_desc": [
 		"Netherytowa Potworność to żywa machina wojenna w Soul Black Smith. Ma mnóstwo zdrowia, więc zabierzcie jedzenie i cierpliwość."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_black_smith"
+		""
+		"Kompas Odkrywcy: wpisz „Kuźnia Dusz”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -303,7 +323,8 @@
 	"quest.5A0F79FABE878EC4.title": "Płonące popioły"
 	"quest.5A0F79FABE878EC4.quest_desc": [
 		"Ignis śpi w Burning Arena. Pokonaj Ignited Revenanta, a z jego łupów zrób Płonące popioły (recepturę pokaże EMI)."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: burning_arena"
+		""
+		"Kompas Odkrywcy: wpisz „Płonąca Arena”"
 	]
 	"task.1AB13E41D74E8ED5.title": "Pokonaj: Ignis"
 	"quest.35B3689B6535CCA6.title": "Ignis"
@@ -316,7 +337,8 @@
 	"quest.38AD6F2063B021C0.title": "Piekielna rękawica"
 	"quest.38AD6F2063B021C0.quest_desc": [
 		"Wielka latająca pięść z okiem. Celuj w OKO, gdy dłoń jest otwarta. Zniszcz pieczęć w środku areny, żeby ją zbudzić."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gauntlet_arena"
+		""
+		"Kompas Odkrywcy: wpisz „Arena Rękawicy”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -324,7 +346,8 @@
 	"quest.3A884E75457B8823.title": "Zwiastun"
 	"quest.3A884E75457B8823.quest_desc": [
 		"Pod ziemią, na powierzchniowym świecie, stoi Pradawna Fabryka. Zwiastuna budzi gwiazda Netheru."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_factory"
+		""
+		"Kompas Odkrywcy: wpisz „Pradawna Fabryka”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -339,7 +362,8 @@
 	"quest.575EF4340E07214F.title": "Opętany paladyn"
 	"quest.575EF4340E07214F.quest_desc": [
 		"Upadłe Królestwo stoi w lasach na powierzchni. Najpierw rycerze, potem ich pan."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: collapsed_kingdom"
+		""
+		"Kompas Odkrywcy: wpisz „Upadłe Królestwo”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -347,7 +371,8 @@
 	"quest.70AA7BC47BB1E7C1.title": "Pożeracz lawy"
 	"quest.70AA7BC47BB1E7C1.quest_desc": [
 		"Bestia z lawy na pustkowiach Netheru."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: lava_eater_spawn"
+		""
+		"Kompas Odkrywcy: wpisz „Leże Pożeracza Lawy”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -355,7 +380,8 @@
 	"quest.19A782C504BE9211.title": "Pradawny szkielet"
 	"quest.19A782C504BE9211.quest_desc": [
 		"W dolinie dusz leży gniazdo czegoś, co wymarło, ale nie do końca."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: skeletosaurus_nest"
+		""
+		"Kompas Odkrywcy: wpisz „Gniazdo Szkieletozaura”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -363,7 +389,8 @@
 	"quest.7A9530B178B7C40D.title": "Pożeracz dusz"
 	"quest.7A9530B178B7C40D.quest_desc": [
 		"Ruiny fortecy dusz."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_fortress_remains"
+		""
+		"Kompas Odkrywcy: wpisz „Ruiny Fortecy Dusz”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -371,7 +398,8 @@
 	"quest.3D618E8509934C9B.title": "Spaczony grzyb"
 	"quest.3D618E8509934C9B.quest_desc": [
 		"Mieszka w spaczonym lesie i lubi się teleportować."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: warped_fungussus_nest"
+		""
+		"Kompas Odkrywcy: wpisz „Gniazdo Spaczonego Grzyba”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -398,7 +426,8 @@
 	"quest.3EAB06C818584083.title": "Brązowy loch"
 	"quest.3EAB06C818584083.quest_desc": [
 		"Slider to wielki kamienny blok, na który działa tylko KILOF. Stój przy ścianie i schodź mu z drogi."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: bronze_dungeon"
+		""
+		"Kompas Odkrywcy: wpisz „Brązowy Loch”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -406,7 +435,8 @@
 	"quest.7C2701039AD60032.title": "Srebrny loch"
 	"quest.7C2701039AD60032.quest_desc": [
 		"W świątyni na chmurach pojedynkuj się z Walkiriami (prawy klik zaczyna walkę). Za 10 medali Królowa przyjmie wyzwanie."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: silver_dungeon"
+		""
+		"Kompas Odkrywcy: wpisz „Srebrny Loch”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -415,7 +445,8 @@
 	"quest.51C600C641B1C556.title": "Duch słońca"
 	"quest.51C600C641B1C556.quest_desc": [
 		"Złoty loch to wulkaniczna kula. Duch słońca jest odporny na broń: ODBIJAJ w niego lodowe kryształy, uderzając je."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gold_dungeon"
+		""
+		"Kompas Odkrywcy: wpisz „Złoty Loch”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -428,7 +459,8 @@
 	"quest.11191B266E917DF5.title": "Bogowie burzy"
 	"quest.11191B266E917DF5.quest_desc": [
 		"Świątynia w chmurach wisi nad szczytami gór w zwykłym świecie."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: cloudy_temple"
+		""
+		"Kompas Odkrywcy: wpisz „Świątynia w Chmurach”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -436,7 +468,8 @@
 	"quest.54A51EDC6F120D2D.title": "Klątwa Maledictusa"
 	"quest.54A51EDC6F120D2D.quest_desc": [
 		"Lodowe więzienie na śnieżnych równinach. Draugry, a na końcu ich przeklęty pan. Cursium daje świetną zbroję."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frosted_prison"
+		""
+		"Kompas Odkrywcy: wpisz „Lodowe Więzienie”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -444,7 +477,8 @@
 	"quest.3B4B683D33CD55C7.title": "Cesarzowa burz"
 	"quest.3B4B683D33CD55C7.quest_desc": [
 		"Akropol nad ciepłym oceanem. Scylla walczy piorunami i wodą."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: acropolis"
+		""
+		"Kompas Odkrywcy: wpisz „Akropol”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -460,7 +494,8 @@
 	"quest.130998F954384A58.title": "Twierdza"
 	"quest.130998F954384A58.quest_desc": [
 		"Rzucaj oczy, znajdź twierdzę i portal. Twierdze są tu większe niż w zwykłej grze, a skrzynie sowite."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: stronghold"
+		""
+		"Kompas Odkrywcy: wpisz „Twierdza”"
 	]
 	"task.5E5F0D4C311B9EA0.title": "Pokonaj: Smok Kresu"
 	"quest.79B1964A38E38AA0.title": "Smok Kresu"
@@ -473,7 +508,8 @@
 	"quest.1CFF2DB99E158BFF.title": "Zrujnowana cytadela"
 	"quest.1CFF2DB99E158BFF.quest_desc": [
 		"Strażnik Kresu siedzi w podziemiach cytadeli. Uważaj na pułapki teleportujące i kopnięcia w górę."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_citadel"
+		""
+		"Kompas Odkrywcy: wpisz „Zrujnowana Cytadela”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -481,7 +517,8 @@
 	"quest.5A8FC2B1B3417CE5.title": "Obsydilit"
 	"quest.5A8FC2B1B3417CE5.quest_desc": [
 		"Na zewnętrznych wyspach stoi arena z ramami portalu. Włóż w nie oczy Endera, a monolit się obudzi. Każdy kolor to inny atak, obserwuj ziemię."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: obsidilith_arena"
+		""
+		"Kompas Odkrywcy: wpisz „Arena Obsydilitu”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -489,7 +526,8 @@
 	"quest.75B77F1E34990B4B.title": "Lewiatan"
 	"quest.75B77F1E34990B4B.quest_desc": [
 		"Ostatni strażnik śpi w Zatopionym Mieście. Zrób Ofiarę otchłani i połóż ją na Ołtarzu Otchłani. Walka toczy się POD WODĄ: oddychanie i pływanie to podstawa."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sunken_city"
+		""
+		"Kompas Odkrywcy: wpisz „Zatopione Miasto”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -504,7 +542,8 @@
 	"quest.57F068F788B61772.title": "Skrzynka z zębami"
 	"quest.57F068F788B61772.quest_desc": [
 		"Wieża shulkerów, w której nie działa grawitacja."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: shulker_tower"
+		""
+		"Kompas Odkrywcy: wpisz „Wieża Shulkerów”"
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
@@ -512,7 +551,8 @@
 	"quest.338F4FA8BED4D578.title": "Niszczyciel"
 	"quest.338F4FA8BED4D578.quest_desc": [
 		"Najtrudniejszy boss Kresu, na stacji kosmicznej. Bez dobrego sprzętu nawet nie podchodź."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: space_station"
+		""
+		"Kompas Odkrywcy: wpisz „Stacja Kosmiczna”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
@@ -658,7 +698,8 @@
 	"quest.52A29E1DD1608201.title": "Medalion wiedźmina"
 	"quest.52A29E1DD1608201.quest_desc": [
 		"Medaliony szkół (Wilk, Kot, Niedźwiedź, Gryf) dają mocną technikę. Diagramy i relikty leżą w wiedźmińskich grobach i kryjówkach."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: witcher_grave_cave albo wolven_witcher_hideout"
+		""
+		"Kompas Odkrywcy: wpisz „Grób Wiedźmina” albo „Kryjówka Szkoły Wilka”"
 	]
 	"quest.1F46C0EF3E4D145A.title": "Mistrzowska księga"
 	"quest.1F46C0EF3E4D145A.quest_desc": [
@@ -916,109 +957,127 @@
 	"quest.72F7EA55FEC3D48B.title": "Tawerna"
 	"quest.72F7EA55FEC3D48B.quest_desc": [
 		"Poziom 1. Można odpocząć i podsłuchać plotki."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: tavern"
+		""
+		"Kompas Odkrywcy: wpisz „Tawerna”"
 	]
 	"task.1EEBBF378BB7F490.title": "Znajdź: Wieża strażnicza"
 	"quest.14224795FFEB56B8.title": "Wieża strażnicza"
 	"quest.14224795FFEB56B8.quest_desc": [
 		"Poziom 1. Świetny widok, kiepskie sąsiedztwo."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: firewatch_tower_forest"
+		""
+		"Kompas Odkrywcy: wpisz „Leśna Wieża Strażnicza”"
 	]
 	"task.34830D1323652ECA.title": "Znajdź: Wioska bandytów"
 	"quest.17D8A8CA90298AF6.title": "Wioska bandytów"
 	"quest.17D8A8CA90298AF6.quest_desc": [
 		"Poziom 1. Zajęli wioskę. Oddajcie ją albo zabierzcie dla siebie."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: bandit_village"
+		""
+		"Kompas Odkrywcy: wpisz „Wioska Bandytów”"
 	]
 	"task.32C05A0CE50A7A49.title": "Znajdź: Stary dwór"
 	"quest.14E5873DD194E727.title": "Stary dwór"
 	"quest.14E5873DD194E727.quest_desc": [
 		"Poziom 1. Opuszczony. Chyba."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: old_manor"
+		""
+		"Kompas Odkrywcy: wpisz „Stary Dwór”"
 	]
 	"task.59813C04422F5930.title": "Znajdź: Fort złoczyńców"
 	"quest.11350B264934BC2E.title": "Fort złoczyńców"
 	"quest.11350B264934BC2E.quest_desc": [
 		"Poziom 2. Regularna baza z załogą. Wejdźcie razem."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: illager_fort"
+		""
+		"Kompas Odkrywcy: wpisz „Fort Złoczyńców”"
 	]
 	"task.17CAB259429064D7.title": "Znajdź: Grzybowe kopalnie"
 	"quest.5CF0E94DBE119D2A.title": "Grzybowe kopalnie"
 	"quest.5CF0E94DBE119D2A.quest_desc": [
 		"Poziom 2. Kopalnia zarosła i ożyła."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mushroom_mines"
+		""
+		"Kompas Odkrywcy: wpisz „Grzybowe Kopalnie”"
 	]
 	"task.556B8C61B0BAE64B.title": "Znajdź: Wieża maga"
 	"quest.73F22A7D2D45C247.title": "Wieża maga"
 	"quest.73F22A7D2D45C247.quest_desc": [
 		"Poziom 2. Mag zostawił po sobie skarby i pułapki."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mage_tower"
+		""
+		"Kompas Odkrywcy: wpisz „Wieża Maga”"
 	]
 	"task.11966680E0FA0C81.title": "Znajdź: Pełzająca krypta"
 	"quest.13E0BB8DFF501F0D.title": "Pełzająca krypta"
 	"quest.13E0BB8DFF501F0D.quest_desc": [
 		"Poziom 2. Ciasno, ciemno i coś chrobocze."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: creeping_crypt"
+		""
+		"Kompas Odkrywcy: wpisz „Pełzająca Krypta”"
 	]
 	"task.5E7709EB4840B5D2.title": "Znajdź: Zamek Kayry"
 	"quest.762C1270015DAD50.title": "Zamek Kayry"
 	"quest.762C1270015DAD50.quest_desc": [
 		"Poziom 3. Jedna z największych twierdz świata. Dajcie sobie wieczór."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: keep_kayra"
+		""
+		"Kompas Odkrywcy: wpisz „Zamek Kayry”"
 	]
-	"task.5910AE7D387473C1.title": "Znajdź: Pałac Shiraz"
-	"quest.12089C63413BDC64.title": "Pałac Shiraz"
+	"task.5910AE7D387473C1.title": "Znajdź: Cierniowe Wieże"
+	"quest.12089C63413BDC64.title": "Cierniowe Wieże"
 	"quest.12089C63413BDC64.quest_desc": [
-		"Poziom 3. Pustynny pałac pełen złota i strażników."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: shiraz_palace"
+		"Poziom 3. Wieże oplecione cierniami. Na szczycie ktoś jeszcze czuwa."
+		""
+		"Kompas Odkrywcy: wpisz „Cierniowe Wieże”"
 	]
-	"task.36791CE94BED8201.title": "Znajdź: Azyl plagi"
-	"quest.197E56CC7E674B07.title": "Azyl plagi"
+	"task.36791CE94BED8201.title": "Znajdź: Zarobaczona Świątynia"
+	"quest.197E56CC7E674B07.title": "Zarobaczona Świątynia"
 	"quest.197E56CC7E674B07.quest_desc": [
-		"Poziom 3. Pacjenci nadal tam są."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: plague_asylum"
+		"Poziom 3. Dżungla ją pochłonęła, a pająki zrobiły sobie dom."
+		""
+		"Kompas Odkrywcy: wpisz „Zarobaczona Świątynia”"
 	]
 	"task.7A30208B14FC4FD3.title": "Znajdź: Koloseum"
 	"quest.361F34527096FA01.title": "Koloseum"
 	"quest.361F34527096FA01.quest_desc": [
 		"Poziom 3. Arena czeka na pojedynek."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: coliseum"
+		""
+		"Kompas Odkrywcy: wpisz „Koloseum”"
 	]
 	"task.36B4CC044960FC99.title": "Znajdź: Posiadłość złoczyńców"
 	"quest.5B1820F628374BCB.title": "Posiadłość złoczyńców"
 	"quest.5B1820F628374BCB.quest_desc": [
 		"Poziom 3. Bogaci, źli i dobrze uzbrojeni."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: illager_manor"
+		""
+		"Kompas Odkrywcy: wpisz „Posiadłość Złoczyńców”"
 	]
 	"task.77EDCB854CDFC515.title": "Znajdź: Starożytne miasto"
 	"quest.1BD7793FD9A7E554.title": "Starożytne miasto"
 	"quest.1BD7793FD9A7E554.quest_desc": [
 		"Poziom 3. Ani mru-mru. Strażnik słyszy wszystko."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_city"
+		""
+		"Kompas Odkrywcy: wpisz „Starożytne Miasto”"
 	]
 	"task.3388F0A440F992EE.title": "Znajdź: Niebiański wyzywający"
 	"quest.729FECCEB97AB88B.title": "Niebiański wyzywający"
 	"quest.729FECCEB97AB88B.quest_desc": [
 		"Poziom 4-6. Latający statek nad waszymi głowami."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: heavenly_challenger"
+		""
+		"Kompas Odkrywcy: wpisz „Niebiański Wyzywający”"
 	]
 	"task.59FE281E3D4DF9DA.title": "Znajdź: Forteca Netheru"
 	"quest.72CB6CE7AC2DD286.title": "Forteca Netheru"
 	"quest.72CB6CE7AC2DD286.quest_desc": [
 		"Poziom 4-6. Piekielna twierdza z najlepszym lootem aktu III."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: nether_keep"
+		""
+		"Kompas Odkrywcy: wpisz „Forteca Netheru”"
 	]
 	"task.553AEAD7A0A03C94.title": "Znajdź: Donżon piglinów"
 	"quest.571ABAA8E28E826A.title": "Donżon piglinów"
 	"quest.571ABAA8E28E826A.quest_desc": [
 		"Poziom 4-6. Złoto nie pomoże, topór już tak."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: piglin_donjon"
+		""
+		"Kompas Odkrywcy: wpisz „Donżon Piglinów”"
 	]
 	"task.54D337D1075D3084.title": "Znajdź: Zamek Kresu"
 	"quest.5BF41F710E88BA1D.title": "Zamek Kresu"
 	"quest.5BF41F710E88BA1D.quest_desc": [
 		"Poziom 4-6. Ostatni przystanek dla odkrywców."
-		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: end_castle"
+		""
+		"Kompas Odkrywcy: wpisz „Zamek Kresu”"
 	]
 	"chapter.1352F9D8083162D0.title": "Bestiariusz"
 	"chapter.1352F9D8083162D0.chapter_subtitle": [

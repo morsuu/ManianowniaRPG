@@ -1,0 +1,18 @@
+"""Polskie nazwy budowli: te same w Kompasie Odkrywcy (tlumaczenia structure.*) i w questach."""
+import json,os
+N={'cataclysm:acropolis':'Akropol','cataclysm:ancient_factory':'Pradawna Fabryka','cataclysm:burning_arena':'Płonąca Arena','cataclysm:cursed_pyramid':'Przeklęta Piramida','cataclysm:frosted_prison':'Lodowe Więzienie','cataclysm:ruined_citadel':'Zrujnowana Cytadela','cataclysm:soul_black_smith':'Kuźnia Dusz','cataclysm:sunken_city':'Zatopione Miasto',
+'legendary_monsters:ancient_stronghold':'Naciekowa Twierdza','legendary_monsters:cloudy_temple':'Świątynia w Chmurach','legendary_monsters:collapsed_kingdom':'Upadłe Królestwo','legendary_monsters:frostbitten_temple':'Zamarznięta Świątynia','legendary_monsters:lava_eater_spawn':'Leże Pożeracza Lawy','legendary_monsters:mossy_temple':'Omszała Świątynia','legendary_monsters:ruined_pyramid':'Zrujnowana Piramida','legendary_monsters:shulker_tower':'Wieża Shulkerów','legendary_monsters:skeletosaurus_nest':'Gniazdo Szkieletozaura','legendary_monsters:soul_fortress_remains':'Ruiny Fortecy Dusz','legendary_monsters:space_station':'Stacja Kosmiczna','legendary_monsters:warped_fungussus_nest':'Gniazdo Spaczonego Grzyba',
+'aether:bronze_dungeon':'Brązowy Loch','aether:silver_dungeon':'Srebrny Loch','aether:gold_dungeon':'Złoty Loch',
+'block_factorys_bosses:dragon_tower':'Smocza Wieża','block_factorys_bosses:kraken_ship':'Statek Krakena','block_factorys_bosses:sandworm_nest':'Gniazdo Czerwia','block_factorys_bosses:underworld_arena':'Arena Podziemi','block_factorys_bosses:yeti_hideout':'Kryjówka Yeti',
+'mowziesmobs:frostmaw_spawn':'Legowisko Frostmawa','mowziesmobs:monastery':'Górski Klasztor','mowziesmobs:umvuthana_grove':'Gaj Umvuthana','mowziesmobs:wrought_chamber':'Komnata Strażnika',
+'bosses_of_mass_destruction:gauntlet_arena':'Arena Rękawicy','bosses_of_mass_destruction:lich_tower':'Wieża Licza','bosses_of_mass_destruction:obsidilith_arena':'Arena Obsydilitu','bosses_of_mass_destruction:void_blossom':'Kwiat Pustki',
+'aquamirae:pirate_ship':'Statek Piratów','betterstrongholds:stronghold':'Twierdza','witcher_rpg:witcher_grave_cave':'Grób Wiedźmina','witcher_rpg:wolven_witcher_hideout':'Kryjówka Szkoły Wilka',
+'explorify:tavern':'Tawerna','nova_structures:firewatch_tower_forest':'Leśna Wieża Strażnicza','dungeons_arise:bandit_village':'Wioska Bandytów','structory:old_manor':'Stary Dwór','dungeons_arise:illager_fort':'Fort Złoczyńców','dungeons_arise:mushroom_mines':'Grzybowe Kopalnie','terralith:mage_tower':'Wieża Maga','nova_structures:creeping_crypt':'Pełzająca Krypta','dungeons_arise:keep_kayra':'Zamek Kayry','dungeons_arise:shiraz_palace':'Pałac Shiraz','dungeons_arise:plague_asylum':'Azyl Plagi','dungeons_arise:thornborn_towers':'Cierniowe Wieże','dungeons_arise:foundry':'Odlewnia','dungeons_arise:aviary':'Ptaszarnia','dungeons_arise:infested_temple':'Zarobaczona Świątynia','dungeons_arise:coliseum':'Koloseum','nova_structures:illager_manor':'Posiadłość Złoczyńców','minecraft:ancient_city':'Starożytne Miasto','dungeons_arise:heavenly_challenger':'Niebiański Wyzywający','nova_structures:nether_keep':'Forteca Netheru','nova_structures:piglin_donjon':'Donżon Piglinów','nova_structures:end_castle':'Zamek Kresu'}
+assert len(set(N.values()))==len(N)
+KR={k.split(':')[1]:v for k,v in N.items()}
+def zapisz():
+    d={'structure.'+k.replace(':','.').replace('/','.'):v for k,v in N.items()}
+    for l in('pl_pl','en_us'): os.makedirs('kubejs/assets/manianownia/lang',exist_ok=True); json.dump(d,open(f'kubejs/assets/manianownia/lang/{l}.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+class Komp(str):
+    def __add__(s,x): return str(s)+' albo '.join('„'+KR[y.split(' ')[0]]+'”' for y in x.split(' albo '))
+KOMP=Komp('\n\nKompas Odkrywcy: wpisz ')

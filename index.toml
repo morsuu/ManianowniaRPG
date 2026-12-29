@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/accessories.json5"
+hash = "f923c3837cbfb165f8387188ce70254fa2238551521b3c10723cd1bb45c013a9"
+
+[[files]]
 file = "config/block_factorys_bosses-client.toml"
 hash = "62fec4a03a61e3aeca95a57c1cf95b75839a858eb0a7415ab224a3777d1923fc"
 
@@ -10,11 +14,43 @@ hash = "770b805894a648e970f2c1a1818e7f5f6792d9cecf513cc6e75fd15a968dd34e"
 
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
-hash = "476ca4778abcb5c73e09129f17e3a922b8a525c8b148c51069cfc47388aacad6"
+hash = "1267c820a01452d20e38018f10248a62740ab70f961e518720976a9cd11b8d9a"
 
 [[files]]
 file = "config/cataclysm-common.toml"
 hash = "ff38f738149b03272af1c31fa049e3386633cd4a67a508550f5956005e27ec10"
+
+[[files]]
+file = "config/cristellib/block_factorys_bosses/structure_placement_config.json5"
+hash = "b4472d8adbf174879cf919b19566f3d14bb5a405031ed088a68d304129f4f7c5"
+
+[[files]]
+file = "config/cristellib/bosses_of_mass_destruction/structure_placement_config.json5"
+hash = "98eb8beac90674ced696179b92dbd02be7625020837d2b3ad05c5471a7396bff"
+
+[[files]]
+file = "config/cristellib/cataclysm/structure_placement_config.json5"
+hash = "e7c7b215862a4ebf1440e5fbfae39c3e9a1966c78a3d8e76642a0fef61252e12"
+
+[[files]]
+file = "config/cristellib/dungeons_arise/structure_placement_config.json5"
+hash = "71f9d19dc326d6565ae9d85fcccb6594ee7ba63223c74c7bb8524fd004a70869"
+
+[[files]]
+file = "config/cristellib/legendary_monsters/structure_placement_config.json5"
+hash = "31b014ebf01a1b5e681fea141ebc72dfe62d5e9e8f6c34a3b7eea1dc214374fd"
+
+[[files]]
+file = "config/cristellib/mowziesmobs/structure_placement_config.json5"
+hash = "0aae90fccdf41089c54af4a175e8af70b4e33adcffdfad4c40d6dfda6bc84f00"
+
+[[files]]
+file = "config/cristellib/mr_dungeons_andtaverns/structure_placement_config.json5"
+hash = "a412bbb13619e697bb12f607c1ebbdaa486db2b385387f2ac4e85fd0e76d318d"
+
+[[files]]
+file = "config/cristellib/terralith/structure_placement_config.json5"
+hash = "f4ae25b358342156894aa5ebbd40e677527682fac306d473d2979998a4cd4302"
 
 [[files]]
 file = "config/cumulus_menus-client.toml"
@@ -25,12 +61,16 @@ file = "config/dungeon_difficulty/difficulty_v2.json"
 hash = "72dda58aeaa1a3503bae8f06bf458c96afce4a85c2cc5cabd77c414e10f5ddaf"
 
 [[files]]
+file = "config/explorerscompass-client.toml"
+hash = "6a389c4dc0cca4e92b8ffda02b7f0adff992be67ea03c756db629fe7294e9dcb"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "51ed327f1317b4ca2482d86e1096c4803fff8eb6718a2b535e2fc88f8b516b63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt1.snbt"
-hash = "a67c412f20e2dba3014e57f9dde89effd7b02ddf456dc87e2034ad6fa7ff581f"
+hash = "2537b63851f194375c2dfe804a6f173c8f888d608fd045305e9b4fd636c186d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt2.snbt"
@@ -74,7 +114,7 @@ hash = "178a0409fca699320bf3826983f6b50011b75b84d421bb11af5e32a3976b7a86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/odkrywca.snbt"
-hash = "0f6463d30fb32407d74b84372c90035ca519d378daead9808939b0f3d71194da"
+hash = "06e9d44a9d380d2d2f2581aee5de5c47b62abb39f3607bc271fe9f31e1ce9518"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poczatek.snbt"
@@ -94,11 +134,11 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8be7802ddaacdd1928168036119549f65e9c14666fcb654094cc78ed4f5b9f55"
+hash = "d47e6b02da514478be60a1bbc57dca3c97a3338cbf3b1dba9bec0c4d2bb4f2d4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "8be7802ddaacdd1928168036119549f65e9c14666fcb654094cc78ed4f5b9f55"
+hash = "d47e6b02da514478be60a1bbc57dca3c97a3338cbf3b1dba9bec0c4d2bb4f2d4"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
@@ -1097,6 +1137,14 @@ file = "kubejs/assets/kubejs/textures/item/ui_pusty.png"
 hash = "7074f74f39a8ad752db14a876089e9867d92b2425c37a6d44a74660f900a877d"
 
 [[files]]
+file = "kubejs/assets/manianownia/lang/en_us.json"
+hash = "cee06aa427eb83b043c3cdf735354531586560260878f7ac7e0e3f2f3bd57b27"
+
+[[files]]
+file = "kubejs/assets/manianownia/lang/pl_pl.json"
+hash = "cee06aa427eb83b043c3cdf735354531586560260878f7ac7e0e3f2f3bd57b27"
+
+[[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "1d41c93e60fbf50554e7d457399e3589174be2d7f4fe09ffcb26199c47043587"
 
@@ -1461,16 +1509,40 @@ file = "kubejs/client_scripts/ukryj.js"
 hash = "c7fa653a1185bedb412604b0641c6a14fc13dd8aef7258e51f6a1969761278fc"
 
 [[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/sandworm_nest.json"
+hash = "f902667191f3770e17381faf4c8f42f2b871d804260ed9c1feb698d5ded061be"
+
+[[files]]
+file = "kubejs/data/block_factorys_bosses/tags/worldgen/biome/yeti_hideout.json"
+hash = "21929afccf3464c05b6b90165da23bf839cf94f9e2b1ed5f57a48a107b572aa4"
+
+[[files]]
+file = "kubejs/data/bosses_of_mass_destruction/tags/worldgen/biome/has_structure/lich_tower.json"
+hash = "9b40cf3974218b83b2714b135ecaee4b7a10441dc506e0548f7dfe0052a774fb"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/acropolis_biomes.json"
+hash = "f2796c783a02e98ad4b5d41c7b5b5b1ef27fbc4dd85f6e4f19af8bbe064cc4b9"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
+hash = "f902667191f3770e17381faf4c8f42f2b871d804260ed9c1feb698d5ded061be"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/frosted_prison_biomes.json"
+hash = "21929afccf3464c05b6b90165da23bf839cf94f9e2b1ed5f57a48a107b572aa4"
+
+[[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_1.json"
-hash = "c0539822140d3575c62c1d8fa9e9e5f0b79a13f4d4beec15af4982a0368c2edb"
+hash = "08a5136633d9f3856b862d675bc1f820ec2a4e18456e6aa468fe186e48447363"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_2.json"
-hash = "b047ca8463981ad90aef5f5d22f256cb6e20fc9c25417dff28cdb4219aa0a91f"
+hash = "a5504695f8fbd0860f30a2f07a5582657ad93807fae3427c9fb70e4aea373f0a"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_3.json"
-hash = "b62b57db4516412c1e6963bc06d4fd801a58fa90784e72ad35d6b4cca18fb6c5"
+hash = "54ed78fb1e0a7ec5d8804ef0f8d53d05aa14ad522acaf38eff5b1c2d93ac4b89"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_4.json"
@@ -1483,6 +1555,26 @@ hash = "028a0d997de5dc0b3811c24eebb5d1a6de4408a1d28be9e6b26f1bae8717457a"
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_6.json"
 hash = "ae578b462d39f4f4ae36b2be6ce997d25bc36fc957dd6587aa58a768f339e52f"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ancient_stronghold_biomes.json"
+hash = "bc1cefb65f753879fc2fe901f107688303c128cf6973e53c5aaeb6e4c877e439"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/cloudy_temple_biomes.json"
+hash = "95d901fc67a3653cd26ac16ce529fef4fbf977fd5f1558067fd73759c4f17b93"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/frostbitten_temple_biomes.json"
+hash = "21929afccf3464c05b6b90165da23bf839cf94f9e2b1ed5f57a48a107b572aa4"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/mossy_temple_biomes.json"
+hash = "b4c50a4f7f6f177f5e5db719f236b2cb3ddf928d6d48087729a34666f2cd9e20"
+
+[[files]]
+file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ruined_pyramid_biomes.json"
+hash = "f902667191f3770e17381faf4c8f42f2b871d804260ed9c1feb698d5ded061be"
 
 [[files]]
 file = "kubejs/data/manianownia/tags/entity_type/bossowie.json"
@@ -1502,7 +1594,7 @@ hash = "39ef7de6777134e99b310c06d4d0619063dde2a81abbdfb5e95d69b9ba81f056"
 
 [[files]]
 file = "kubejs/server_scripts/bossowie.js"
-hash = "5d216630e22698f337cd963d8d7d003729c38bff2281750471953fecd527247d"
+hash = "48ff0a02e106ea7f5a3a27be09d1ca3890244de4e634c4aeca03efde03d3c748"
 
 [[files]]
 file = "kubejs/server_scripts/dom.js"
@@ -1510,7 +1602,7 @@ hash = "f74a3b7d8fc3e6e176045df8cfda1b1bd86731ed992bc30ea8da809eb01468d0"
 
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
-hash = "cb5b61a2b83f1b266c4cd7c8ad80e0dcf3344ffca1c0d7b3f6ee27acb0c57e5d"
+hash = "1631c8c7d2837b09b9791481be4451298b5521bf8b6dd2827c21efce151fefa3"
 
 [[files]]
 file = "kubejs/server_scripts/okna.js"

@@ -87,7 +87,7 @@ const lupMityczny = (p, id) => {
 
 // kto trafil bossa (wlasnorecznie, czarem albo przyzwanym stworem)
 const gracz = x => { if (!x) return null; if (x.isPlayer()) return x; const w = x.getOwner ? x.getOwner() : null; return w && w.isPlayer && w.isPlayer() ? w : null }
-const zapiszTrafienie = (b, zrodlo) => { const g = gracz(zrodlo.actual) || gracz(zrodlo.immediate); if (g) b.persistentData.putBoolean('hit_' + g.uuid.toString(), true); return g }
+const zapiszTrafienie = (b, zrodlo) => { const g = gracz(zrodlo.actual) || gracz(zrodlo.immediate); if (g) { b.persistentData.putBoolean('hit_' + g.uuid.toString(), true); b.persistentData.putString('ostatni', g.uuid.toString()) } return g }
 // Duch slonca obrywa odbitymi krysztalami, wiec trafienia nie da sie przypisac
 const BEZ_TRAFIEN = ['aether:sun_spirit']
 const smiercBossa = (b, wszyscy, zrodlo) => {
@@ -101,16 +101,20 @@ const smiercBossa = (b, wszyscy, zrodlo) => {
   if (trafili.length == 0) return 0
   b.persistentData.putBoolean('nagrodzony', true)
   if (mit) b.server.tell(Text.of('✦ ' + MITY[mit].nazwa + ' pokonany! ✦').lightPurple().bold())
-  const zabojca = zrodlo ? gracz(zrodlo.actual) : null
+  const ostatni = b.persistentData.getString('ostatni')
+  const dobil = zrodlo && gracz(zrodlo.actual) ? gracz(zrodlo.actual).uuid.toString() : ostatni
   trafili.forEach(p => {
     if (mit) { lupMityczny(p, mit); p.addTag('mit_ubity_' + mit) } else lupZBossa(p, dn)
     // maly boss: quest zalicza tylko ten, kto dobil
-    if (!dn.maly || mit || !zabojca || zabojca.uuid.equals(p.uuid)) p.addTag('ubity_' + typ.replace(':', '_'))
+    if (!dn.maly || mit || dobil === '' || dobil === p.uuid.toString()) p.addTag('ubity_' + typ.replace(':', '_'))
     else p.tell(Text.of('To mniejszy boss: quest zalicza ten, kto go dobije. Teraz twoja kolej!').gray())
   })
   return trafili.length
 }
-EntityEvents.afterHurt(e => { if (BOSSOWIE_DANE[String(e.entity.type)] && !e.entity.level.isClientSide()) zapiszTrafienie(e.entity, e.source) })
+// niektore mody (Bosses'Rise) nie zglaszaja obrazen po fakcie, wiec notujemy tez sam cios
+const notujCios = e => { if (BOSSOWIE_DANE[String(e.entity.type)] && !e.entity.level.isClientSide()) zapiszTrafienie(e.entity, e.source) }
+EntityEvents.beforeHurt(e => notujCios(e))
+EntityEvents.afterHurt(e => notujCios(e))
 // doswiadczenie klas: zabojca dostaje pelne z drzewka, reszta w poblizu 60%
 const podzielXp = (ofiara, zabojca) => {
   const xp = Math.round((Math.min(ofiara.maxHealth, 1200) / 20 + 5) * 0.6)
@@ -121,6 +125,15 @@ const dajXp = (p, xp) => {
   if (k !== '') l.push(k)
   if (d.getString('pod') !== '') l.push(k + '_' + d.getString('pod'))
   l.forEach(x => { const e = drzewko(x).getExperience(); if (e.isPresent()) e.get().addTotal(p, xp) })
+}
+// Bossowie z animacja smierci (Yeti, Kraken, Rycerz...) potrafia zniknac bez zdarzenia smierci: dobity i usuniety ze swiata = pokonany
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.EntityLeaveLevelEvent', e => zniknalBoss(e.entity, e.level))
+function zniknalBoss(b, lv) {
+  if (!lv || lv.isClientSide() || !BOSSOWIE_DANE[String(b.type)] || b.persistentData.getBoolean('nagrodzony')) return
+  const r = String(b.getRemovalReason())
+  if ((r !== 'DISCARDED' && r !== 'KILLED') || b.health > Math.max(1, b.maxHealth * 0.01) || b.persistentData.getString('ostatni') === '') return
+  const srv = lv.server, kto = lv.players
+  srv.scheduleInTicks(1, () => smiercBossa(b, kto, null))
 }
 EntityEvents.death(e => {
   const b = e.entity
@@ -216,3 +229,14 @@ const testBossow = c => {
     s.persistentData.remove('mrpg_' + fp.uuid.toString())
     return 1
 }
+
+// bossowie z podstawki sa za slabi na swoje akty: mnoznik zdrowia, raz na bossa
+const WZMOCNIENIE = { 'minecraft:ender_dragon': 2.6, 'minecraft:wither': 1.5 }
+EntityEvents.spawned(e => {
+  const m = WZMOCNIENIE[String(e.entity.type)]
+  if (!m || e.level.isClientSide() || e.entity.persistentData.getBoolean('wzmocniony')) return
+  const b = e.entity
+  b.persistentData.putBoolean('wzmocniony', true)
+  b.setAttributeBaseValue('minecraft:generic.max_health', b.getAttributeBaseValue('minecraft:generic.max_health') * m)
+  e.server.scheduleInTicks(3, () => { b.health = b.maxHealth })
+})

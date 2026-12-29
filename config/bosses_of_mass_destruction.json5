@@ -31,7 +31,7 @@
     "minecraft:wither",
     "minecraft:zombie_villager"
    ],
-   "numEntitiesKilledToDropSoulStar": 60
+   "numEntitiesKilledToDropSoulStar": 12
   }
  },
  "obsidilithConfig": {

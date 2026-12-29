@@ -1,0 +1,36 @@
+{
+ "values": [
+  {
+   "id": "minecraft:dark_forest",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_spruce_taiga",
+   "required": false
+  },
+  {
+   "id": "minecraft:old_growth_pine_taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:cloud_forest",
+   "required": false
+  },
+  {
+   "id": "terralith:forested_highlands",
+   "required": false
+  },
+  {
+   "id": "terralith:birch_taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:shield",
+   "required": false
+  },
+  {
+   "id": "terralith:lush_valley",
+   "required": false
+  }
+ ]
+}

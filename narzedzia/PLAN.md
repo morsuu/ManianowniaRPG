@@ -20,3 +20,10 @@
 - Okna klas: `gui.py` rysuje tło jako glify czcionki w tytule skrzyni; logika w `okna.js`. Tytuł przy nicku: zespół scoreboardu `rpg_*`, poziom = 1 + klasa + podklasa.
 - Styl: `styl.py` (fiolet + złoto) rysuje menu, przyciski, pasek, tła questów i drzewek. Menu Aquamirae i Cumulus wyłączone w configu.
 - W KubeJS licznik ticków to `tickCount`, nie `age`.
+
+## 0.6.0: przegląd w prawdziwej grze
+- Klasy: mag startuje kosturem (różdżka nowicjusza ma tylko ogień), paladyn buława + tarcza, łotrzyk sztylet w obu rękach, księga zakłada się sama.
+- `budowle.py`: odstępy (Cristel Lib) i biomy Terralith dla budowli z questów. Sprawdzone `loc.py` na 3 ziarnach.
+- `nazwy_budowli.py`: polskie nazwy w Kompasie Odkrywcy = nazwy w questach. `lint.py` szuka martwych odwołań.
+- Bosses'Rise (Yeti, Kraken, Rycerz) znika bez zdarzenia śmierci: `zniknalBoss` w `bossowie.js` łapie EntityLeaveLevelEvent.
+- Gwiazda dusz co 12 zabójstw (4 ołtarze w wieży). Smok Kresu x2.6, Wither x1.5 zdrowia.

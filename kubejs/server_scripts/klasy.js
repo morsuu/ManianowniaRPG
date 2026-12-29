@@ -1,5 +1,6 @@
 // ManianowniaRPG: wybor klasy i podklasy (kazdy gracz osobno, niezaleznie od druzyny FTB)
 const $Ksiega = Java.loadClass('net.spell_engine.item.UniversalSpellBookItem')
+const $Curios = Java.loadClass('top.theillusivec4.curios.api.CuriosApi')
 const $TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 const $RKey = Java.loadClass('net.minecraft.resources.ResourceKey')
 const $API = Java.loadClass('net.puffish.skillsmod.api.SkillsAPI')
@@ -9,15 +10,15 @@ const $UUID = Java.loadClass('java.util.UUID')
 const $RL = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
 const KLASY = {
-  mag: { nazwa: 'Mag', kolor: 'aqua', opis: 'Ogień, mróz i arkana. Ogromne obrażenia, mało zdrowia.', ksiegi: ['wizards:spell_book/fire', 'wizards:spell_book/frost', 'wizards:spell_book/arcane'], start: ['wizards:wand_novice', '32x runes:fire_stone', '32x runes:frost_stone', '32x runes:arcane_stone'],
+  mag: { nazwa: 'Mag', kolor: 'aqua', opis: 'Ogień, mróz i arkana. Ogromne obrażenia, mało zdrowia.', ksiegi: ['wizards:spell_book/fire', 'wizards:spell_book/frost', 'wizards:spell_book/arcane'], start: ['wizards:staff_wizard', '32x runes:fire_stone', '32x runes:frost_stone', '32x runes:arcane_stone'],
     pod: { ogien: 'Mag ognia', mroz: 'Mag mrozu', arkana: 'Mag arkanów' } },
-  paladyn: { nazwa: 'Paladyn', kolor: 'yellow', opis: 'Tarcza drużyny. Blokuje, leczy i bije światłem.', ksiegi: ['paladins:spell_book/paladin'], start: ['paladins:stone_claymore', 'minecraft:shield', '32x runes:healing_stone'],
+  paladyn: { nazwa: 'Paladyn', kolor: 'yellow', opis: 'Tarcza drużyny. Blokuje, leczy i bije światłem.', ksiegi: ['paladins:spell_book/paladin'], druga: 'minecraft:shield', start: ['paladins:iron_mace', '32x runes:healing_stone'],
     pod: { obronca: 'Obrońca', msciciel: 'Mściciel' } },
   kaplan: { nazwa: 'Kapłan', kolor: 'white', opis: 'Leczy ekipę i pali wrogów światłem.', ksiegi: ['paladins:spell_book/priest'], start: ['paladins:acolyte_wand', '48x runes:healing_stone'],
     pod: { uzdrowiciel: 'Uzdrowiciel', inkwizytor: 'Inkwizytor' } },
-  wojownik: { nazwa: 'Wojownik', kolor: 'red', opis: 'Pierwsza linia. Topory, okrzyki i furia.', ksiegi: ['rogues:spell_book/warrior'], start: ['rogues:stone_double_axe', 'minecraft:shield'],
+  wojownik: { nazwa: 'Wojownik', kolor: 'red', opis: 'Pierwsza linia. Topory, okrzyki i furia.', ksiegi: ['rogues:spell_book/warrior'], start: ['rogues:stone_double_axe', 'minecraft:chainmail_chestplate'],
     pod: { gladiator: 'Gladiator', berserker: 'Berserker' } },
-  lotrzyk: { nazwa: 'Łotrzyk', kolor: 'dark_green', opis: 'Szybki, zwinny i zabójczy z zaskoczenia.', ksiegi: ['rogues:spell_book/rogue'], start: ['2x rogues:flint_dagger'],
+  lotrzyk: { nazwa: 'Łotrzyk', kolor: 'dark_green', opis: 'Szybki, zwinny i zabójczy z zaskoczenia.', ksiegi: ['rogues:spell_book/rogue'], druga: 'rogues:flint_dagger', start: ['rogues:flint_dagger'],
     pod: { zabojca: 'Zabójca', traper: 'Traper' } },
   lucznik: { nazwa: 'Łucznik', kolor: 'green', opis: 'Walka z dystansu, pułapki i duchy natury.', ksiegi: ['archers:spell_book/archer'], start: ['minecraft:bow', 'archers:flint_spear', '64x minecraft:arrow'],
     pod: { snajper: 'Snajper', bestie: 'Władca bestii' } },
@@ -56,12 +57,20 @@ const kat = (server, p, akcja, id) => { const c = drzewko(id); akcja === 'unlock
 const menuKlas = p => oknoKlas(p)
 const menuPod = (p, d) => oknoPodklas(p)
 
+// ksiega od razu do slotu, jesli jest wolny
+const zalozKsiege = (p, st) => {
+  const o = $Curios.getCuriosInventory(p); if (!o.isPresent()) return false
+  const h = o.get().getStacksHandler('spell_book'); if (!h.isPresent() || !h.get().getStacks().getStackInSlot(0).empty) return false
+  o.get().setEquippedCurio('spell_book', 0, st); return true
+}
 // zestaw startowy klasy, raz na gracza
 const dajZestaw = (p, d) => {
   if (d.getBoolean('zestaw_dany')) return 0
   const k = KLASY[d.getString('klasa')]
-  k.ksiegi.forEach(x => p.give(zrobKsiege(x)))
-  k.start.concat([JEDZENIE]).forEach(x => p.give(Item.of(x)))
+  k.start.forEach(x => p.give(Item.of(x)))
+  if (k.druga) { if (p.inventory.getItem(40).empty) p.inventory.setItem(40, Item.of(k.druga)); else p.give(Item.of(k.druga)) }
+  k.ksiegi.forEach((x, i) => { if (i > 0 || !zalozKsiege(p, zrobKsiege(x))) p.give(zrobKsiege(x)) })
+  p.give(Item.of(JEDZENIE))
   d.putBoolean('zestaw_dany', true)
   return 1
 }
@@ -74,7 +83,7 @@ const wybierzKlase = (p, id) => {
   s.scheduleInTicks(6, () => dajZestaw(p, d))
   p.addTag('klasa_' + id); p.addTag('ma_klase')
   s.tell(Text.of('⚔ ' + p.username + ' wybiera klasę: ').gray().append(Text.of(k.nazwa).color(k.kolor).bold()))
-  p.tell(Text.of('Załóż księgę czarów w slocie na księgę (ekwipunek → akcesoria). Drzewko masz pod klawiszem K.').green())
+  p.tell(Text.of('Księgę czarów masz już na sobie. Weź broń do ręki, a obok paska zobaczysz czary i ich klawisze. ' + (id == 'mag' ? 'Pierwszy prawy klik wybiera żywioł kostura. ' : '') + 'Drzewko: K.').green())
   return 1
 }
 const wybierzPod = (p, id) => {

@@ -1,6 +1,26 @@
 {
  "values": [
   {
+   "id": "cataclysm:desert_occupied_village",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:feline_witcher_hideout",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:griffin_witcher_hideout",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:ursine_witcher_hideout",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:wolven_witcher_hideout",
+   "required": false
+  },
+  {
    "id": "betterdungeons:skeleton_dungeon",
    "required": false
   },
@@ -34,10 +54,6 @@
   },
   {
    "id": "dungeons_arise:bandit_towers",
-   "required": false
-  },
-  {
-   "id": "dungeons_arise:infested_temple",
    "required": false
   },
   {

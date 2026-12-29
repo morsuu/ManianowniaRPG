@@ -373,13 +373,13 @@
 		{
 			id: "12089C63413BDC64"
 			icon: {
-				id: "minecraft:gold_block"
+				id: "minecraft:vine"
 				count: 1
 			}
 			tasks: [
 				{
 					type: "structure"
-					structure: "dungeons_arise:shiraz_palace"
+					structure: "dungeons_arise:thornborn_towers"
 					id: "5910AE7D387473C1"
 				}
 			]
@@ -409,13 +409,13 @@
 		{
 			id: "197E56CC7E674B07"
 			icon: {
-				id: "minecraft:poisonous_potato"
+				id: "minecraft:cobweb"
 				count: 1
 			}
 			tasks: [
 				{
 					type: "structure"
-					structure: "dungeons_arise:plague_asylum"
+					structure: "dungeons_arise:infested_temple"
 					id: "36791CE94BED8201"
 				}
 			]
