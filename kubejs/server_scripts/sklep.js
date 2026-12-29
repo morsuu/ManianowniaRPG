@@ -21,6 +21,7 @@ const TOWARY = [
   { ikona: 'travelersbackpack:gold_tier_upgrade', nazwa: 'Złoty plecak', cena: 80, akt: 1, opis: ['Ulepszenie plecaka do złotego poziomu.', 'Wymaga plecaka żelaznego.'], daj: prosty('travelersbackpack:gold_tier_upgrade') },
   { ikona: 'travelersbackpack:diamond_tier_upgrade', nazwa: 'Diamentowy plecak', cena: 250, akt: 2, opis: ['Ulepszenie plecaka do diamentowego poziomu.', 'Wymaga plecaka złotego.'], daj: prosty('travelersbackpack:diamond_tier_upgrade') },
   { ikona: 'toms_storage:wireless_terminal', nazwa: 'Terminal bezprzewodowy', cena: 200, akt: 2, opis: ['Otwiera magazyn z daleka (klawisz N).'], daj: prosty('toms_storage:wireless_terminal') },
+  { ikona: 'relics_rpgs:lesser_evasion', nazwa: 'Losowa relikwia', cena: 250, akt: 2, opis: ['Zawsze pasuje do twojej klasy.', 'Zakładasz ją w slot relikwii.'], daj: p => p.give(Item.of(dodatek(String(klasaGracza(p)), 'tier_2_relics'))) },
   { ikona: 'waystones:warp_stone', nazwa: 'Kamień teleportacji', cena: 300, akt: 3, opis: ['Przenosi do poznanych kamieni', 'z każdego miejsca, w kółko.'], daj: prosty('waystones:warp_stone') },
   { ikona: 'travelersbackpack:netherite_tier_upgrade', nazwa: 'Netherytowy plecak', cena: 600, akt: 3, opis: ['Ulepszenie plecaka do najwyższego poziomu.', 'Wymaga plecaka diamentowego.'], daj: prosty('travelersbackpack:netherite_tier_upgrade') },
   { ikona: 'minecraft:elytra', nazwa: 'Elytra', cena: 1500, akt: 4, opis: ['Skrzydła, zanim dolecisz do miasta Kresu.'], daj: prosty('minecraft:elytra') },

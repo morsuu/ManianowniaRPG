@@ -48,3 +48,10 @@
 - `sklep.js`: pole `akt` = towar po bossie kończącym akt.
 - Easy NPC trzyma kopię rozmów w świecie: `odswiezPostacie` wstawia postacie od nowa, gdy zmieni się WERSJA_POSTACI.
 - Następne: arena z falami (0.10.0).
+
+## 0.9.1: martwe atrybuty i wybór sprzętu
+- Nowe mody: Armory (16 zestawów, poziom 5 zbroi) i Relics (48 relikwii, slot spell_trinket był pusty).
+- Tag `tier_4_weapons` jest w grze PUSTY (rubin/aeternium wymagają BetterEnd/BetterNether). 4. poziom = broń `*:aether_*` (`bronAetheru`).
+- Martwe w tej paczce: spell_power lightning/soul/air/water/earth/nature, kryształy ulepszeń mrpg_lib. Klejnoty podmienione, zaklęcia typhoon/stonebloom i kryształy wycięte z tagów (`martwe.js`). Nie usuwać zaklęć ani klejnotów z rejestru: przedmioty graczy by przepadły.
+- Tytuły: `atak` i `szyb` obejmują wszystkie klasy (GRUPY_). Dom poziom 5: siła zależna od klasy.
+- Biżuteria i relikwie z bossów są dobierane do klasy (`DODATKI`).

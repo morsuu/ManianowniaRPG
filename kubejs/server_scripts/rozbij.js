@@ -3,7 +3,7 @@ let TIERY = null
 const tiery = () => {
   if (TIERY) return TIERY
   TIERY = {}
-  for (let t = 0; t <= 5; t++) ['weapons', 'armors', 'accessories'].forEach(r => zTagu('tier_' + t + '_' + r).forEach(i => { if (!TIERY[i]) TIERY[i] = { t: t, r: r } }))
+  for (let t = 0; t <= 5; t++) ['weapons', 'armors', 'accessories', 'relics'].forEach(r => zTagu('tier_' + t + '_' + r).forEach(i => { if (!TIERY[i]) TIERY[i] = { t: t, r: r === 'relics' ? 'accessories' : r } }))
   return TIERY
 }
 const tierSprzetu = st => {
@@ -11,14 +11,18 @@ const tierSprzetu = st => {
   if (/upgrade_crystal|diagram/.test(id)) return null
   if (x) return x
   if (id.startsWith('kubejs:zwoj_')) return { t: 3, r: 'zwoj' }
+  if (UNIKATY_WIEDZMINA.indexOf(id) >= 0) return { t: 5, r: 'weapons' }
+  if (/^(archers|rogues|paladins|wizards|witcher_rpg):aether_/.test(id)) return { t: 4, r: 'weapons' }
+  if (id.startsWith('armory_rpgs:') && st.isDamageableItem()) return { t: 4, r: 'armors' }
   if (id.startsWith('witcher_rpg:') && st.isDamageableItem()) return { t: /grandmaster/.test(id) ? 4 : /mastercrafted|superior/.test(id) ? 3 : /enhanced/.test(id) ? 2 : 1, r: 'armors' }
   if (!st.isDamageableItem()) return null
   let t = /netherite/.test(id) ? 3 : /diamond/.test(id) ? 2 : /iron|chainmail|golden|turtle/.test(id) ? 1 : /leather|stone|wooden/.test(id) ? 0 : null
   if (t === null) t = id.startsWith('minecraft:') ? null : $Skala.getScaleFactor(st) > 0 ? 2 : null
   return t === null ? null : { t: t, r: 'weapons' }
 }
-const dlaMnie = (p, id) => { let w = LUP_KLASY[String(klasaGracza(p))]; return !w || w.test(id) || id.startsWith('kubejs:zwoj_' + klasaGracza(p)) }
-const klasowy = id => Object.keys(LUP_KLASY).some(k => LUP_KLASY[k].test(id))
+const zestawKlasy = (k, id) => id.startsWith('armory_rpgs:') && (ZESTAWY[k] || []).some(z => id.indexOf(z) > 0)
+const dlaMnie = (p, id) => { let w = LUP_KLASY[String(klasaGracza(p))]; let k = String(klasaGracza(p)); return !w || w.test(id) || zestawKlasy(k, id) || (/^(jewelry|relics_rpgs):/.test(id) && (DODATKI[k].test(id) || DODATKI_DLA_WSZYSTKICH.test(id))) || id.startsWith('kubejs:zwoj_' + klasaGracza(p)) }
+const klasowy = id => /^(armory_rpgs|jewelry|relics_rpgs):/.test(id) || Object.keys(LUP_KLASY).some(k => LUP_KLASY[k].test(id))
 // { cu, mat: [[id, ile, szansa]] } albo null
 const wycen = (p, st) => {
   if (st.isEmpty()) return null

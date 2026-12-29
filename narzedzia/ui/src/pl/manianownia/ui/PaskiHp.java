@@ -54,11 +54,11 @@ final class PaskiHp {
         boolean tabliczka = gracz ? !e.isDiscrete() : !el && e.hasCustomName() && mc.crosshairPickEntity == e;
         float max = Math.max(1, e.getMaxHealth()), hp = Math.max(0, Math.min(max, e.getHealth())), ile = hp / max;
         PoseStack ps = ev.getPoseStack(); ps.pushPose();
-        ps.translate(0, e.getBbHeight() + (tabliczka ? 0.86 : 0.42), 0);
+        ps.translate(0, e.getBbHeight() + (tabliczka ? 1.02 : 0.62), 0);
         ps.mulPose(mc.getEntityRenderDispatcher().cameraOrientation());
         float s = el ? 0.025F : 0.02F; ps.scale(s, -s, s);
         MultiBufferSource b = ev.getMultiBufferSource(); VertexConsumer v = b.getBuffer(RenderType.textBackground()); Matrix4f m = ps.last().pose();
-        float w = el ? 26 : 22, h = 2.5F;
+        float w = el ? 36 : 30, h = 2.5F;
         prost(v, m, -w - 1.5F, -h - 1.5F, w + 1.5F, h + 1.5F, 0F, 0xF00C0911);
         prost(v, m, -w - 0.8F, -h - 0.8F, w + 0.8F, h + 0.8F, 0.02F, el ? 0xFFF2C86B : 0xFF7A5320);
         prost(v, m, -w, -h, w, h, 0.04F, 0xFF241A2E);

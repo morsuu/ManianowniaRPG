@@ -8,19 +8,40 @@ const LUP_KLASY = {
   mag: /^wizards:|unique_staff_damage/,
   kaplan: /^paladins:.*(holy_|acolyte|priest|prior)|unique_staff_heal/,
   paladyn: /^paladins:.*(claymore|great_hammer|mace|kite_shield|paladin_armor|crusader)|unique_(claymore|hammer|mace|shield)/,
-  wojownik: /^rogues:.*(double_axe|glaive|warrior|berserker)|unique_(double_axe|glaive|shield)/,
+  wojownik: /^rogues:.*(double_axe|glaive|warrior|berserker)|^paladins:.*(claymore|great_hammer)|unique_(double_axe|glaive|claymore|hammer|shield)/,
   lotrzyk: /^rogues:.*(dagger|sickle|rogue_armor|assassin)|unique_(dagger|sickle)/,
   lucznik: /^archers:|unique_(longbow|heavy_crossbow|spear)/,
-  wiedzmin: /^witcher_rpg:.*(sword|feline|ursine|griffin|wolven)|unique_longsword/
+  wiedzmin: /^witcher_rpg:.*(sword|feline|ursine|griffin|wolven)|unique_longsword|^witcher_rpg:(aerondight|iris|ultimatum|winters_blade|azure_wrath|reach_of_the_damned)_sword/
 }
 // tier sprzetu dla aktu bossa
-const TIER = { 1: ['tier_1', 'tier_1'], 2: ['tier_2', 'tier_1'], 3: ['tier_2', 'tier_3'], 4: ['tier_3', 'tier_3'], 5: ['tier_3', 'tier_3'] }
+const TIER = { 1: ['tier_1', 'tier_1'], 2: ['tier_2', 'tier_1'], 3: ['tier_2', 'tier_3'], 4: ['tier_3', 'tier_4'], 5: ['tier_4', 'tier_3'] }
+// bron 4. poziomu z tagu (rubin, aeternium) wymaga modow, ktorych nie mamy, wiec 4. poziom to bron z Aetheru
+let BRON_AETHERU = null
+const bronAetheru = () => { if (!BRON_AETHERU) BRON_AETHERU = Ingredient.of(/^(archers|rogues|paladins|wizards|witcher_rpg):aether_/).itemIds.toArray().map(x => String(x)); return BRON_AETHERU }
+// epickie zestawy (Armory): premia za 2 i 4 czesci. Wiedzmin ma wlasne, arcymistrzowskie.
+const ZESTAWY = { mag: ['astral_robe', 'scarlet_robe', 'glacier_robe', 'tempest_robe', 'smouldering_robe', 'rimeweave_robe'], paladyn: ['justicar_armor', 'lightbringer_armor'], kaplan: ['avatar_robe', 'absolution_robe'], wojownik: ['destroyer_armor', 'onslaught_armor'], lotrzyk: ['deathmantle_armor', 'slayer_armor'], lucznik: ['strider_armor', 'riftstalker_armor'] }
+const SZANSA_ZESTAWU = { 4: 0.35, 5: 0.6 }
+const epicka = k => ZESTAWY[k] ? 'armory_rpgs:' + losuj(ZESTAWY[k]) + '_' + losuj(['head', 'chest', 'legs', 'feet']) : null
+const UNIKATY_WIEDZMINA = ['aerondight', 'iris', 'ultimatum', 'winters_blade', 'azure_wrath', 'reach_of_the_damned'].map(x => 'witcher_rpg:' + x + '_sword')
+const unikat = k => k == 'wiedzmin' && Math.random() < 0.85 ? losuj(UNIKATY_WIEDZMINA) : sprzet(k, 'tier_5', 'weapons')
+// bizuteria i relikwie: tylko to, z czego klasa korzysta (szafiry i obrona sa dla wszystkich)
+const DODATKI = {
+  mag: /jewelry:.*(topaz|tanzanite|_spell_|arcane|fire|frost)|relics_rpgs:.*(arcane|fire|frost|proc_crit_damage|spell|figurine_topaz|figurine_tanzanite)/,
+  kaplan: /jewelry:.*(citrine|_spell_|healing)|relics_rpgs:.*(heal|spell|proc_crit_damage|figurine_citrine)/,
+  paladyn: /jewelry:.*(ruby|citrine|attack|tank|healing|crit)|relics_rpgs:.*(heal|melee|attack|use_damage|physical|shield|block|figurine_citrine|figurine_ruby)/,
+  wojownik: /jewelry:.*(ruby|diamond|attack|tank|dex|crit)|relics_rpgs:.*(melee|attack|use_damage|use_dex|physical|shield|block|figurine_ruby)/,
+  lotrzyk: /jewelry:.*(ruby|diamond|attack|dex|crit)|relics_rpgs:.*(melee|attack|use_damage|use_dex|physical|figurine_ruby)/,
+  lucznik: /jewelry:.*(jade|archer)|relics_rpgs:.*(ranged|attack_speed|use_dex|physical|figurine_jade)/,
+  wiedzmin: /jewelry:.*(ruby|diamond|attack|tank|dex|crit)|relics_rpgs:.*(melee|attack|use_damage|use_dex|physical|spell_haste|figurine_ruby)/
+}
+const DODATKI_DLA_WSZYSTKICH = /jewelry:.*sapphire|relics_rpgs:.*(evasion$|lesser_roll|use_health|roll_damage|proc_defense|defense_danger|defense_health|figurine_sapphire)/
+const dodatek = (k, tag) => { const l = zTagu(tag), w = DODATKI[k], m = l.filter(x => !w || w.test(x) || DODATKI_DLA_WSZYSTKICH.test(x)); return losuj(m.length ? m : l) }
 const losuj = l => l.length ? l[Math.floor(Math.random() * l.length)] : null
 const zTagu = t => Ingredient.of('#rpg_series:loot_tier/' + t).itemIds.toArray().map(x => String(x))
 const klasaGracza = p => dane(p.server, p.uuid.toString()).getString('klasa')
 const sprzet = (klasa, tier, rodzaj) => {
   const wz = LUP_KLASY[klasa]
-  const l = zTagu(tier + '_' + rodzaj).filter(x => !/broken|upgrade_crystal|diagram|ingot/.test(x))
+  const l = (tier === 'tier_4' && rodzaj === 'weapons' ? bronAetheru() : zTagu(tier + '_' + rodzaj)).filter(x => !/broken|upgrade_crystal|diagram|ingot/.test(x))
   const moje = wz ? l.filter(x => wz.test(x)) : l
   return losuj(moje.length ? moje : [])
 }
@@ -44,10 +65,10 @@ const lupZBossa = (p, b) => {
   const k = klasaGracza(p), t = TIER[b.akt][Math.random() < 0.65 ? 0 : 1]
   p.tell(Text.of('Twój łup: ' + b.nazwa).gold().bold())
   const bron = Math.random() < 0.45
-  const id = k == 'wiedzmin' && !bron ? zbrojaWiedzmina(p, b.akt) : sprzet(k, t, bron ? 'weapons' : 'armors') || sprzet(k, t, bron ? 'armors' : 'weapons') || sprzet(k, 'tier_2', 'weapons')
+  const id = k == 'wiedzmin' && !bron ? zbrojaWiedzmina(p, b.akt) : !bron && Math.random() < (SZANSA_ZESTAWU[b.akt] || 0) ? epicka(k) : !bron && b.akt >= 4 ? sprzet(k, 'tier_3', 'armors') : sprzet(k, t, bron ? 'weapons' : 'armors') || sprzet(k, t, bron ? 'armors' : 'weapons') || sprzet(k, 'tier_2', 'weapons')
   daj(p, id, b.poziom)
-  if (szansa(p, 0.35)) daj(p, losuj(zTagu((b.akt >= 5 ? 'tier_4' : b.akt >= 3 ? 'tier_3' : b.akt == 2 ? 'tier_2' : 'tier_1') + '_accessories')), 0)
-  if (b.akt >= 4 && szansa(p, b.akt == 5 ? 0.2 : 0.12)) daj(p, sprzet(k, 'tier_5', 'weapons'), b.poziom, '  UNIKAT!')
+  if (szansa(p, 0.35)) daj(p, dodatek(k, (b.akt >= 5 ? 'tier_4' : b.akt >= 3 ? 'tier_3' : b.akt == 2 ? 'tier_2' : 'tier_1') + (Math.random() < 0.5 ? '_accessories' : '_relics')), 0)
+  if (b.akt >= 4 && szansa(p, b.akt == 5 ? 0.25 : 0.12)) daj(p, unikat(k), b.poziom, '  UNIKAT!')
   const n = b.akt >= 3 ? 2 : 1
   p.give(Item.of('kubejs:odlamek_duszy', n))
   p.tell(Text.of('  ◆ Odłamek duszy x' + n).aqua())
@@ -81,10 +102,10 @@ const lupMityczny = (p, id) => {
   p.tell(Text.of('Mityczny łup: ' + m.nazwa).lightPurple().bold())
   const n = 1 + (Math.random() < 0.4 ? 1 : 0)
   p.give(Item.of('kubejs:esencja_mityczna', n)); p.tell(Text.of('  ◆ Mityczna esencja x' + n).lightPurple())
-  if (szansa(p, 0.4)) daj(p, sprzet(k, 'tier_5', 'weapons'), 9, '  UNIKAT!')
+  if (szansa(p, 0.4)) daj(p, unikat(k), 9, '  UNIKAT!')
   else if (k == 'wiedzmin') daj(p, zbrojaWiedzmina(p, 6), 9)
-  else daj(p, sprzet(k, 'tier_3', Math.random() < 0.5 ? 'armors' : 'weapons'), 9)
-  if (szansa(p, 0.35)) daj(p, losuj(zTagu('tier_4_accessories')), 0)
+  else daj(p, Math.random() < 0.6 ? epicka(k) : sprzet(k, 'tier_4', 'weapons'), 9)
+  if (szansa(p, 0.35)) daj(p, dodatek(k, Math.random() < 0.5 ? 'tier_4_accessories' : 'tier_4_relics'), 0)
   lupZwoj(p, 0.4)
 }
 

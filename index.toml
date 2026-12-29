@@ -94,7 +94,7 @@ hash = "6485aea1906f37f3aaa3689aef26613ea90f7a1b30b4ae838bdc350e7fbb3097"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bizuteria.snbt"
-hash = "8dedbc99421ad068ff266fabf7aa54980d9d8aff4b163667e2bddbaaa446bd45"
+hash = "fad6bd81c5dcb155e4c0df4e721da8ffe0a3717ea6fc9f96b9a96fb931ede41a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dom.snbt"
@@ -134,11 +134,11 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9d7cf7c67d1473a681ae7955a3332745f71a683bb478051476105389145bf720"
+hash = "f88d23a879e5cee8a3fe8bb3a6ead08979339d52646b9dbe4221ee9d65f3fc48"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "9d7cf7c67d1473a681ae7955a3332745f71a683bb478051476105389145bf720"
+hash = "f88d23a879e5cee8a3fe8bb3a6ead08979339d52646b9dbe4221ee9d65f3fc48"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"
@@ -1713,6 +1713,14 @@ file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_6.json"
 hash = "ae578b462d39f4f4ae36b2be6ce997d25bc36fc957dd6587aa58a768f339e52f"
 
 [[files]]
+file = "kubejs/data/jewelry/gem_cut/shadowy_tanzanite.json"
+hash = "dec5947b612e2e4153630fdf1391f056d2ea831c20776ac0b36207a280f9ca58"
+
+[[files]]
+file = "kubejs/data/jewelry/gem_cut/sparking_citrine.json"
+hash = "e96a1297d817a3348ab926cf5328dc3928923dddc6b05c9f3962424e8c25f1ec"
+
+[[files]]
 file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ancient_stronghold_biomes.json"
 hash = "bc1cefb65f753879fc2fe901f107688303c128cf6973e53c5aaeb6e4c877e439"
 
@@ -1774,7 +1782,7 @@ hash = "5f15348d5250802a15ae5847caf207c2f27b1db886a55a67963214e212747474"
 
 [[files]]
 file = "kubejs/server_scripts/a_tytuly.js"
-hash = "b805fae1be14ab36fc02d1280d21c8119588f60675204f1e8bdfc2cca8958a50"
+hash = "6be3c64e9e5dfdc1dcf43ea03085c9c17b981f75c4bcef4ad5d9cc3572704f97"
 
 [[files]]
 file = "kubejs/server_scripts/a_zwoje.js"
@@ -1782,11 +1790,11 @@ hash = "084eba9ecb8a0dc1dd35999c08e70b6cb0297ffd589e5e601862bfbad6c8b7f5"
 
 [[files]]
 file = "kubejs/server_scripts/bossowie.js"
-hash = "7143719eccedc3f6bae40b2189b566e3532573aea83f095d4e4593089e237021"
+hash = "a35463cb9b9b399d3c38e10a1ce7ef985e2161236bd11eb31b358d6fa16bcf70"
 
 [[files]]
 file = "kubejs/server_scripts/dom.js"
-hash = "fd6331b7b4cc0ad68e09b3f80269b2d74bd2734dea3e86934db23248115f9583"
+hash = "a707d2253f806280939939c23329ddb71abf30d78032e693de24989cca5de52f"
 
 [[files]]
 file = "kubejs/server_scripts/elity.js"
@@ -1799,6 +1807,10 @@ hash = "1631c8c7d2837b09b9791481be4451298b5521bf8b6dd2827c21efce151fefa3"
 [[files]]
 file = "kubejs/server_scripts/logi.js"
 hash = "3ae8dacabb870d9d4fc5913eab3780f78580c8b139478b23cf494413d09ae129"
+
+[[files]]
+file = "kubejs/server_scripts/martwe.js"
+hash = "1c9e5a975b0770114cf16a0e6c41e9ea4fedeac89442d2197d478f4c2da43af1"
 
 [[files]]
 file = "kubejs/server_scripts/oboz.js"
@@ -1814,11 +1826,11 @@ hash = "725884dbe1ecca54a179220b986c57b1be6fbf4df74de69f244168a70934e29f"
 
 [[files]]
 file = "kubejs/server_scripts/rozbij.js"
-hash = "bc1f3cbc1cbe8a9c1fd95ab31e46371b0c2e630b44a1694013e80cd4cd21c5ab"
+hash = "7c65ae4fee6eb21fb74838d612ed3ec558624ca25306033c83d53c4ba058a8fd"
 
 [[files]]
 file = "kubejs/server_scripts/sklep.js"
-hash = "555a2bfe40af9a492ab286bcac0c6b645a72cfa85462712ce16295e1a8a38abf"
+hash = "1fff8e0d3c61ced28fc0ff11d0b8b7fa6e0e2543d5ef316e3457b301a8fed065"
 
 [[files]]
 file = "kubejs/startup_scripts/ikony_gui.js"
@@ -1874,6 +1886,11 @@ metafile = true
 [[files]]
 file = "mods/armor-model-api.pw.toml"
 hash = "d2ffe2a45b7cd8fc80929d085dd3c638311219403c8252717c4ee85396e3fd3b"
+metafile = true
+
+[[files]]
+file = "mods/armory-rpg-series.pw.toml"
+hash = "b1f6da8e1e6a986868bef8a9f61e2c14e43de6a4267ccdd8bdef28e4f7c565e3"
 metafile = true
 
 [[files]]
@@ -2193,7 +2210,7 @@ metafile = true
 
 [[files]]
 file = "mods/manianownia-ui-1.0.0.jar"
-hash = "e10f5f0d1a1664d9aa03838bc5157dca6e8b7895fc7222e81f75d7b236041919"
+hash = "e562df92b13c0f9792503fd26452a531018c206e87c6b59c8fdd4db794a5c3b3"
 
 [[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
@@ -2273,6 +2290,11 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "77201011c5c67e54ce46835d13aa26dfbd8f047ec48055ddf5a0e93246c24a5d"
+metafile = true
+
+[[files]]
+file = "mods/relics-rpg.pw.toml"
+hash = "77390a6a70d952c3b9a04e5b932a8492fae5b18e2b5a2436a532097c961d7017"
 metafile = true
 
 [[files]]

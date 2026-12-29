@@ -160,6 +160,40 @@
 			]
 		}
 		{
+			id: "1DFA93AB6A67D2FA"
+			icon: {
+				id: "minecraft:nautilus_shell"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1134080D51221DC0"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "5EF1C2E558F124B8"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "1163B593ADAAF56F"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"5B9F3077CA64E84F"
+			]
+		}
+		{
 			id: "36EDB9B2E2B65F96"
 			icon: {
 				id: "jewelry:ruby"

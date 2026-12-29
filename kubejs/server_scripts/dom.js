@@ -46,6 +46,8 @@ BlockEvents.rightClicked(e => {
   ustawDom(e.player, e.level, e.block.pos); e.cancel()
 })
 // 1,5 h na poziomie 1, 3,5 h na poziomie 5; premia wraca tez po smierci
+// sila z domu: magowi i lucznikowi zwykla Sila nic nie daje
+const SILA_DOMU = { mag: 'spell_power:generic', kaplan: 'spell_power:generic', lucznik: 'ranged_weapon:damage' }
 const minutyDomu = lv => 60 + lv * 30
 const czasTxt = m => (m >= 60 ? Math.floor(m / 60) + ' h ' : '') + (m % 60 > 0 ? Math.round(m % 60) + ' min' : '')
 const zostaloDomu = p => Math.max(0, dane(p.server, p.uuid.toString()).getLong('dom_koniec') - p.server.overworld().time)
@@ -55,7 +57,7 @@ const premia = (p, lv, tiki) => {
   if (lv >= 2) f('minecraft:haste', 0)
   if (lv >= 3) f('minecraft:luck', 0)
   if (lv >= 4) f('minecraft:speed', 0)
-  if (lv >= 5) f('minecraft:strength', 0)
+  if (lv >= 5) f(SILA_DOMU[String(klasaGracza(p))] || 'minecraft:strength', 0)
 }
 const czasWDomu = {}
 PlayerEvents.tick(e => {

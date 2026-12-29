@@ -804,6 +804,15 @@
 	"quest.1111553DA5FB7B2C.quest_desc": [
 		"Pokonaj mimika. Zawsze zostawia artefakt."
 	]
+	"task.1134080D51221DC0.title": "Rozumiem"
+	"quest.1DFA93AB6A67D2FA.title": "Relikwie i zestawy"
+	"quest.1DFA93AB6A67D2FA.quest_desc": [
+		"Relikwia ma własny slot, obok pierścieni i naszyjnika. Jedne działają same w trakcie walki, inne włączasz klawiszem jak czar."
+		""
+		"Pierwsze zrobisz sam (figurki z klejnotów, wpisz w EMI „figurka”), lepsze wypadają z bossów i zawsze pasują do twojej klasy. Jedną losową kupisz też w /sklep po akcie II."
+		""
+		"Od aktu IV z bossów lecą epickie zestawy zbroi, po dwa na klasę (mag ma sześć). Dwie i cztery części jednego zestawu dają dodatkową premię."
+	]
 	"chapter.32B892DB4728D05D.title": "Dom"
 	"chapter.32B892DB4728D05D.chapter_subtitle": [
 		"Budowanie, które się opłaca"

@@ -1510,5 +1510,29 @@
   "title": "FTB Ultimine",
   "client": "required",
   "server": "required"
+ },
+ "PJvJUdGw": {
+  "cat": "klasy",
+  "file": "armory-neoforge-1.5.2+1.21.1.jar",
+  "url": "https://cdn.modrinth.com/data/PJvJUdGw/versions/51cccxUm/armory-neoforge-1.5.2%2B1.21.1.jar",
+  "size": 627411,
+  "vt": "release",
+  "sha": "3477dafd47009ebee1e8be583182570088e2653680bd6a8050df0e215e896dd6c7fe874ab478314da6ef2993d61433454eab03d0133160ddaa2c4da2b81dd556",
+  "slug": "armory-rpg-series",
+  "title": "Armory (RPG Series)",
+  "client": "required",
+  "server": "required"
+ },
+ "BDQucwF0": {
+  "cat": "klasy",
+  "file": "relics-neoforge-1.4.0+1.21.1.jar",
+  "url": "https://cdn.modrinth.com/data/BDQucwF0/versions/O6zfkTwx/relics-neoforge-1.4.0%2B1.21.1.jar",
+  "size": 2183371,
+  "vt": "release",
+  "sha": "025308d0c11bd546c005a05a62f4f2eb973cc3c849423828b3c18a630e7f63d83909d52411a30cd118a80bdcae46f5adb704f3f3d8a7058e7292b128363faa1e",
+  "slug": "relics-rpg",
+  "title": "Relics (RPG Series)",
+  "client": "required",
+  "server": "required"
  }
 }
