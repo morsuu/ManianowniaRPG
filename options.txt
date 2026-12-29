@@ -1,0 +1,17 @@
+version:3955
+renderDistance:8
+simulationDistance:5
+graphicsMode:0
+renderClouds:"false"
+ao:false
+entityShadows:false
+particles:2
+biomeBlendRadius:0
+mipmapLevels:0
+maxFps:60
+enableVsync:false
+entityDistanceScaling:0.75
+lang:pl_pl
+key_key.ftbquests.quests:key.keyboard.u
+key_key.puffish_skills.open:key.keyboard.k
+key_gui.xaero_waypoints_key:key.keyboard.j

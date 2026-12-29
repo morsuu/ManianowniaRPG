@@ -1,0 +1,8 @@
+name = "Easy NPC"
+filename = "easy_npc_bundle-neoforge-1.21.1-7.25.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CgGEe1h3/versions/QCRjOdXl/easy_npc_bundle-neoforge-1.21.1-7.25.0.jar"
+hash-format = "sha512"
+hash = "57c2d9453c0e7dabf9e65992866672d73920ec745ffdd827c0d1a4f53a671ae1b298b0f4f806d12d371b283b4f77313a5ac17dc25741a8f9688c0147057fb58f"
