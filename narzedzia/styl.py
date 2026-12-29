@@ -61,6 +61,17 @@ for a in('left','middle','right'):
         if g: d.rectangle((0,y0,27,33 if sel else y1),fill=(LILA if sel else NOC)+(255,),outline=CI+(255,)); d.rectangle((1,y0+1,26,33 if sel else y1),outline=(ZL if sel else ZC)+(255,))
         else: d.rectangle((0,-2 if sel else y0,27,y1),fill=(LILA if sel else NOC)+(255,),outline=CI+(255,)); d.rectangle((1,-2 if sel else y0,26,y1-1),outline=(ZL if sel else ZC)+(255,))
         zap(im,V+f'sprites/advancements/tab_{st}_{a}{sel}.png')
+# okna rozmow z postaciami (Easy NPC): rama i tlo nasze, dymek jasny, bo tekst jest czarny
+import zipfile as _zf,glob as _gl,io as _io
+_en=[f for f in _gl.glob('/home/claude/srv/mods/easy_npc-neoforge*.jar')]
+if _en:
+    _z=_zf.ZipFile(_en[0])
+    for n in _z.namelist():
+        if n.startswith('assets/easy_npc/textures/gui/dialog/scene_') and n.endswith('.png'):
+            im=Image.open(_io.BytesIO(_z.read(n))).convert('RGBA'); a=np.array(im); ma=a[...,3]>0; ys,xs=np.where(ma); x1,y1=xs.max(),ys.max(); tl=(a[...,:3].astype(int)-198); szare=(np.abs(tl).max(2)<4)&ma
+            o=Image.new('RGBA',im.size); d=ImageDraw.Draw(o)
+            for i,k in enumerate((CI,ZC,ZL,CI)): d.rectangle((i,i,x1-i,y1-i),fill=NOC+(255,),outline=k+(255,))
+            o=np.array(o); w=ma&~szare; w[:5]=w[y1-4:]=False; w[:,:5]=w[:,x1-4:]=False; o[w]=a[w]; zap(Image.fromarray(o),'kubejs/assets/easy_npc/textures/gui/dialog/'+n.split('/')[-1])
 def pole(ks,ob):
     im=Image.new('RGBA',(26,26)); d=ImageDraw.Draw(im); w=mix(FIO,ZL,.38) if ob else FIO; k=ZJ if ob else mix(LILA,(255,255,255),.18)
     pt={'task':[(3,1),(22,1),(24,3),(24,22),(22,24),(3,24),(1,22),(1,3)],'goal':[(9,0),(16,0),(25,9),(25,16),(16,25),(9,25),(0,16),(0,9)],'challenge':[(12,0),(13,0),(17,3),(22,3),(22,8),(25,12),(25,13),(22,17),(22,22),(17,22),(13,25),(12,25),(8,22),(3,22),(3,17),(0,13),(0,12),(3,8),(3,3),(8,3)]}[ks]

@@ -545,6 +545,46 @@
 				"323F98DB01676D14"
 			]
 		}
+		{
+			id: "5AB9BB400F676809"
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "npc_akt1"
+					icon: {
+						id: "minecraft:iron_helmet"
+						count: 1
+					}
+					id: "3BEC5F5095125E10"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "3C93508C422AD90A"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "7A061D5B94E701E0"
+				}
+			]
+			optional: true
+			x: 13.200000000000001d
+			y: 1.5d
+			dependencies: [
+				"323F98DB01676D14"
+			]
+		}
 	]
 	quest_links: []
 }

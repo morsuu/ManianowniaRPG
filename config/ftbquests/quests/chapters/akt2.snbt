@@ -617,6 +617,46 @@
 				"1251E070F23174E6"
 			]
 		}
+		{
+			id: "3EA70460ECC4244B"
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "npc_akt2"
+					icon: {
+						id: "minecraft:iron_helmet"
+						count: 1
+					}
+					id: "1908EB8425DF1726"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "74832B2508E72D4C"
+				}
+				{
+					type: "xp"
+					xp: 300
+					id: "5FC1348B5C5EB6EA"
+				}
+			]
+			optional: true
+			x: 11.0d
+			y: 0.0d
+			dependencies: [
+				"327F9C73A43704A0"
+			]
+		}
 	]
 	quest_links: []
 }

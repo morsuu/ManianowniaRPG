@@ -1,0 +1,495 @@
+[explorerscompass]
+=string.explorerscompass.back=Wstecz
+=string.explorerscompass.searchForGroup=Szukaj grupy
+=string.explorerscompass.selectStructure=Wybierz budowlę
+=string.explorerscompass.teleport=Teleport
+=string.explorerscompass.structure=Budowla
+=string.explorerscompass.category=Kategoria
+=string.explorerscompass.coordinates=Współrzędne
+=string.explorerscompass.dimension=Wymiar
+=string.explorerscompass.distance=Odległość
+=string.explorerscompass.found=Znaleziono
+=string.explorerscompass.levels=Poziomy
+=string.explorerscompass.group=Grupa
+=string.explorerscompass.name=Nazwa
+=string.explorerscompass.notFound=Nie znaleziono
+=string.explorerscompass.radius=Promień
+=string.explorerscompass.samples=Próbki
+=string.explorerscompass.search=Szukaj
+=string.explorerscompass.searchForNext=Szukaj następnej
+=string.explorerscompass.searching=Szukam
+=string.explorerscompass.sortBy=Sortuj
+=string.explorerscompass.source=Z moda
+=string.explorerscompass.status=Stan
+i.explorerscompass=Kompas Odkrywcy
+[ftbquests]
+i.book=Księga questów
+i.book.tooltip=Prawy klik otwiera questy
+=ftbquests.file=Księga questów
+=ftbquests.quest=Quest
+=ftbquests.quests=Questy
+=ftbquests.quest.completed=Quest ukończony!
+=ftbquests.chapter.completed=Rozdział ukończony!
+=ftbquests.task.completed=Zadanie zaliczone!
+=ftbquests.quest.dependencies=Wymagania
+=ftbquests.quest.locked=Zablokowany: najpierw ukończ poprzednie
+=ftbquests.quest.locked.excluded=Zablokowany: wybrano inną ścieżkę
+=ftbquests.quest.locked.cooldown=Powtórzysz za %s
+=ftbquests.quest.misc.optional=Quest poboczny
+=ftbquests.quest.misc.optional_task=Zadanie dodatkowe
+=ftbquests.quest.min_required_header=Wymagane: %d
+=ftbquests.quest.hidden_quests_footer=Ukryte: %d
+=ftbquests.gui.preferences=Ustawienia gracza
+=ftbquests.gui.error=Błąd!
+=ftbquests.gui.no_tasks=Brak zadań
+=ftbquests.gui.no_rewards=Brak nagród
+=ftbquests.gui.requires=Wymaga
+=ftbquests.gui.required_by=Odblokowuje
+=ftbquests.gui.collect_rewards=Kliknij, żeby odebrać wszystkie nagrody!
+=ftbquests.gui.reward_selector=Wybierz nagrody
+=ftbquests.gui.times_completed=Ukończono razy
+=ftbquests.gui.open_in_guide=Kliknij, żeby przeczytać więcej...
+=ftbquests.gui.pin=Przypnij
+=ftbquests.gui.unpin=Odepnij
+=ftbquests.gui.autopin.on=Przypinanie: włączone
+=ftbquests.gui.autopin.off=Przypinanie: wyłączone
+=ftbquests.gui.view_dependencies=Pokaż wymagania
+=ftbquests.gui.view_dependants=Pokaż następne
+=ftbquests.gui.no_dependencies=Brak wymagań
+=ftbquests.gui.no_dependants=Nic dalej nie odblokowuje
+=ftbquests.gui.submit=Oddaj
+=ftbquests.gui.claim_all_exclusion=Do odebrania ręcznie: %d
+=ftbquests.gui.xp_rewards_claimed=Odebrano doświadczenie
+=ftbquests.gui.all_rewards_claimed=Odebrano wszystkie nagrody
+=ftbquests.tasks=Zadania
+=ftbquests.rewards=Nagrody
+=ftbquests.task.click_to_submit=Kliknij, żeby oddać
+=ftbquests.task.click_to_submit_all=Kliknij, żeby oddać wszystko
+=ftbquests.task.ftbquests.item.view_items=Kliknij, żeby zobaczyć pasujące przedmioty
+=ftbquests.task.ftbquests.item.click_recipe=Kliknij, żeby zobaczyć recepturę
+=ftbquests.task.ftbquests.checkmark=Odhacz
+=ftbquests.reward.claim_all=Odbierz wszystko
+=ftbquests.reward.claim_xp=Odbierz doświadczenie
+=ftbquests.file.emergency_items=Awaryjne przedmioty
+[combat_roll]
+=keybinds.combat_roll.roll=Przewrót
+=enchantment.combat_roll.longfooted=Długi przewrót
+=enchantment.combat_roll.longfooted.desc=Dłuższe przewroty
+=enchantment.combat_roll.acrobat=Akrobata
+=enchantment.combat_roll.acrobat.desc=Przewrót szybciej się odnawia
+=enchantment.combat_roll.multi_roll=Seria przewrotów
+=enchantment.combat_roll.multi_roll.desc=Dodatkowe przewroty
+=attribute.name.combat_roll.distance=Długość przewrotu
+=attribute.name.combat_roll.count=Dodatkowy przewrót
+=attribute.name.combat_roll.recharge=Odnawianie przewrotu
+[toms_storage]
+b.inventory_connector=Łącznik magazynu
+b.storage_terminal=Terminal magazynu
+b.trim=Obudowa magazynu
+b.painted_trim=Obudowa magazynu
+b.open_crate=Otwarta skrzynia
+b.inventory_cable=Kabel magazynu
+b.inventory_cable_framed=Kabel magazynu w ramie
+b.inventory_cable_connector=Złącze kabla magazynu
+b.inventory_cable_connector_framed=Złącze kabla magazynu w ramie
+b.inventory_proxy=Pośrednik magazynu
+b.crafting_terminal=Terminal rzemieślniczy
+b.basic_inventory_hopper=Lej magazynu
+b.level_emitter=Czujnik ilości
+b.inventory_interface=Interfejs magazynu
+b.filing_cabinet=Szafka na akta
+i.paint_kit=Zestaw malarski
+i.wireless_terminal=Terminal bezprzewodowy
+i.adv_wireless_terminal=Zaawansowany terminal bezprzewodowy
+i.item_filter=Filtr przedmiotów
+i.polymorphic_item_filter=Samouczący się filtr
+i.tag_item_filter=Filtr według rodzaju
+=itemGroup.toms_storage.tab=Magazyn (Tom's Storage)
+=tooltip.toms_storage.hold_shift_for_info=Przytrzymaj SHIFT po więcej
+=tooltip.toms_storage.paintable=Można pomalować
+=tooltip.toms_storage.filtered=Można ustawić filtr
+=tooltip.toms_storage.trim=Łączy skrzynie z Łącznikiem magazynu.
+=tooltip.toms_storage.crafting_terminal=Dostęp do wszystkich rzeczy.\Postaw na skrzyni albo łączniku.\Ma wbudowany stół rzemieślniczy.
+=tooltip.toms_storage.storage_terminal=Dostęp do wszystkich rzeczy.\Postaw na skrzyni albo łączniku.
+=tooltip.toms_storage.wireless_terminal=Otwierasz terminal z daleka.\Zasięg: %d kratek
+=tooltip.toms_storage.inventory_connector=Łączy wszystkie stykające się skrzynie w jeden magazyn.\Rzeczy przeglądasz przez Terminal.\Przerwy wypełnisz obudową.
+=tooltip.toms_storage.inventory_cable_connector=Podłącza skrzynię do sieci magazynu.
+=tooltip.toms_storage.adv_wireless_terminal=Kucnij i kliknij terminal prawym, żeby go powiązać.\Zasięg: %d kratek\Teren wokół terminala musi być wczytany
+=tooltip.toms_storage.adv_wireless_terminal.keybind=Klawisz %s otwiera
+=tooltip.toms_storage.amount=Ilość: %d
+=tooltip.toms_storage.sorting_amount=Sortuj według ilości
+=tooltip.toms_storage.sorting_name=Sortuj według nazwy
+=tooltip.toms_storage.sorting_mod=Sortuj według moda
+=tooltip.toms_storage.sorting_type=Sortuj według rodzaju
+=tooltip.toms_storage.sorting_id=Sortuj według ID
+=tooltip.toms_storage.search=Zwykłe wyszukiwanie
+=tooltip.toms_storage.search_auto=Wyszukiwanie od razu po otwarciu
+=tooltip.toms_storage.crafting_pull_off=Nie bierz składników z ekwipunku
+=tooltip.toms_storage.crafting_pull_on=Bierz brakujące składniki z ekwipunku
+=tooltip.toms_storage.empty=Puste
+=tooltip.toms_storage.recipe_book=Księga receptur
+=tooltip.toms_storage.content_stored=Coś jest w środku
+=tooltip.toms_storage.terminal_stat.slots=Miejsca: %s
+=tooltip.toms_storage.terminal_stat.free=Wolne miejsca: %s (%s%%)
+=tooltip.toms_storage.terminal_stat.unique=Różne przedmioty: %s
+=tooltip.toms_storage.slots_used=Zajęte miejsca: %d
+[lightmanscurrency]
+i.atm_card=Karta do bankomatu
+i.coin_copper=Miedziana moneta
+i.coin_copper.plural=Miedziane monety
+i.coin_iron=Żelazna moneta
+i.coin_iron.plural=Żelazne monety
+i.coin_gold=Złota moneta
+i.coin_gold.plural=Złote monety
+i.coin_emerald=Szmaragdowa moneta
+i.coin_emerald.plural=Szmaragdowe monety
+i.coin_diamond=Diamentowa moneta
+i.coin_diamond.plural=Diamentowe monety
+i.coin_netherite=Netherytowa moneta
+i.coin_netherite.plural=Netherytowe monety
+i.coin_copper.initial=m
+i.coin_iron.initial=ż
+i.coin_gold.initial=z
+i.coin_emerald.initial=s
+i.wallet_leather=Skórzany portfel
+i.wallet_copper=Portfel (miedź)
+i.wallet_iron=Portfel (żelazo)
+i.wallet_gold=Portfel (złoto)
+i.wallet_emerald=Portfel (szmaragd)
+i.wallet_diamond=Portfel (diament)
+i.wallet_netherite=Portfel (netheryt)
+i.wallet_nether_star=Portfel (gwiazda Netheru)
+i.wallet_ender_dragon=Portfel (Smok Kresu)
+i.portable_atm=Przenośny bankomat
+i.portable_terminal=Terminal handlowy
+i.trading_core=Rdzeń handlowy
+i.ticket=Bilet
+i.prepaid_card=Karta przedpłacona
+i.coupon=Kupon
+b.atm=Bankomat
+b.display_case=Gablota
+b.vending_machine=Automat sprzedający
+b.coin_chest=Skrzynia na monety
+b.cash_register=Kasa
+=itemGroup.lightmanscurrency.coins=Monety i portfele
+=itemGroup.lightmanscurrency.trading=Maszyny handlowe
+[waystones]
+b.blackstone_waystone=Czernitowy kamień podróżny
+b.deepslate_waystone=Łupkowy kamień podróżny
+b.end_stone_waystone=Kresowy kamień podróżny
+b.red_nether_bricks_waystone=Netherowy kamień podróżny
+b.purpur_waystone=Purpurowy kamień podróżny
+b.prismarine_waystone=Pryzmarynowy kamień podróżny
+b.mud_bricks_waystone=Błotny kamień podróżny
+b.warp_portal=Portal podróżny
+b.fleeting_memorial=Ulotny pomnik
+b.white_portstone=Kamień portowy
+i.portal_scroll=Zwój portalu
+i.blank_scroll=Pusty zwój
+i.dormant_shard=Uśpiony odłamek
+i.crumbling_attuned_shard=Kruszący się odłamek
+i.deepslate_shard=Łupkowy odłamek
+i.twinbound_feather=Bliźniacze pióro
+i.epitaph=Epitafium
+=container.waystones.waystone=Kamień podróżny
+=container.waystones.manage_waystones=Zarządzaj kamieniami
+=container.waystones.manage_groups=Zarządzaj grupami
+=container.waystones.waystone_modifiers=Ulepszenia
+=gui.waystones.waystone_selection.manage=Zarządzaj
+=gui.waystones.waystone_selection.back=Wstecz
+=gui.waystones.waystone_selection.sort=Sortuj: %s
+=gui.waystones.waystone_selection.sort.manual=ręcznie
+=gui.waystones.waystone_selection.sort.name=po nazwie
+=gui.waystones.waystone_selection.sort.distance=po odległości
+=gui.waystones.waystone_selection.xp_requirement=Koszt doświadczenia: %d
+=gui.waystones.waystone_selection.no_xp_requirement=Za darmo
+=gui.waystones.waystone_selection.item_requirement=Koszt: %d %s
+=gui.waystones.waystone_settings.save=Zapisz
+=gui.waystones.waystone_settings.close=Zamknij
+=gui.waystones.waystone_settings.personal_settings=Moje ustawienia
+=gui.waystones.personal_waystone_settings.favorite=Ulubiony
+=gui.waystones.personal_waystone_settings.save=Zapisz
+=gui.waystones.waystone_settings.visibility.activation=Widoczny po odkryciu
+=gui.waystones.waystone_settings.visibility.global=Widoczny dla wszystkich
+=waystones.untitled_waystone=Kamień bez nazwy
+=waystones.groups.favorites=Ulubione
+=waystones.groups.villages=Wioski
+=waystones.groups.dungeons=Lochy
+=waystones.groups.players=Gracze
+=waystones.groups.global=Wspólne
+=waystones.groups.overworld=Świat
+[travelersbackpack]
+=screen.travelersbackpack.upgrade_enabled=%s: włączone
+=screen.travelersbackpack.upgrade_disabled=%s: wyłączone
+=screen.travelersbackpack.open_in_hand=Otwórz z głównej ręki, żeby założyć plecak
+=screen.travelersbackpack.inventory=Ekwipunek
+=screen.travelersbackpack.upgrades=Ulepszenia
+=screen.travelersbackpack.tools=Narzędzia
+=tier.travelersbackpack.backpack=§6Poziom plecaka: 
+i.anvil_upgrade=Ulepszenie: kowadło
+i.refill_upgrade=Ulepszenie: uzupełnianie
+i.lantern_upgrade=Ulepszenie: latarnia
+i.stonecutter_upgrade=Ulepszenie: przecinarka
+i.stonecutter_upgrade_tooltip=Dodaje do plecaka przecinarkę
+i.anvil_upgrade_tooltip=Dodaje do plecaka kowadło
+i.refill_upgrade_tooltip=Uzupełnia wybrane przedmioty w ekwipunku z plecaka
+i.lantern_upgrade_tooltip=Plecak świeci
+[aether]
+e.slider=Slider
+e.aerwhale=Powietrzny wieloryb
+e.cockatrice=Kokatryks
+e.whirlwind=Trąba powietrzna
+e.evil_whirlwind=Zła trąba powietrzna
+e.golden_swet=Złoty swet
+f.inebriation=Zamroczenie
+f.inebriation.description=Zadaje obrażenia i zatacza cię na boki.
+f.remedy=Remedium
+f.remedy.description=Leczy zamroczenie i chroni przed nim.
+i.agility_cape=Peleryna zwinności
+i.book_of_lore=Księga wiedzy
+i.black_moa_egg=Jajo czarnego moa
+i.blue_moa_egg=Jajo niebieskiego moa
+i.white_moa_egg=Jajo białego moa
+i.blue_berry=Borówka Aetheru
+i.enchanted_berry=Zaklęta borówka
+i.white_apple=Białe jabłko
+i.candy_cane=Laska cukrowa
+i.candy_cane_sword=Miecz z laski cukrowej
+i.cloud_staff=Kostur chmur
+i.nature_staff=Kostur natury
+i.cold_parachute=Chłodny spadochron
+i.flaming_sword=Płonący miecz
+i.golden_amber=Złoty bursztyn
+i.golden_feather=Złote pióro
+i.golden_pendant=Złoty wisior
+i.healing_stone=Kamień leczenia
+i.regeneration_stone=Kamień regeneracji
+i.invisibility_cloak=Płaszcz niewidzialności
+i.iron_bubble=Żelazna bańka
+i.life_shard=Odłamek życia
+i.neptune_boots=Buty Neptuna
+i.neptune_chestplate=Napierśnik Neptuna
+i.neptune_gloves=Rękawice Neptuna
+i.neptune_helmet=Hełm Neptuna
+i.neptune_leggings=Nogawice Neptuna
+i.phoenix_boots=Buty feniksa
+i.phoenix_bow=Łuk feniksa
+i.phoenix_chestplate=Napierśnik feniksa
+i.phoenix_gloves=Rękawice feniksa
+i.phoenix_helmet=Hełm feniksa
+i.phoenix_leggings=Nogawice feniksa
+i.obsidian_boots=Obsydianowe buty
+i.obsidian_chestplate=Obsydianowy napierśnik
+i.obsidian_leggings=Obsydianowe nogawice
+i.pig_slayer=Pogromca świń
+i.sentry_boots=Buty strażnika
+i.shield_of_repulsion=Tarcza odbicia
+i.swet_ball=Kulka swetu
+i.swet_cape=Peleryna ze swetu
+i.valkyrie_hoe=Motyka Walkirii
+i.vampire_blade=Wampirze ostrze
+i.zanite_hoe=Zanitowa motyka
+i.golden_dart_shooter=Dmuchawka na złote strzałki
+i.poison_dart_shooter=Dmuchawka na trujące strzałki
+i.enchanted_dart_shooter=Dmuchawka na zaklęte strzałki
+i.leather_gloves=Skórzane rękawice
+i.chainmail_gloves=Kolcze rękawice
+i.diamond_gloves=Diamentowe rękawice
+i.netherite_gloves=Netherytowe rękawice
+[farmersdelight]
+b.bamboo_basket=Bambusowy kosz
+b.pumpkin_pie=Ciasto dyniowe
+i.pumpkin_pie_slice=Kawałek ciasta dyniowego
+i.onion_soup=Zupa cebulowa
+i.gleaming_salad=Miska lśniącej sałatki
+b.gleaming_salad_block=Lśniąca sałatka
+[aquamirae]
+i.maelstrom_vestige=Pamiątka po wirze
+=tooltip.aquamirae.maelstrom_vestige=Fragment miejsca, którego nikt nie miał znaleźć.
+=tooltip.aquamirae.abyssal_amethyst=Fragment światła, które mieszka w otchłani.
+[mrpg_lib]
+=attribute.name.mrpg_lib.armor_piercing=Przebicie pancerza
+=attribute.name.mrpg_lib.bleeding_chance=Szansa na krwawienie
+=attribute.name.mrpg_lib.burning_chance=Szansa na podpalenie
+=attribute.name.mrpg_lib.damage_reflect_modifier=Odbicie obrażeń
+=attribute.name.mrpg_lib.freeze_chance=Szansa na zamrożenie
+=attribute.name.mrpg_lib.lifesteal_modifier=Kradzież życia
+=attribute.name.mrpg_lib.poison_chance=Szansa na zatrucie
+=attribute.name.mrpg_lib.rage_modifier=Moc szału
+=attribute.name.mrpg_lib.spell_vampire=Kradzież życia czarami
+=attribute.name.mrpg_lib.stagger_chance=Szansa na zachwianie
+=attribute.name.mrpg_lib.stun_chance=Szansa na ogłuszenie
+=attribute.name.mrpg_lib.tenacity=Nieustępliwość
+f.bleeding=Krwawienie
+f.bleeding.description=Zadaje obrażenia z czasem.
+f.carve=Nacięcie
+f.carve.description=Mniej pancerza i większe otrzymywane obrażenia.
+f.fatal_poison=Śmiertelna trucizna
+f.fatal_poison.description=Trucizna, która może zabić, także nieumarłych.
+f.fear=Strach
+f.fear.description=Słabsze ciosy.
+f.frosted=Oszronienie
+f.frosted.description=Wolniejszy ruch.
+f.frozen_solid=Zamrożenie na kość
+f.frozen_solid.description=Nie może się ruszać ani atakować, a ciosy bolą bardziej.
+f.grievous_wounds=Ciężkie rany
+f.grievous_wounds.description=Słabsze leczenie i większe otrzymywane obrażenia.
+f.ignited=W płomieniach
+f.ignited.description=Płonie, nie może się ruszać ani atakować.
+f.molten_armor=Stopiony pancerz
+f.molten_armor.description=Mniej pancerza, a zbroja parzy.
+f.soaked=Przemoczenie
+f.soaked.description=Gasi ogień, ale mróz, błyskawice i woda bolą bardziej.
+f.stagger=Zachwianie
+f.stagger.description=Słabszy pancerz, ciosy i ruch.
+f.withers_curse=Klątwa Withera
+f.withers_curse.description=Większe otrzymywane obrażenia za każdy zły efekt.
+i.hardened_leather=Utwardzona skóra
+i.polar_bear_fur=Futro niedźwiedzia
+i.wolf_fur=Futro wilka
+i.aqua_stone=Runa wody
+i.nature_stone=Runa natury
+i.storm_stone=Runa powietrza
+i.terra_stone=Runa ziemi
+[witcher_rpg]
+a.equipment.silver_sword.title=I jak ci to srebro?
+a.equipment.silver_sword.description=Zdobądź srebrny miecz wiedźmiński!
+a.equipment.steel_sword.title=Trzy funty stali na obiad
+a.equipment.steel_sword.description=Zdobądź stalowy miecz wiedźmiński!
+a.equipment.witcher_armor_set.title=Z Kaer Morhen
+a.equipment.witcher_armor_set.description=Zdobądź cały zestaw z Kaer Morhen.
+a.path_choose_fencing.title=Uczeń Vesemira
+a.path_choose_fencing.description=Zrób księgę technik wiedźmińskich
+a.path_choose_signs.title=Skomplikowane gesty
+a.path_choose_signs.description=Zrób podręcznik znaków
+a.spell_cast_fencing_book.title=Szybkość, nie siła!
+a.spell_cast_fencing_book.description=Użyj techniki z księgi szermierki
+a.spell_cast_signs_book.title=Stal wygrywa bitwy, znaki o nich rozstrzygają!
+a.spell_cast_signs_book.description=Rzuć znak z podręcznika
+a.spell_master_fencing.title=Mistrz wiedźmiński!
+a.spell_master_fencing.description=Uzupełnij całą księgę technik
+a.spell_master_signs.title=Mistrz znaków!
+a.spell_master_signs.description=Uzupełnij cały podręcznik znaków
+a.spell_novice_fencing.title=Pierwsze lekcje szermierki
+a.spell_novice_fencing.description=Naucz się pierwszej techniki
+a.spell_novice_signs.title=Pierwszy znak
+a.spell_novice_signs.description=Naucz się pierwszego znaku
+f.adrenaline_burst.description=Więcej adrenaliny.
+f.adrenaline_gain.description=Każdy ładunek wzmacnia ciosy i znaki.
+f.aerondight_charge=Naładowany miecz
+f.aerondight_charge.description=Każdy ładunek wzmacnia znaki i krytyki czarów.
+f.axii.description=Ogłusza cel, a ciosy bolą go bardziej.
+f.axii_lethargy.description=Spowalnia cel.
+f.axii_puppet.description=Potwór przez chwilę walczy po twojej stronie i bije mocniej.
+f.azure_wrath=Lazurowy gniew
+f.azure_wrath.description=Blokuje leczenie i regenerację.
+f.battle_trance.description=Silniejsze ciosy, które szybciej budują adrenalinę.
+f.bear_school_medallion.description=Mniejsze otrzymywane obrażenia.
+f.counterattack_ready.description=Następny cios wręcz będzie dużo mocniejszy.
+f.enemy_knowledge=Znajomość wroga
+f.enemy_knowledge.description=Mniejsze obrażenia od wrogów, których przejrzałeś.
+f.feline_injury_master=Kocie rany
+f.feline_injury_master.description=Większe otrzymywane obrażenia i wolniejszy ruch.
+f.flood_of_anger.description=Silniejsze ciosy.
+f.footwork.description=Większa szansa na unik i szybszy ruch.
+f.igni_roll.description=Podpala ziemię wokół ciebie.
+f.iris_charge=Naładowany miecz
+f.iris_charge.description=Każdy ładunek wzmacnia ciosy i kradzież życia.
+f.monster_expert=Znawca potworów
+f.monster_expert.description=Każdy cios w przejrzany cel zwiększa jego otrzymywane obrażenia.
+f.muscle_memory.description=Szybsze ciosy.
+f.quen_active.description=Tarcza pochłania obrażenia i zdejmuje złe efekty.
+f.quen_discharge.description=Rani atakującego.
+f.quen_explosive.description=Pękająca tarcza rani i odrzuca wrogów.
+f.quen_shield.description=Tarcza pochłania obrażenia i zdejmuje złe efekty.
+f.resolve.description=Mniejsze otrzymywane obrażenia.
+f.rose_of_remembrance.description=Leczy 5% zdrowia co 2 sekundy.
+f.scorched.description=Wolniejszy ruch.
+f.sign_intensity.description=Silniejsze wszystkie znaki.
+f.strength_training.description=Silniejsze ciosy.
+f.sunstone.description=Silniejsze znaki.
+f.witcher_senses_exposed.description=Słabe punkty na widoku: ciosy krytyczne bolą bardziej.
+f.wolf_school_medallion.description=Ciosy wręcz zadają dodatkowe obrażenia magiczne.
+f.yrden_circle.description=Spowalnia, rani i więzi nieumarłych.
+f.yrden_glyph.description=Wolniejszy ruch.
+f.yrden_griffin_master=Yrden Gryfa
+f.yrden_griffin_master.description=Silniejsze znaki i mniejsze otrzymywane obrażenia.
+=enchantment.witcher_rpg.sign_intensity.desc=Wzmacnia wszystkie znaki
+=enchantment.witcher_rpg.sign_intensity.description=Wzmacnia wszystkie znaki
+e.yrden_magical_trap=Magiczna pułapka
+=equipment_set.witcher_rpg.grandmaster_feline=Arcymistrz Szkoły Kota
+=equipment_set.witcher_rpg.grandmaster_griffin=Arcymistrz Szkoły Gryfa
+=equipment_set.witcher_rpg.grandmaster_ursine=Arcymistrz Szkoły Niedźwiedzia
+=equipment_set.witcher_rpg.grandmaster_wolven=Arcymistrz Szkoły Wilka
+=equipment_set.witcher_rpg.mastercrafted_feline=Mistrz Szkoły Kota
+=equipment_set.witcher_rpg.mastercrafted_griffin=Mistrz Szkoły Gryfa
+=equipment_set.witcher_rpg.mastercrafted_ursine=Mistrz Szkoły Niedźwiedzia
+=equipment_set.witcher_rpg.mastercrafted_wolven=Mistrz Szkoły Wilka
+=filled_map.witcher_rpg.feline_hideouts=Poszukiwania: sprzęt Szkoły Kota
+=filled_map.witcher_rpg.griffin_hideouts=Poszukiwania: sprzęt Szkoły Gryfa
+=filled_map.witcher_rpg.ursine_hideouts=Poszukiwania: sprzęt Szkoły Niedźwiedzia
+=filled_map.witcher_rpg.wolven_hideouts=Poszukiwania: sprzęt Szkoły Wilka
+=smithing_template.witcher_rpg.enhanced.title=Diagram: ulepszony sprzęt wiedźmiński
+=smithing_template.witcher_rpg.enhanced.applies_to=Sprzęt wiedźmiński
+=smithing_template.witcher_rpg.enhanced.ingredients=Sztabka stali / srebra
+=smithing_template.witcher_rpg.superior.title=Diagram: doskonały sprzęt wiedźmiński
+=smithing_template.witcher_rpg.superior.applies_to=Ulepszony sprzęt wiedźmiński
+=smithing_template.witcher_rpg.superior.ingredients=Sztabka ciemnego żelaza / meteorytu
+=smithing_template.witcher_rpg.mastercrafted.title=Diagram: mistrzowski sprzęt wiedźmiński
+=smithing_template.witcher_rpg.mastercrafted.applies_to=Doskonały sprzęt wiedźmiński
+=smithing_template.witcher_rpg.mastercrafted.ingredients=Sztabka ciemnej stali / meteorytowego srebra
+=smithing_template.witcher_rpg.grandmaster.title=Diagram: arcymistrzowski sprzęt wiedźmiński
+=smithing_template.witcher_rpg.grandmaster.applies_to=Mistrzowski sprzęt wiedźmiński
+=smithing_template.witcher_rpg.grandmaster.ingredients=Sztabka dwimerytu
+=socket.witcher_rpg.glyph_socket=Gniazdo na glif
+=socket.witcher_rpg.runestone_socket=Gniazdo na kamień runiczny
+s.passives/bear_school_technique.name=Technika Szkoły Niedźwiedzia
+s.passives/bear_school_technique.description=Gdy dostajesz cios, przez {effect_duration} s otrzymujesz obrażenia mniejsze o {effect|witcher_rpg:bear_school_medallion|0||abs}.
+s.passives/cat_school_technique.name=Technika Szkoły Kota
+s.passives/cat_school_technique.description=Cele ze złym efektem dostają dodatkowe obrażenia, tym większe, im mniej mają zdrowia.
+s.passives/griffin_school_technique.name=Technika Szkoły Gryfa
+s.passives/griffin_school_technique.description=Rzucenie znaku skraca o połowę odnawianie wszystkich znaków.
+s.passives/wolf_school_technique.name=Technika Szkoły Wilka
+s.passives/wolf_school_technique.description=Po rzuceniu znaku przez 8 s każdy cios wręcz zadaje {damage} obrażeń magicznych.
+s.glyph_modifiers/greater_aard_glyph.name=Większy glif Aard
+s.glyph_modifiers/greater_aard_glyph.description=Szansa na krytyk Aarda: +{critical_chance_bonus}
+s.glyph_modifiers/greater_axii_glyph.name=Większy glif Axii
+s.glyph_modifiers/greater_axii_glyph.description=Axii działa dłużej o {effect_duration_add} s
+s.glyph_modifiers/greater_igni_glyph.name=Większy glif Igni
+s.glyph_modifiers/greater_igni_glyph.description=Obrażenia krytyczne Igni: +{critical_damage_bonus}
+s.glyph_modifiers/greater_quen_glyph.name=Większy glif Quen
+s.glyph_modifiers/greater_quen_glyph.description=Quen jest silniejszy o {power_multiplier}
+s.glyph_modifiers/greater_yrden_glyph.name=Większy glif Yrden
+s.glyph_modifiers/greater_yrden_glyph.description=Yrden działa dłużej o {spawn_duration_add} s
+s.weapon_passives/aerondight_passive.name=Aerondight
+s.weapon_passives/aerondight_passive.description=Trafienia zadają dodatkowe obrażenia arkan i ładują miecz. Każdy ładunek: {effect|witcher_rpg:aerondight_charge|0|spell_power:critical_chance} szansy na krytyk czarów, {effect|witcher_rpg:aerondight_charge|1|spell_power:critical_damage} obrażeń krytycznych i {effect|witcher_rpg:aerondight_charge|2|witcher_rpg:sign_intensity} siły znaków. Do {effect_amplifier_cap} ładunków, każdy na {effect_duration} s.
+s.weapon_passives/iris_passive.name=Iris
+s.weapon_passives/iris_passive.description=Trafienia zadają dodatkowe obrażenia i ładują miecz. Każdy ładunek: {effect|witcher_rpg:iris_charge|0|minecraft:generic.attack_damage} obrażeń i {effect|witcher_rpg:iris_charge|1|mrpg_lib:lifesteal_modifier} kradzieży życia. Do {effect_amplifier_cap} ładunków, każdy na {effect_duration} s.
+s.weapon_passives/reach_of_the_damned_passive.name=Sięgacz przeklętych
+s.weapon_passives/reach_of_the_damned_passive.description=Ogromne dodatkowe obrażenia celom poniżej 50%% zdrowia.
+s.weapon_passives/silver_sword_passive.name=Srebrny miecz
+s.weapon_passives/silver_sword_passive.description=Dodatkowe obrażenia celom wrażliwym na srebro.
+s.trinket_passives/crystal_skull.name=Kryształowa czaszka
+s.trinket_passives/crystal_skull.description=Przy trafieniu: {trigger_chance} szans na kryształowe odłamki za {damage}.
+s.trinket_passives/pure_silver.name=Czyste srebro
+s.trinket_passives/pure_silver.description=Przy trafieniu podpala cele wrażliwe na srebro.
+s.trinket_passives/rose_of_remembrance.name=Róża pamięci
+s.trinket_passives/rose_of_remembrance.description=Gdy dostajesz obrażenia: {trigger_chance} szans na leczenie 5%% zdrowia przez {effect_duration} s.
+s.sunstone.name=Kamień słoneczny
+s.sunstone.description=Użycie: siła znaków +{effect|witcher_rpg:sunstone} na {effect_duration} s.
+s.equipment_set_modifiers/grandmaster_griffin.name=Arcymistrzowska technika Gryfa
+s.equipment_set_modifiers/grandmaster_griffin.description=W kręgu Yrden: siła znaków {effect|witcher_rpg:yrden_griffin_master|0|witcher_rpg:sign_intensity}, a otrzymywane obrażenia mniejsze o {effect|witcher_rpg:yrden_griffin_master|0|spell_engine:damage_taken|abs}.
+s.equipment_set_modifiers/improved_aard.name=Lepszy Aard
+s.equipment_set_modifiers/improved_aard.description=Aard odnawia się szybciej o {cooldown_duration_deduct} s
+s.equipment_set_modifiers/improved_yrden.name=Lepszy Yrden
+s.equipment_set_modifiers/improved_yrden.description=Yrden odnawia się szybciej o {cooldown_duration_deduct} s
+s.equipment_set_modifiers/improved_whirl.name=Lepszy młynek
+s.equipment_set_modifiers/improved_whirl.description=Młynek odnawia się szybciej o {cooldown_duration_deduct} s
+s.equipment_set_modifiers/improved_rend.name=Lepsze rozpłatanie
+s.equipment_set_modifiers/improved_rend.description=Szansa na krytyk rozpłatania: +{critical_chance_bonus}
+s.equipment_set_passives/grandmaster_feline.name=Arcymistrzowska technika Kota
+s.equipment_set_passives/grandmaster_feline.description=Trafienia w cele ze złym efektem ranią je: otrzymują więcej obrażeń i chodzą wolniej o {effect|witcher_rpg:feline_injury_master|0|spell_engine:damage_taken} przez {effect_duration} s.
+s.equipment_set_passives/grandmaster_ursine.name=Arcymistrzowska technika Niedźwiedzia
+s.equipment_set_passives/grandmaster_ursine.description=Gdy dostajesz obrażenia: {trigger_chance} szans na tarczę Quen ({effect|witcher_rpg:quen_shield}) na {effect_duration} s.
+s.equipment_set_passives/grandmaster_wolven.name=Arcymistrzowska technika Wilka
+s.equipment_set_passives/grandmaster_wolven.description=Aard zadaje celom w kręgu Yrden dodatkowe {damage} obrażeń.

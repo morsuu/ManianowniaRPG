@@ -70,23 +70,23 @@ hash = "51ed327f1317b4ca2482d86e1096c4803fff8eb6718a2b535e2fc88f8b516b63"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt1.snbt"
-hash = "2537b63851f194375c2dfe804a6f173c8f888d608fd045305e9b4fd636c186d3"
+hash = "0c04a2724218c11a0dcd7eb9f2512ee1c0d6196a7783d9647341bfa9db918a34"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt2.snbt"
-hash = "50b651dcc6399a984ce1e53b0f2cae52d5a227a0fa3653120246195ebd124b6e"
+hash = "9576e4b6b418b7d65d3cc09267a5dbecc4954e0e8500801af11de802b67754b6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt3.snbt"
-hash = "c66a36ca0a40113ff3effda159eb982510bbab65a3179655125d3b3ee00fe6bb"
+hash = "9845dab6efba8fbcb7dec4067437e784347882e46d46bf2b701bb903dd63ad14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt4.snbt"
-hash = "d6f31d99082e0df7fd0ee3e69fa81294c4c94086cca66d7ccc6aa55f7b397e50"
+hash = "359a181295d696cfcd71c097a124d49df5a98850d7f22a4ef3ac72a8d9385d6d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/akt5.snbt"
-hash = "8ade985b23f5d7eac616877667b85aeaf1df376259d45f0e0d33e6118ea7ea6f"
+hash = "b4ebb071cd194ba7f790eaec41838813268c120e544f1016f833a7cc4eb24f9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bestie.snbt"
@@ -118,7 +118,7 @@ hash = "06e9d44a9d380d2d2f2581aee5de5c47b62abb39f3607bc271fe9f31e1ce9518"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poczatek.snbt"
-hash = "101aa0a300b0a9eaf0a9963b87646aba3fab5463a9c7d6673116c4c2ecb95098"
+hash = "aa8cea3adfd24a79fae18c7426d4d3db7771b7bd60914d15965d660565aed2b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sklep.snbt"
@@ -134,11 +134,11 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d47e6b02da514478be60a1bbc57dca3c97a3338cbf3b1dba9bec0c4d2bb4f2d4"
+hash = "312e8e989f74df0db9419808ad5a96a32eceb17e180694b53b63601ef91fb1a1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "d47e6b02da514478be60a1bbc57dca3c97a3338cbf3b1dba9bec0c4d2bb4f2d4"
+hash = "312e8e989f74df0db9419808ad5a96a32eceb17e180694b53b63601ef91fb1a1"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
@@ -769,6 +769,30 @@ file = "config/puffish_skills/config.json"
 hash = "09036fbc52f21e9eaa947d220d59b6eb5e6d6b5abcc4b082f262f74e32a1d335"
 
 [[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_large.png"
+hash = "9fd3f9623a82cd30d6ae59f32a74f90f212bb391e9a7cfb7d2a3e32155bb4b93"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_large_right.png"
+hash = "78649dcda0ff37ce67204ec0cc07ba367c479471bd27e4bb61e57522903e1256"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_medium.png"
+hash = "4bc8a8c215c2c0f3dd5255726b3ebfd62bc37c6e0cee19a0cec60a19f6a0833a"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_medium_right.png"
+hash = "e293c50b924c1ce2178c1b5f1cf5ed7c9a42258d42f2b8590db3a8ec4af14d0a"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_small.png"
+hash = "e12993358ee4bc43e7391abc55507c52ba54ed94eddf32e43d1c597c0661c005"
+
+[[files]]
+file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_small_right.png"
+hash = "ec1573e31d41ba1929affd9228b965cee75d449f92130df497030a543ee9440f"
+
+[[files]]
 file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
 hash = "80d474e93b0e35cd4ac1d8427839f0b59ae5b19bb48d5a475e504fb9e06da090"
 
@@ -1143,6 +1167,10 @@ hash = "cee06aa427eb83b043c3cdf735354531586560260878f7ac7e0e3f2f3bd57b27"
 [[files]]
 file = "kubejs/assets/manianownia/lang/pl_pl.json"
 hash = "cee06aa427eb83b043c3cdf735354531586560260878f7ac7e0e3f2f3bd57b27"
+
+[[files]]
+file = "kubejs/assets/manianownia_pl/lang/pl_pl.json"
+hash = "3bf0718b50af3166519cbe4ba2d11b13fd2c443498f46ac3c3ddcbceed1f3f32"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
@@ -1577,6 +1605,18 @@ file = "kubejs/data/legendary_monsters/tags/worldgen/biome/has_structure/ruined_
 hash = "f902667191f3770e17381faf4c8f42f2b871d804260ed9c1feb698d5ded061be"
 
 [[files]]
+file = "kubejs/data/manianownia/easy_npc/preset/humanoid/kapitan.npc.snbt"
+hash = "89a3f42a3e8e95e7b29b359de77cddc55975fd64adc42fdc39f6fe39749b9a7b"
+
+[[files]]
+file = "kubejs/data/manianownia/easy_npc/preset/humanoid_slim/kowalka.npc.snbt"
+hash = "de1538847c852d256103e3e551a4c16fe7fc7e54c484fc599544fb5171963d63"
+
+[[files]]
+file = "kubejs/data/manianownia/easy_npc/preset/humanoid_slim/mira.npc.snbt"
+hash = "5fb5a3fe13e083e4dd267fef3a41e6caeaefbd1b35836687061f01e2beb2a62b"
+
+[[files]]
 file = "kubejs/data/manianownia/tags/entity_type/bossowie.json"
 hash = "f5820d586d06ce22c1bbe61abea7de23b44d567f03b4f8b3fe4cfa1d85f98f2d"
 
@@ -1593,6 +1633,10 @@ file = "kubejs/server_scripts/a_dane_gui.js"
 hash = "39ef7de6777134e99b310c06d4d0619063dde2a81abbdfb5e95d69b9ba81f056"
 
 [[files]]
+file = "kubejs/server_scripts/a_dane_postaci.js"
+hash = "dd0ac5e1138a29e1f2ae89b5ad93fab91c2af4516393088ac89014d1ed1fb363"
+
+[[files]]
 file = "kubejs/server_scripts/bossowie.js"
 hash = "48ff0a02e106ea7f5a3a27be09d1ca3890244de4e634c4aeca03efde03d3c748"
 
@@ -1603,6 +1647,10 @@ hash = "f74a3b7d8fc3e6e176045df8cfda1b1bd86731ed992bc30ea8da809eb01468d0"
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
 hash = "1631c8c7d2837b09b9791481be4451298b5521bf8b6dd2827c21efce151fefa3"
+
+[[files]]
+file = "kubejs/server_scripts/oboz.js"
+hash = "44e2e6343e4bed938b48c87b9e22cffeb88a094bc664b16406059cc591a7fc14"
 
 [[files]]
 file = "kubejs/server_scripts/okna.js"

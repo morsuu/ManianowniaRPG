@@ -32,6 +32,17 @@
 		""
 		"Klasę i poziom widać przy twoim nicku, a bossowie dają ci łup pod TWOJĄ klasę."
 	]
+	"task.3E2CE9437ABBD0EA.title": "Porozmawiaj z kapitanem Boguszem"
+	"task.3A875E9A7E72773B.title": "Porozmawiaj z kowalką Dobrawą"
+	"task.5A30F48E98F36C6B.title": "Porozmawiaj z Mirą"
+	"quest.174FEE25E3EDB3BA.title": "Obóz przy ognisku"
+	"quest.174FEE25E3EDB3BA.quest_desc": [
+		"Blisko miejsca, w którym zaczynasz, stoi obóz. Drogę pokaże komenda /oboz."
+		""
+		"Kapitan Bogusz zawsze powie, co dalej w kampanii. Kowalka Dobrawa naprawi sprzęt i doradzi, w co się ubrać. Mira zna się na klasach, czarach i drzewkach."
+		""
+		"Wrócisz tu z każdego Kamienia podróżnego, wybierając „Obóz Bogusza”."
+	]
 	"task.5062D6FC65D5EEC4.title": "Księga założona"
 	"quest.15DFD45A4F0E68A4.title": "Pierwszy czar"
 	"quest.15DFD45A4F0E68A4.quest_desc": [
@@ -175,6 +186,13 @@
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
+	"task.3BEC5F5095125E10.title": "Porozmawiaj z kapitanem Boguszem"
+	"quest.5AB9BB400F676809.title": "Raport z Pogranicza"
+	"quest.5AB9BB400F676809.quest_desc": [
+		"Licz nie żyje. Kapitan powinien o tym usłyszeć od ciebie."
+		""
+		"Drogę do obozu pokaże /oboz."
+	]
 	"chapter.5D300328065BE180.title": "Akt II: Morze i piaski"
 	"chapter.5D300328065BE180.chapter_subtitle": [
 		"Drugie rozdarcie"
@@ -278,6 +296,13 @@
 		"Użyj naszyjnika na wielkim szkielecie w sercu piramidy. Ancient Remnant szarżuje i zasypuje piachem. Trzymajcie się rozproszeni."
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
+	]
+	"task.1908EB8425DF1726.title": "Porozmawiaj z kapitanem Boguszem"
+	"quest.3EA70460ECC4244B.title": "Raport znad morza i piasków"
+	"quest.3EA70460ECC4244B.quest_desc": [
+		"Czerw, Kraken i piramida z głowy. Opowiedz o tym przy ognisku."
+		""
+		"Drogę do obozu pokaże /oboz."
 	]
 	"chapter.5F775041268B266C.title": "Akt III: Piekło"
 	"chapter.5F775041268B266C.chapter_subtitle": [
@@ -403,6 +428,13 @@
 		""
 		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
+	"task.3316397AEBA24423.title": "Porozmawiaj z kapitanem Boguszem"
+	"quest.1D01A80AC6090155.title": "Raport z Piekła"
+	"quest.1D01A80AC6090155.quest_desc": [
+		"Ignis zgasł. Kapitan nie wierzył, że wrócicie w komplecie."
+		""
+		"Drogę do obozu pokaże /oboz."
+	]
 	"chapter.13EE90EA659316E5.title": "Akt IV: Niebo"
 	"chapter.13EE90EA659316E5.chapter_subtitle": [
 		"Czwarte rozdarcie"
@@ -482,6 +514,13 @@
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
+	"task.3F9D4563A030DEAD.title": "Porozmawiaj z kapitanem Boguszem"
+	"quest.35041B54BE27C90C.title": "Raport z Nieba"
+	"quest.35041B54BE27C90C.quest_desc": [
+		"Słońce znowu świeci normalnie. Powiedz w obozie, dlaczego."
+		""
+		"Drogę do obozu pokaże /oboz."
+	]
 	"chapter.797EDBD9678A69F3.title": "Akt V: Pustka"
 	"chapter.797EDBD9678A69F3.chapter_subtitle": [
 		"Źródło rozdarcia"
@@ -555,6 +594,13 @@
 		"Kompas Odkrywcy: wpisz „Stacja Kosmiczna”"
 		""
 		"Duży boss: zalicza każdemu, kto choć raz go trafi."
+	]
+	"task.1F51742962159B8C.title": "Porozmawiaj z kapitanem Boguszem"
+	"quest.7C6121D09C011BCC.title": "Ostatni raport"
+	"quest.7C6121D09C011BCC.quest_desc": [
+		"Lewiatan nie żyje. Ktoś czeka na te słowa, odkąd rozbił obóz."
+		""
+		"Drogę do obozu pokaże /oboz."
 	]
 	"chapter.1854B10E001F9BF2.title": "Mityczni"
 	"chapter.1854B10E001F9BF2.chapter_subtitle": [

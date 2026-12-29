@@ -12,7 +12,6 @@
 - Liczby bossow sa wstepne, do strojenia po graniu.
 - Questy: `python3 narzedzia/questy.py` (15 rozdzialow). ID sprawdzane z narzedzia/dane/zrzut_*.json; po zmianie modow odswiez zrzuty. Postep wspolny dla druzyny FTB, nagrody osobiste. Bossowie zaliczani tagami `ubity_*`.
 - Dom: kubejs/server_scripts/dom.js, klucz na lozku, 12 kategorii po 3 pkt + 1 za rodzaj ozdoby, progi 15/32/50/70/90.
-- Easy NPC jest w paczce, ale jeszcze bez uzycia (kandydat na NPC kampanii albo do wyciecia).
 
 ## 0.5.0: zasady postępu, okna, styl
 - Questy: każdy osobno (drużyny FTB zablokowane w `okna.js`). Duży boss zalicza i daje łup każdemu, kto trafił choć raz; mniejszy boss (`MALI` w `bossowie.py`) zalicza tylko dobijającemu, łup dostają wszyscy trafiający.
@@ -27,3 +26,8 @@
 - `nazwy_budowli.py`: polskie nazwy w Kompasie Odkrywcy = nazwy w questach. `lint.py` szuka martwych odwołań.
 - Bosses'Rise (Yeti, Kraken, Rycerz) znika bez zdarzenia śmierci: `zniknalBoss` w `bossowie.js` łapie EntityLeaveLevelEvent.
 - Gwiazda dusz co 12 zabójstw (4 ołtarze w wieży). Smok Kresu x2.6, Wither x1.5 zdrowia.
+
+## 0.7.0: napisy i obóz
+- `tlumacz_reszte.py <katalog modów>`: ręczne napisy z `dane/tlumaczenia/*.txt` + składane nazwy mebli i dachów -> kubejs/assets/manianownia_pl. Pilnuje kluczy i znaczników (%s, {x}). Celowo pominięte: ustawienia modów, jaja spawnujące, podpisy dźwięków.
+- `postacie.py`: presety Easy NPC (Bogusz, Dobrawa, Mira). Presety MUSZĄ leżeć w `data/<ns>/easy_npc/preset/`. Easy NPC sprawdza tylko, że gracz MA tag, więc etapy rozmów liczy `oboz.js` (`etap_*`, dane w `a_dane_postaci.js`).
+- `oboz.js`: obóz stawia się sam przy pierwszym wejściu gracza, do 56 kratek od startu, na płaskim i niezabudowanym terenie. `/oboz` podaje miejsce, `/rpg oboz` (OP) stawia go tam, gdzie stoisz.

@@ -1,0 +1,123 @@
+// ManianowniaRPG: oboz kampanii przy punkcie startu. Trzy postacie (narzedzia/postacie.py), kamien podrozny i ognisko.
+const NATURALNE = /grass_block|dirt|podzol|mycelium|(^|:|_)sand$|sandstone|stone$|gravel|moss_block|terracotta|snow_block|granite|diorite|andesite|calcite|mud$|clay$/
+const PRZESTRZEN = /air$|grass$|fern$|flower|poppy|dandelion|tulip|daisy|bluet|orchid|allium|cornflower|lilac|peony|rose_bush|lily_of|bush$|^minecraft:snow$|vine|mushroom$|leaf_litter|petals/
+const $HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
+const $WA = Java.loadClass('net.blay09.mods.waystones.api.WaystonesAPI')
+const $WV = Java.loadClass('net.blay09.mods.waystones.api.WaystoneVisibility')
+const obozDane = s => { const pd = s.persistentData; if (!pd.contains('mrpg_oboz')) pd.put('mrpg_oboz', {}); return pd.getCompound('mrpg_oboz') }
+const ziemia = (l, x, z) => {
+  let y = l.getHeight($HM.WORLD_SURFACE, x, z)
+  for (let i = 0; i < 4 && y > l.minBuildHeight + 1 && PRZESTRZEN.test(String(l.getBlock(x, y - 1, z).id)); i++) y--
+  return y
+}
+// ocena placu 9x9: roznica wysokosci albo -1, gdy woda, drzewo lub cos zbudowanego
+const ocenPlac = (l, x, z) => {
+  let mn = 999, mx = -999, suma = 0, n = 0
+  for (let dx = -4; dx <= 4; dx += 2) for (let dz = -4; dz <= 4; dz += 2) {
+    let y = ziemia(l, x + dx, z + dz)
+    if (!NATURALNE.test(String(l.getBlock(x + dx, y - 1, z + dz).id))) return null
+    mn = Math.min(mn, y); mx = Math.max(mx, y); suma += y; n++
+  }
+  return { r: mx - mn, y: Math.round(suma / n) }
+}
+const szukajPlacu = (l, sx, sz) => {
+  let naj = null
+  for (let r = 8; r <= 56; r += 6) {
+    for (let k = 0; k < 16; k++) {
+      let x = Math.round(sx + r * Math.cos(k * Math.PI / 8)), z = Math.round(sz + r * Math.sin(k * Math.PI / 8)), o = ocenPlac(l, x, z)
+      if (o && (!naj || o.r < naj.r)) naj = { x: x, y: o.y, z: z, r: o.r }
+    }
+    if (naj && naj.r <= 1) return naj
+  }
+  return naj && naj.r <= 5 ? naj : null
+}
+const postawOboz = (s, l, x, y, z) => {
+  const k = c => s.runCommandSilent('execute in ' + l.dimension + ' run ' + c)
+  const b = (dx, dy, dz, id) => k(`setblock ${x + dx} ${y + dy} ${z + dz} ${id}`)
+  k(`forceload add ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
+  k(`kill @e[tag=mrpg_oboz]`)
+  k(`fill ${x - 4} ${y} ${z - 4} ${x + 4} ${y + 6} ${z + 4} air`)
+  k(`fill ${x - 4} ${y - 4} ${z - 4} ${x + 4} ${y - 2} ${z + 4} dirt keep`)
+  k(`fill ${x - 4} ${y - 1} ${z - 4} ${x + 4} ${y - 1} ${z + 4} coarse_dirt`)
+  for (let dx = -4; dx <= 4; dx++) for (let dz = -4; dz <= 4; dz++) {
+    let d = Math.abs(dx) + Math.abs(dz)
+    if (d >= 7) b(dx, -1, dz, 'grass_block'); else if ((dx * 7 + dz * 13 + 91) % 3 == 0) b(dx, -1, dz, 'dirt_path')
+  }
+  b(0, 0, 0, 'campfire'); b(2, 0, 1, 'spruce_log[axis=z]'); b(2, 0, 0, 'spruce_log[axis=z]'); b(-2, 0, 0, 'spruce_log[axis=z]'); b(-2, 0, 1, 'spruce_log[axis=z]')
+  // namiot Miry
+  ;[[-4, -4], [-1, -4], [-4, -2], [-1, -2]].forEach(q => { b(q[0], 0, q[1], 'spruce_fence'); b(q[0], 1, q[1], 'spruce_fence') })
+  for (let dx = -4; dx <= -1; dx++) for (let dz = -4; dz <= -2; dz++) b(dx, 2, dz, (dx + 4) % 2 == 0 ? 'purple_wool' : 'yellow_wool')
+  b(-4, 0, -3, 'bookshelf'); b(-1, 0, -3, 'lectern[facing=south]'); b(-2, 0, -4, 'purple_carpet'); b(-3, 0, -4, 'purple_carpet')
+  // kuznia
+  b(4, 0, -4, 'blast_furnace[facing=south,lit=true]'); b(3, 0, -4, 'smithing_table'); b(4, 0, -3, 'anvil[facing=north]'); b(2, 0, -4, 'barrel[facing=up]'); b(4, 1, -4, 'lantern')
+  // kamien podrozny, sztandary, latarnie
+  b(0, 0, -4, 'waystones:waystone[facing=south,half=lower]'); b(0, 1, -4, 'waystones:waystone[facing=south,half=upper]')
+  s.scheduleInTicks(10, () => {
+    try { $WA.getWaystoneAt(l, new BlockPos(x, y, z - 4)).ifPresent(w => { w.setName(Text.of('Obóz Bogusza')); w.setVisibility($WV.GLOBAL) }) } catch (err) { console.error('Oboz: kamien ' + err) }
+  })
+  ;[[-4, 4], [4, 4]].forEach(q => { b(q[0], 0, q[1], 'spruce_fence'); b(q[0], 1, q[1], 'spruce_fence'); b(q[0], 2, q[1], 'lantern') })
+  b(-3, 0, 4, 'purple_banner[rotation=0]'); b(3, 0, 4, 'purple_banner[rotation=0]')
+  // poprzednie postacie (po przestawieniu obozu) znikaja, nowe dostaja znacznik
+  ;[['humanoid/kapitan', 0, 2], ['humanoid_slim/kowalka', 3, -2], ['humanoid_slim/mira', -2, -3]].forEach(n => {
+    let gdzie = `${x + n[1] + 0.5} ${y} ${z + n[2] + 0.5}`
+    k(`easy_npc preset import_new data manianownia:easy_npc/preset/${n[0]}.npc.snbt ${gdzie}`)
+    k(`execute positioned ${gdzie} run tag @e[type=easy_npc:${n[0].split('/')[0]},distance=..1.5] add mrpg_oboz`)
+  })
+  k(`forceload remove ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
+  const d = obozDane(s); d.putBoolean('jest', true); d.putInt('x', x); d.putInt('y', y); d.putInt('z', z)
+}
+const gdzieOboz = p => {
+  const d = obozDane(p.server)
+  if (!d.getBoolean('jest')) { p.tell(Text.of('Nie ma jeszcze obozu. Admin postawi go komendą /rpg oboz.').yellow()); return 0 }
+  p.tell(Text.of(`Obóz kapitana Bogusza: x ${d.getInt('x')}, z ${d.getInt('z')}. Wrócisz tu z każdego Kamienia podróżnego.`).gold()); return 1
+}
+PlayerEvents.loggedIn(e => {
+  const s = e.server, d = obozDane(s)
+  if (d.getBoolean('jest') || d.getInt('proby') >= 3) return
+  s.scheduleInTicks(60, () => {
+    if (d.getBoolean('jest')) return
+    const l = s.overworld(), sp = l.getSharedSpawnPos(), m = szukajPlacu(l, sp.getX(), sp.getZ())
+    d.putInt('proby', d.getInt('proby') + 1)
+    if (!m) { console.warn('Oboz: brak plaskiego miejsca przy starcie'); return }
+    postawOboz(s, l, m.x, m.y, m.z)
+    s.players.forEach(p => gdzieOboz(p))
+  })
+})
+
+// oplaty w monetach
+const zaplac = (p, id, n) => {
+  if (p.inventory.count(id) < n) { p.tell(Text.of('Masz za mało monet w ekwipunku (wyjmij je z portfela).').red()); return false }
+  p.server.runCommandSilent(`clear ${p.username} ${id} ${n}`); return true
+}
+const napraw = p => {
+  const i = p.mainHandItem
+  if (i.isEmpty() || !i.isDamageableItem()) { p.tell(Text.of('Weź do ręki to, co mam naprawić.').yellow()); return 0 }
+  if (!i.isDamaged()) { p.tell(Text.of('Przecież to jest jak nowe.').yellow()); return 0 }
+  if (!zaplac(p, 'lightmanscurrency:coin_iron', 4)) return 0
+  i.setDamageValue(0); p.server.runCommandSilent(`execute at ${p.username} run playsound minecraft:block.anvil.use player ${p.username} ~ ~ ~ 0.7 1`)
+  p.tell(Text.of('Jak nowe. Następnym razem bij wroga, nie skały.').green()); return 1
+}
+const zwrotPlatny = p => zaplac(p, 'lightmanscurrency:coin_iron', 5) ? zwrotPunktow(p) : 0
+ServerEvents.commandRegistry(e => {
+  const C = e.commands, A = e.arguments
+  e.register(C.literal('oboz').executes(c => gdzieOboz(c.source.playerOrException)))
+  const op = C.literal('rpg').requires(s => s.hasPermission(2))
+  const dla = (n, fn) => op.then(C.literal(n).then(C.argument('gracz', A.PLAYER.create(e)).executes(c => fn(A.PLAYER.getResult(c, 'gracz')))))
+  const jako = (n, kom) => dla(n, p => { p.server.scheduleInTicks(3, () => p.server.runCommandSilent(`execute as ${p.username} run ${kom}`)); return 1 })
+  dla('napraw', napraw); dla('zwrot_platny', zwrotPlatny); jako('okno_klas', 'klasa'); jako('okno_podklas', 'podklasa'); jako('ksiega', 'ftbquests open_book')
+  op.then(C.literal('oboz').executes(c => { const p = c.source.playerOrException, q = p.blockPosition(); postawOboz(p.server, p.level, q.getX(), q.getY(), q.getZ()); return gdzieOboz(p) }))
+  e.register(op)
+})
+
+// etap rozmowy: pierwszy krok, ktorego gracz jeszcze nie ma (dane z narzedzia/postacie.py)
+const ustawEtapy = p => {
+  Object.keys(ETAPY_POSTACI).forEach(kto => {
+    let akt = ''
+    ETAPY_POSTACI[kto].forEach(k => { if (akt === '' && !p.tags.contains(k[1]) && (k[2] === '' || p.tags.contains(k[2]))) akt = k[0] })
+    ETAPY_POSTACI[kto].forEach(k => {
+      let t = 'etap_' + kto + '_' + k[0], jest = p.tags.contains(t)
+      if (k[0] === akt) { if (!jest) p.addTag(t) } else if (jest) p.removeTag(t)
+    })
+  })
+}
+PlayerEvents.tick(e => { if (e.player.tickCount % 20 == 7 && !e.player.level.isClientSide()) ustawEtapy(e.player) })
