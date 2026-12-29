@@ -1814,7 +1814,7 @@ hash = "1c9e5a975b0770114cf16a0e6c41e9ea4fedeac89442d2197d478f4c2da43af1"
 
 [[files]]
 file = "kubejs/server_scripts/oboz.js"
-hash = "b97b7c2deef1b602d6302c6d8c46b85734062969cd5d04434504df1256eb139e"
+hash = "502ec0018ff9becc97faed38734b00763d2f6d1a87e7cf57c4177be0ddcc8feb"
 
 [[files]]
 file = "kubejs/server_scripts/okna.js"

@@ -5,31 +5,39 @@ const $HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const $WA = Java.loadClass('net.blay09.mods.waystones.api.WaystonesAPI')
 const $WV = Java.loadClass('net.blay09.mods.waystones.api.WaystoneVisibility')
 const obozDane = s => { let pd = s.persistentData; if (!pd.contains('mrpg_oboz')) pd.put('mrpg_oboz', {}); return pd.getCompound('mrpg_oboz') }
+const DRZEWA = /_log$|_wood$|leaves$|wart_block$|_stem$|mushroom_block$|^minecraft:(bamboo|cactus|sugar_cane|pumpkin|melon|cocoa)$/
+const WODA = /^minecraft:(water|seagrass|tall_seagrass|kelp|kelp_plant|ice|packed_ice|blue_ice|frosted_ice|lily_pad|bubble_column)$/
+// schodzi przez trawe i drzewa do gruntu: { y: pierwsza wolna kratka, drzewo, woda } albo null, gdy cos tu zbudowano
 const ziemia = (l, x, z) => {
-  let y = l.getHeight($HM.WORLD_SURFACE, x, z)
-  for (let i = 0; i < 4 && y > l.minBuildHeight + 1 && PRZESTRZEN.test(String(l.getBlock(x, y - 1, z).id)); i++) y--
-  return y
-}
-// ocena placu 9x9: roznica wysokosci albo -1, gdy woda, drzewo lub cos zbudowanego
-const ocenPlac = (l, x, z) => {
-  let mn = 999, mx = -999, suma = 0, n = 0
-  for (let dx = -4; dx <= 4; dx += 2) for (let dz = -4; dz <= 4; dz += 2) {
-    let y = ziemia(l, x + dx, z + dz)
-    if (!NATURALNE.test(String(l.getBlock(x + dx, y - 1, z + dz).id))) return null
-    mn = Math.min(mn, y); mx = Math.max(mx, y); suma += y; n++
+  let y = l.getHeight($HM.WORLD_SURFACE, x, z), drzewo = 0
+  for (let i = 0; i < 48 && y > l.minBuildHeight + 1; i++) {
+    let id = String(l.getBlock(x, y - 1, z).id)
+    if (DRZEWA.test(id)) drzewo = 1
+    else if (!PRZESTRZEN.test(id)) return WODA.test(id) ? { y: y, drzewo: drzewo, woda: 1 } : NATURALNE.test(id) ? { y: y, drzewo: drzewo, woda: 0 } : null
+    y--
   }
-  return { r: mx - mn, y: Math.round(suma / n) }
+  return null
 }
+// ocena placu 9x9 (mniej = lepiej): roznica wysokosci, potem drzewa, na koncu woda
+const ocenPlac = (l, x, z) => {
+  let mn = 999, mx = -999, suma = 0, n = 0, drz = 0, wod = 0
+  for (let dx = -4; dx <= 4; dx += 2) for (let dz = -4; dz <= 4; dz += 2) {
+    let g = ziemia(l, x + dx, z + dz); if (!g) return null
+    mn = Math.min(mn, g.y); mx = Math.max(mx, g.y); suma += g.y; n++; drz += g.drzewo; wod += g.woda
+  }
+  return { r: mx - mn, y: Math.round(suma / n), ocena: (mx - mn) + drz * 0.15 + wod * 2 }
+}
+// coraz szersze kregi: pierwsze bardzo dobre miejsce wygrywa, a jak takiego nie ma, najlepsze ze sprawdzonych
 const szukajPlacu = (l, sx, sz) => {
   let naj = null
-  for (let r = 8; r <= 56; r += 6) {
+  for (let r = 8; r <= 104; r += 8) {
     for (let k = 0; k < 16; k++) {
       let x = Math.round(sx + r * Math.cos(k * Math.PI / 8)), z = Math.round(sz + r * Math.sin(k * Math.PI / 8)), o = ocenPlac(l, x, z)
-      if (o && (!naj || o.r < naj.r)) naj = { x: x, y: o.y, z: z, r: o.r }
+      if (o && (!naj || o.ocena + r / 40 < naj.ocena)) naj = { x: x, y: o.y, z: z, r: o.r, ocena: o.ocena + r / 40 }
     }
-    if (naj && naj.r <= 1) return naj
+    if (naj && naj.ocena <= 2 + r / 16) return naj
   }
-  return naj && naj.r <= 5 ? naj : null
+  return naj
 }
 const postawPostacie = (k, x, y, z) => {
   // poprzednie postacie (po przestawieniu obozu) znikaja, nowe dostaja znacznik
@@ -51,8 +59,10 @@ const postawOboz = (s, l, x, y, z) => {
   let b = (dx, dy, dz, id) => k(`setblock ${x + dx} ${y + dy} ${z + dz} ${id}`)
   k(`forceload add ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
   k(`kill @e[tag=mrpg_oboz]`)
-  k(`fill ${x - 4} ${y} ${z - 4} ${x + 4} ${y + 6} ${z + 4} air`)
-  k(`fill ${x - 4} ${y - 4} ${z - 4} ${x + 4} ${y - 2} ${z + 4} dirt keep`)
+  // drzewa nad placem i tuz obok (zeby nie wisialy korony), potem sam plac i nasyp pod nim
+  for (let h = 0; h < 32; h += 8) ['#minecraft:logs', '#minecraft:leaves'].forEach(t => k(`fill ${x - 7} ${y + h} ${z - 7} ${x + 7} ${y + h + 7} ${z + 7} air replace ${t}`))
+  k(`fill ${x - 4} ${y} ${z - 4} ${x + 4} ${y + 11} ${z + 4} air`)
+  k(`fill ${x - 4} ${y - 12} ${z - 4} ${x + 4} ${y - 2} ${z + 4} dirt keep`)
   k(`fill ${x - 4} ${y - 1} ${z - 4} ${x + 4} ${y - 1} ${z + 4} coarse_dirt`)
   for (let dx = -4; dx <= 4; dx++) for (let dz = -4; dz <= 4; dz++) {
     let d = Math.abs(dx) + Math.abs(dz)
@@ -81,18 +91,21 @@ const gdzieOboz = p => {
   if (!d.getBoolean('jest')) { p.tell(Text.of('Nie ma jeszcze obozu. Admin postawi go komendą /rpg oboz.').yellow()); return 0 }
   p.tell(Text.of(`Obóz kapitana Bogusza: x ${d.getInt('x')}, z ${d.getInt('z')}. Wrócisz tu z każdego Kamienia podróżnego.`).gold()); return 1
 }
+// oboz staje sam, zanim ktokolwiek wejdzie: szukanie miejsca wczytuje teren i na chwile zatrzymuje serwer
+const znajdzOboz = s => {
+  let d = obozDane(s); if (d.getBoolean('jest')) return true
+  let l = s.overworld(), sp = l.getSharedSpawnPos(), m = szukajPlacu(l, sp.getX(), sp.getZ())
+  if (!m) { console.warn('Oboz: brak miejsca w promieniu 104 kratek od startu. Postaw go komenda /rpg oboz.'); return false }
+  postawOboz(s, l, m.x, m.y, m.z)
+  // nowi gracze zaczynaja przy obozie
+  s.runCommandSilent(`setworldspawn ${m.x} ${m.y} ${m.z + 6}`); s.runCommandSilent('gamerule spawnRadius 2')
+  console.info('Oboz: x ' + m.x + ' y ' + m.y + ' z ' + m.z + ', ocena miejsca ' + m.ocena.toFixed(1)); return true
+}
+let obozSprawdzony = false
+ServerEvents.tick(e => { if (obozSprawdzony || e.server.tickCount < 60) return; obozSprawdzony = true; znajdzOboz(e.server) })
 PlayerEvents.loggedIn(e => {
-  let s = e.server, d = obozDane(s)
-  odswiezPostacie(s)
-  if (d.getBoolean('jest') || d.getInt('proby') >= 3) return
-  s.scheduleInTicks(60, () => {
-    if (d.getBoolean('jest')) return
-    let l = s.overworld(), sp = l.getSharedSpawnPos(), m = szukajPlacu(l, sp.getX(), sp.getZ())
-    d.putInt('proby', d.getInt('proby') + 1)
-    if (!m) { console.warn('Oboz: brak plaskiego miejsca przy starcie'); return }
-    postawOboz(s, l, m.x, m.y, m.z)
-    s.players.forEach(p => gdzieOboz(p))
-  })
+  let s = e.server; odswiezPostacie(s)
+  s.scheduleInTicks(100, () => { let p = e.player, d = dane(s, p.uuid.toString()); if (!d.getBoolean('zna_oboz') && obozDane(s).getBoolean('jest')) { d.putBoolean('zna_oboz', true); gdzieOboz(p) } })
 })
 
 const napraw = p => {
@@ -111,6 +124,7 @@ ServerEvents.commandRegistry(e => {
   let dla = (n, fn) => op.then(C.literal(n).then(C.argument('gracz', A.PLAYER.create(e)).executes(c => fn(A.PLAYER.getResult(c, 'gracz')))))
   let jako = (n, kom) => dla(n, p => { p.server.scheduleInTicks(3, () => p.server.runCommandSilent(`execute as ${p.username} run ${kom}`)); return 1 })
   dla('napraw', napraw); dla('zwrot_platny', zwrotPlatny); jako('okno_klas', 'klasa'); jako('okno_podklas', 'podklasa'); jako('ksiega', 'ftbquests open_book')
+  op.then(C.literal('oboz_szukaj').executes(c => { let d = obozDane(c.source.server); d.putBoolean('jest', false); return znajdzOboz(c.source.server) ? 1 : 0 }))
   op.then(C.literal('oboz').executes(c => { let p = c.source.playerOrException, q = p.blockPosition(); postawOboz(p.server, p.level, q.getX(), q.getY(), q.getZ()); return gdzieOboz(p) }))
   e.register(op)
 })

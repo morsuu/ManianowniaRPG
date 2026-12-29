@@ -55,3 +55,7 @@
 - Martwe w tej paczce: spell_power lightning/soul/air/water/earth/nature, kryształy ulepszeń mrpg_lib. Klejnoty podmienione, zaklęcia typhoon/stonebloom i kryształy wycięte z tagów (`martwe.js`). Nie usuwać zaklęć ani klejnotów z rejestru: przedmioty graczy by przepadły.
 - Tytuły: `atak` i `szyb` obejmują wszystkie klasy (GRUPY_). Dom poziom 5: siła zależna od klasy.
 - Biżuteria i relikwie z bossów są dobierane do klasy (`DODATKI`).
+
+## 0.9.2: obóz zawsze staje
+- `szukajPlacu` ocenia miejsce (spadek, drzewa, woda) i zawsze bierze najlepsze w promieniu 104 kratek; wycina drzewa na placu, robi nasyp. Robi to serwer 3 s po starcie, bez graczy. Punkt startu świata przenosi się do obozu. `/rpg oboz_szukaj` = od nowa.
+- Craftserve daje NeoForge 21.1.268 (my budujemy na 269): serwer i połączenie klienta 269 -> 268 sprawdzone. Nie dodawać modów wymagających 269+.
