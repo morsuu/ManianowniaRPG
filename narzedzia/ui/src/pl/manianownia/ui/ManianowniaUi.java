@@ -19,6 +19,7 @@ public class ManianowniaUi {
     static final KeyMapping MOBY = new KeyMapping("key.manianownia.paski_moby", GLFW.GLFW_KEY_F6, KAT);
     static final KeyMapping GRACZE = new KeyMapping("key.manianownia.paski_gracze", GLFW.GLFW_KEY_F7, KAT);
     private boolean start = true;
+    private int licznik = 0;
 
     public ManianowniaUi(IEventBus bus) {
         Ustawienia.wczytaj();
@@ -26,12 +27,15 @@ public class ManianowniaUi {
         NeoForge.EVENT_BUS.addListener(this::tick);
         NeoForge.EVENT_BUS.addListener(PaskiHp::rysuj);
         NeoForge.EVENT_BUS.addListener(PaskiHp::nazwa);
+        NeoForge.EVENT_BUS.addListener(TabLista::warstwa);
+        Discord.start();
     }
 
     private void tick(ClientTickEvent.Post e) {
         Minecraft mc = Minecraft.getInstance();
         if (start) { start = false; zwolnijKlawisze(mc); }
-        if (mc.player == null) return;
+        if (++licznik % 20 == 0) Discord.odswiez(mc);
+        if (mc.player == null) { if (licznik % 20 == 0) TabLista.wyczysc(); return; }
         while (KARTA.consumeClick()) if (mc.screen == null) mc.setScreen(new KartaPostaci());
         while (MOBY.consumeClick()) { Ustawienia.moby = (Ustawienia.moby + 1) % 4; powiedz(mc, "Paski HP nad mobami: " + Ustawienia.TRYBY[Ustawienia.moby]); }
         while (GRACZE.consumeClick()) { Ustawienia.gracze = (Ustawienia.gracze + 1) % 4; powiedz(mc, "Paski HP nad graczami: " + Ustawienia.TRYBY[Ustawienia.gracze]); }

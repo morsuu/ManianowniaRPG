@@ -33,7 +33,7 @@ public class KartaPostaci extends Screen {
 
     @Override protected void init() {
         x0 = (width - W) / 2; y0 = (height - H) / 2;
-        String[] n = {"Statystyki", "Tytuły", "Paski HP"};
+        String[] n = {"Statystyki", "Tytuły", "Ustawienia"};
         for (int i = 0; i < 3; i++) { int k = i; Button b = Button.builder(Component.literal(n[i]), z -> { zakladka = k; przewin = 0; rebuildWidgets(); }).bounds(x0 + 92 + i * 80, y0 + 26, 78, 18).build(); b.active = i != zakladka; addRenderableWidget(b); }
         if (zakladka == 2) ustawienia();
         if (minecraft.getConnection() != null) minecraft.getConnection().sendCommand("karta");
@@ -42,12 +42,14 @@ public class KartaPostaci extends Screen {
 
     private void ustawienia() {
         int x = x0 + 96, y = y0 + 52, w = 232;
-        opcja(x, y, w, () -> "Nad mobami: " + Ustawienia.TRYBY[Ustawienia.moby], () -> Ustawienia.moby = (Ustawienia.moby + 1) % 4);
-        opcja(x, y + 23, w, () -> "Nad graczami: " + Ustawienia.TRYBY[Ustawienia.gracze], () -> Ustawienia.gracze = (Ustawienia.gracze + 1) % 4);
+        opcja(x, y, w, () -> "Paski nad mobami: " + Ustawienia.TRYBY[Ustawienia.moby], () -> Ustawienia.moby = (Ustawienia.moby + 1) % 4);
+        opcja(x, y + 23, w, () -> "Paski nad graczami: " + Ustawienia.TRYBY[Ustawienia.gracze], () -> Ustawienia.gracze = (Ustawienia.gracze + 1) % 4);
         opcja(x, y + 46, w, () -> "Zdrowe potwory: " + (Ustawienia.tylkoRanne ? "bez paska" : "z paskiem"), () -> Ustawienia.tylkoRanne = !Ustawienia.tylkoRanne);
         opcja(x, y + 69, w, () -> "Nazwy przy pasku: " + (Ustawienia.nazwy ? "tak" : "nie"), () -> Ustawienia.nazwy = !Ustawienia.nazwy);
         opcja(x, y + 92, w, () -> "Zasięg: " + Ustawienia.zasieg + " kratek", () -> { int i = 0; while (i < Ustawienia.ZASIEGI.length && Ustawienia.ZASIEGI[i] <= Ustawienia.zasieg) i++; Ustawienia.zasieg = Ustawienia.ZASIEGI[i % Ustawienia.ZASIEGI.length]; });
+        opcja(x, y + 115, w, () -> "Status na Discordzie: " + (Ustawienia.discord ? "tak" : "nie"), () -> Ustawienia.discord = !Ustawienia.discord);
     }
+    // discord na dole listy
     private void opcja(int x, int y, int w, java.util.function.Supplier<String> t, Runnable r) {
         addRenderableWidget(Button.builder(Component.literal(t.get()), b -> { r.run(); Ustawienia.zapisz(); b.setMessage(Component.literal(t.get())); }).bounds(x, y, w, 20).build());
     }
@@ -140,7 +142,7 @@ public class KartaPostaci extends Screen {
         g.drawCenteredString(font, p.getName(), x0 + 48, y0 + 154, ZJ);
         String akt = Dane.tytuly.stream().filter(z -> z.id().equals(Dane.aktywny)).map(Dane.Tytul::nazwa).findFirst().orElse("bez tytułu");
         int yy = y0 + 166; for (FormattedCharSequence l : font.split(Component.literal(akt), 70)) { g.drawString(font, l, x0 + 48 - font.width(l) / 2, yy, SZARY); yy += 10; }
-        if (zakladka == 2) { g.drawString(font, "F6 i F7 przełączają paski w trakcie gry.", x0 + 98, y0 + H - 22, SZARY, false); return; }
+        if (zakladka == 2) { return; }
         int top = y0 + 50, bot = y0 + H - 11; g.enableScissor(x0 + 92, top, x0 + W - 10, bot);
         List<Component> dymek = null; int y = top + 3 - (int) przewin, x = x0 + 97, xr = x0 + W - 18; boolean w = my >= top && my < bot && mx >= x0 + 92 && mx < x0 + W - 10;
         if (zakladka == 0) {
