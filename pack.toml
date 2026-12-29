@@ -1,12 +1,12 @@
 name = "ManianowniaRPG"
 author = "Manianownia"
-version = "0.9.4"
+version = "0.9.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e779f320fcf041a4d420b5ee3ad6add0a8279e1f821a2798ff940499df484bd1"
+hash = "bbc81b91867bb5b3d4602386f774451d2a953569e808796e7767c6abeee7d571"
 
 [versions]
 minecraft = "1.21.1"

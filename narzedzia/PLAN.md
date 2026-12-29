@@ -66,3 +66,6 @@
 
 ## 0.9.4
 - Wpisany Application ID statusu na Discordzie.
+
+## 0.9.5
+- Questy domu: poprawiony czas premii (1,5-3,5 h).

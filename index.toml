@@ -134,11 +134,11 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1472087ad423ab5f6c4109dcefaa1ea282cd713111fa89dd844f034d791811fe"
+hash = "abbffc6e7de979d0d35d75520dc90ef9c3903f1439a92f42d740524be1aff76c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "1472087ad423ab5f6c4109dcefaa1ea282cd713111fa89dd844f034d791811fe"
+hash = "abbffc6e7de979d0d35d75520dc90ef9c3903f1439a92f42d740524be1aff76c"
 
 [[files]]
 file = "config/ftbultimine-client.snbt"

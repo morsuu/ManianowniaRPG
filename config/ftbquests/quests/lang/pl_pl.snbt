@@ -822,7 +822,7 @@
 	"quest.3BBB0CD9F6794101.quest_desc": [
 		"Kliknij KLUCZEM łóżko stojące pod dachem. Liczy się 12 kategorii po 3 punkty (światło, siedzenia, stół, schowki, kuchnia, rośliny, okna, dach, drzwi, ozdoby, warsztat, łóżko) i 1 punkt za każdy RODZAJ ozdobnego bloku. Klucz podpowie, czego brakuje."
 		""
-		"Poziom 1: 15 punktów. Po minucie w domu jesteś wypoczęty: +2 serca na 10 minut."
+		"Poziom 1: 15 punktów. Po minucie w domu jesteś wypoczęty: +2 serca na 1,5 godziny. Premia nie znika po śmierci, a każdy poziom domu wydłuża ją o pół godziny."
 	]
 	"task.34F1847C0C174C7A.title": "Dom poziomu 2"
 	"quest.1DC3136CAF6B2546.title": "Dom, słodki dom"
@@ -842,7 +842,7 @@
 	"task.76C21CDB4F7D25B7.title": "Dom poziomu 5"
 	"quest.76786B4DC905135C.title": "Siedziba bohatera"
 	"quest.76786B4DC905135C.quest_desc": [
-		"90 punktów: pełne 12 kategorii i ponad 50 rodzajów ozdób. +6 serc, siła i cała reszta na pół godziny. Przed bossem zawsze wpadnij do domu!"
+		"90 punktów: pełne 12 kategorii i ponad 50 rodzajów ozdób. +6 serc, siła twojej klasy i cała reszta na 3,5 godziny. Przed bossem zawsze wpadnij do domu!"
 	]
 	"task.7C6B2B8B1F821A8E.title": "Zbudowałem dach"
 	"quest.38380BDD033A86BA.title": "Dachy i okna"
