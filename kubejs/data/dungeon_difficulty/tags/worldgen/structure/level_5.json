@@ -13,6 +13,10 @@
    "required": false
   },
   {
+   "id": "legendary_monsters:ancient_tower_remains",
+   "required": false
+  },
+  {
    "id": "cataclysm:ancient_factory",
    "required": false
   },

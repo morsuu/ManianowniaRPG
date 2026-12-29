@@ -356,14 +356,6 @@
      }
     },
     {
-     "entity_type": "legendary_monsters:skeletosaurus",
-     "loot_table": "legendary_monsters:entities/skeletosaurus",
-     "difficulty": {
-      "name": "boss",
-      "level": 1
-     }
-    },
-    {
      "entity_type": "legendary_monsters:overgrown_colossus",
      "loot_table": "legendary_monsters:entities/overgrown_colossus",
      "difficulty": {
@@ -510,6 +502,14 @@
     {
      "entity_type": "legendary_monsters:lava_eater",
      "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
      "difficulty": {
       "name": "boss",
       "level": 4
@@ -812,14 +812,6 @@
      }
     },
     {
-     "entity_type": "legendary_monsters:skeletosaurus",
-     "loot_table": "legendary_monsters:entities/skeletosaurus",
-     "difficulty": {
-      "name": "boss",
-      "level": 1
-     }
-    },
-    {
      "entity_type": "legendary_monsters:overgrown_colossus",
      "loot_table": "legendary_monsters:entities/overgrown_colossus",
      "difficulty": {
@@ -966,6 +958,14 @@
     {
      "entity_type": "legendary_monsters:lava_eater",
      "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
      "difficulty": {
       "name": "boss",
       "level": 4
@@ -1272,14 +1272,6 @@
      }
     },
     {
-     "entity_type": "legendary_monsters:skeletosaurus",
-     "loot_table": "legendary_monsters:entities/skeletosaurus",
-     "difficulty": {
-      "name": "boss",
-      "level": 1
-     }
-    },
-    {
      "entity_type": "legendary_monsters:overgrown_colossus",
      "loot_table": "legendary_monsters:entities/overgrown_colossus",
      "difficulty": {
@@ -1426,6 +1418,14 @@
     {
      "entity_type": "legendary_monsters:lava_eater",
      "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
      "difficulty": {
       "name": "boss",
       "level": 4
@@ -1732,14 +1732,6 @@
      }
     },
     {
-     "entity_type": "legendary_monsters:skeletosaurus",
-     "loot_table": "legendary_monsters:entities/skeletosaurus",
-     "difficulty": {
-      "name": "boss",
-      "level": 1
-     }
-    },
-    {
      "entity_type": "legendary_monsters:overgrown_colossus",
      "loot_table": "legendary_monsters:entities/overgrown_colossus",
      "difficulty": {
@@ -1886,6 +1878,14 @@
     {
      "entity_type": "legendary_monsters:lava_eater",
      "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
      "difficulty": {
       "name": "boss",
       "level": 4

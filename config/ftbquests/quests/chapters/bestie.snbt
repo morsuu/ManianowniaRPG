@@ -1,0 +1,798 @@
+{
+	id: "1352F9D8083162D0"
+	filename: "bestie"
+	group: "7189B5A5DA8C846F"
+	order_index: 14
+	icon: {
+		id: "minecraft:zombie_head"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "1D6E72FA692874A3"
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:spider"
+					value: 10
+					id: "77997394B099ECF8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "3658108E0BE1A09B"
+				}
+				{
+					type: "xp"
+					xp: 100
+					id: "32CF5A6F3FFE16DF"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "52F97B588BFE6CCF"
+			icon: {
+				id: "mowziesmobs:foliaath_seed"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:foliaath"
+					value: 2
+					id: "7DE61808457ACB77"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "340F74535A32AD3C"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "7342E1D1751B3E09"
+				}
+			]
+			x: 2.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "774F372DB93FC192"
+			icon: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:grottol"
+					value: 1
+					id: "3ADA8CCB165D78FC"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "1C710B300275E381"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "3515E26F888FE75B"
+				}
+			]
+			x: 4.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "5B206D4BD5A1F44C"
+			icon: {
+				id: "mowziesmobs:naga_fang"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "mowziesmobs:naga"
+					value: 1
+					id: "16BD512C038EA36C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "302177F5EA5D3FD7"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "7557D0D542D62873"
+				}
+			]
+			x: 6.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "36B3E1BDFB105C13"
+			icon: {
+				id: "cataclysm:amethyst_crab_meat"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "cataclysm:amethyst_crab"
+					value: 1
+					id: "56409600BC94E1E8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "545EA591410919BF"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "50FA42E19F0D564F"
+				}
+			]
+			x: 8.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "17B8C45F4DA9B418"
+			icon: {
+				id: "cataclysm:desert_eye"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_kobolediator"
+					icon: {
+						id: "cataclysm:desert_eye"
+						count: 1
+					}
+					id: "548B32E467F81C98"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "7D7C5049F4D6255B"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "57EBE65A868E61CD"
+				}
+			]
+			x: 10.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "51C7B41BAFCE4CE7"
+			icon: {
+				id: "cataclysm:ancient_spear"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_wadjet"
+					icon: {
+						id: "cataclysm:ancient_spear"
+						count: 1
+					}
+					id: "77D541B91BB4077E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "38483F52C112DC9C"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "5E0AECFEE0CB4237"
+				}
+			]
+			x: 12.5d
+			y: -3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "1AF8A0A1D8F3EC13"
+			icon: {
+				id: "cataclysm:coral_bardiche"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_coralssus"
+					icon: {
+						id: "cataclysm:crystallized_coral_fragments"
+						count: 1
+					}
+					id: "3287989FDD356B0D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "30F91511C563799B"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "7432C8CB4189DF9C"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "3E6B6F0B74BBFC66"
+			icon: {
+				id: "cataclysm:blazing_bone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_ignited_revenant"
+					icon: {
+						id: "cataclysm:blazing_bone"
+						count: 1
+					}
+					id: "107E2ABF00B01E07"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "5660C19027894000"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "7E0ACAC2B6BF9CE1"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "198326A14B11843C"
+			icon: {
+				id: "cataclysm:end_stone_pillar"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_ender_golem"
+					icon: {
+						id: "cataclysm:void_eye"
+						count: 1
+					}
+					id: "5686F292384258A4"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "1F0E71FC8F6834BA"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "3AD23805FDD56836"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "71DF1806CFCB49A2"
+			icon: {
+				id: "cataclysm:athame"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_aptrgangr"
+					icon: {
+						id: "cataclysm:athame"
+						count: 1
+					}
+					id: "1D6D2E9A755C9FF2"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "5AD5FE8EDADE3F34"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "1F25C705EF41E9A6"
+				}
+			]
+			x: 8.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "1FD418C625055A02"
+			icon: {
+				id: "legendary_monsters:totem_of_moss"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_mossy_golem"
+					icon: {
+						id: "legendary_monsters:totem_of_moss"
+						count: 1
+					}
+					id: "13FE66572325DF4A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "3284878D3F1E2F26"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "7D7A1BBAD62A81AE"
+				}
+			]
+			x: 10.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "7B033A4DC9188E67"
+			icon: {
+				id: "minecraft:sculk_shrieker"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_minecraft_warden"
+					icon: {
+						id: "minecraft:sculk_shrieker"
+						count: 1
+					}
+					id: "3EE53A901B708A4F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "16FBCE39460C461E"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "37AD9CFC2E3FD9F1"
+				}
+			]
+			x: 12.5d
+			y: 0.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "5D07A8BF144642A2"
+			icon: {
+				id: "minecraft:prismarine_shard"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_minecraft_elder_guardian"
+					icon: {
+						id: "minecraft:prismarine_shard"
+						count: 1
+					}
+					id: "581F4E82948E5383"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "3CE23E842B2FB433"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "17219F62B3A11BD6"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "5B5CB3B3940D7B3A"
+			icon: {
+				id: "block_factorys_bosses:pirate_saber"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "block_factorys_bosses:pirate_captain"
+					value: 1
+					id: "79C87706CC0C1873"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "5648F8F15ADFF6FB"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "1A8DF266B694CC02"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "34B5748A9B87303E"
+			icon: {
+				id: "friendsandfoes:wildfire_crown_fragment"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "friendsandfoes:wildfire"
+					value: 1
+					id: "16349A2DCBDF0D66"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "51AA1F3A39B54352"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "3C71BF63C84DFE05"
+				}
+			]
+			x: 6.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "3920941A6084A14F"
+			icon: {
+				id: "friendsandfoes:totem_of_freezing"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "friendsandfoes:iceologer"
+					value: 1
+					id: "1EB3200CABE61D9C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "3F17A79B8E64C8B2"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "3E591125A84F5910"
+				}
+			]
+			x: 8.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "7984693A2294D56B"
+			icon: {
+				id: "friendsandfoes:totem_of_illusion"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "friendsandfoes:illusioner"
+					value: 1
+					id: "12F7AF8699104959"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "1EAFE8F529F3D989"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "517C35EE191C8929"
+				}
+			]
+			x: 10.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "5B9B1A95E4718DB4"
+			icon: {
+				id: "aquamirae:angler_fang"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "aquamirae:anglerfish"
+					value: 1
+					id: "349BB32A1C9D940E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "19CF2921C47DB350"
+				}
+				{
+					type: "xp"
+					xp: 350
+					id: "5494B9E83607D799"
+				}
+			]
+			x: 12.5d
+			y: 3.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "1603CA1E29A856F1"
+			icon: {
+				id: "minecraft:copper_block"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "757AA9D16FAFD08F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:copper_ingot"
+						count: 1
+					}
+					count: 16
+					id: "7C688D4F6A84293F"
+				}
+				{
+					type: "xp"
+					xp: 80
+					id: "3DEB4B9CD859082E"
+				}
+			]
+			optional: true
+			x: 0.0d
+			y: 2.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+		{
+			id: "10C1507299A7D1A3"
+			icon: {
+				id: "minecraft:iron_helmet"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "579F52793E85D875"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 1
+					}
+					count: 8
+					id: "56E8B60FEAB0FD80"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "5004A6EE40B4EBAD"
+				}
+			]
+			optional: true
+			x: 0.0d
+			y: -2.0d
+			dependencies: [
+				"1D6E72FA692874A3"
+			]
+		}
+	]
+	quest_links: []
+}

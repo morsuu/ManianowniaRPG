@@ -1,0 +1,550 @@
+{
+	id: "1FD53BF7DF7FCB47"
+	filename: "akt1"
+	group: "3A6E4CC6DD22C427"
+	order_index: 1
+	icon: {
+		id: "block_factorys_bosses:yeti_spawn_egg"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "1A3B845E77A6792F"
+			icon: {
+				id: "minecraft:spruce_door"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "#minecraft:village"
+					id: "3690694249739BCD"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "57A161C14A781241"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 1
+					}
+					count: 6
+					id: "3A8C2F81F9334258"
+				}
+				{
+					type: "xp"
+					xp: 80
+					id: "5DD93B01A14FB285"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "7C60213DE8FE4140"
+			icon: {
+				id: "minecraft:spawner"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "minecraft:zombie"
+					value: 20
+					id: "7239CC21A576F59B"
+				}
+				{
+					type: "kill"
+					entity: "minecraft:skeleton"
+					value: 15
+					id: "50D568B77E659D44"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "3858CE0E29AA7291"
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:small_rune_pouch"
+						count: 1
+					}
+					count: 1
+					id: "569FECBBA1421C04"
+				}
+				{
+					type: "xp"
+					xp: 100
+					id: "3F3CC273A7C3214E"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"1A3B845E77A6792F"
+			]
+		}
+		{
+			id: "56D583D9E6B51489"
+			icon: {
+				id: "block_factorys_bosses:ice_gauntlet"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_block_factorys_bosses_yeti"
+					icon: {
+						id: "block_factorys_bosses:ice_gauntlet"
+						count: 1
+					}
+					id: "3A7C16DB7332334F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 6
+					id: "168D36A740ABBFB5"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 1
+					id: "55B9E24171C9EE2C"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "7A8F2BABF8A7F90B"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "39EAB67FB94E78BA"
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_mowziesmobs_ferrous_wroughtnaut"
+					icon: {
+						id: "mowziesmobs:wrought_axe"
+						count: 1
+					}
+					id: "5B2B379FC6AE5E4A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "35C95C26C8D83316"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "33C8660E595F42F1"
+				}
+			]
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "7C4DA032EA4215CE"
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_mowziesmobs_frostmaw"
+					icon: {
+						id: "mowziesmobs:ice_crystal"
+						count: 1
+					}
+					id: "323C2C6397440183"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "1B60D278BFBFE9A5"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "1D97989A5F9E479B"
+				}
+			]
+			x: 4.4d
+			y: -1.5d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "3EBCBA1BBC8A4AAC"
+			icon: {
+				id: "legendary_monsters:mossy_hammer"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_overgrown_colossus"
+					icon: {
+						id: "legendary_monsters:mossy_hammer"
+						count: 1
+					}
+					id: "50D22DFC395377DE"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "3B408562803CC808"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "1447AF728A6F12C2"
+				}
+			]
+			x: 4.4d
+			y: 3.0d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "512491AFF6261507"
+			icon: {
+				id: "mowziesmobs:sol_visage"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_mowziesmobs_umvuthi"
+					icon: {
+						id: "mowziesmobs:sol_visage"
+						count: 1
+					}
+					id: "569E55FD91C4400C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "703BB2F29C14BD3A"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "7D3DCEEBBA43877A"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: -3.0d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "3BC238047643266F"
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_mowziesmobs_sculptor"
+					icon: {
+						id: "mowziesmobs:earthrend_gauntlet"
+						count: 1
+					}
+					id: "1AB7AA05834165A0"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "109E305020BA08F9"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "1755B2A5B755828F"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: 4.5d
+			dependencies: [
+				"7C60213DE8FE4140"
+			]
+		}
+		{
+			id: "560BFABFCA1D780E"
+			icon: {
+				id: "bosses_of_mass_destruction:soul_star"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "bosses_of_mass_destruction:soul_star"
+						count: 1
+					}
+					count: 2
+					id: "7EBCADFD4C5E56E5"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1
+					}
+					count: 32
+					id: "784E38DB3D19228D"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:golden_carrot"
+						count: 1
+					}
+					count: 16
+					id: "5811699CA784A16C"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "19DA1B11ECA5649E"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"56D583D9E6B51489"
+			]
+		}
+		{
+			id: "117AE881C30ABB4C"
+			icon: {
+				id: "minecraft:soul_lantern"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "bosses_of_mass_destruction:lich_tower"
+					id: "736A03DC6994828E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 3
+					id: "5D187F948025839A"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "7DAD3240AF8E6671"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"560BFABFCA1D780E"
+			]
+		}
+		{
+			id: "323F98DB01676D14"
+			icon: {
+				id: "bosses_of_mass_destruction:ancient_anima"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_bosses_of_mass_destruction_lich"
+					icon: {
+						id: "bosses_of_mass_destruction:ancient_anima"
+						count: 1
+					}
+					id: "3671E90B56559EDB"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "74B98F45CAA9D1BC"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 2
+					id: "302F8973CAB464E8"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "7A16BE56A1353BD9"
+				}
+				{
+					type: "command"
+					command: "rpg podklasa {p}"
+					permission_level: 2
+					silent: true
+					icon: {
+						id: "spell_engine:spell_book"
+						count: 1
+					}
+					id: "178FC49CDCAEA2DB"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 11.0d
+			y: 0.0d
+			dependencies: [
+				"117AE881C30ABB4C"
+			]
+		}
+		{
+			id: "39D6564BB1C6AC96"
+			icon: {
+				id: "minecraft:nether_star"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ma_podklase"
+					icon: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+					id: "31AE494F2DBA8648"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "5A7C57A292D35E15"
+				}
+				{
+					type: "xp"
+					xp: 300
+					id: "18282D7A258EB406"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 13.200000000000001d
+			y: 0.0d
+			dependencies: [
+				"323F98DB01676D14"
+			]
+		}
+	]
+	quest_links: []
+}

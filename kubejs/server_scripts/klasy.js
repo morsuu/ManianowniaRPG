@@ -75,7 +75,7 @@ const wybierzKlase = (p, id) => {
   kat(s, p, 'unlock', id)
   k.ksiegi.forEach(x => p.give(zrobKsiege(x)))
   k.start.concat([JEDZENIE]).forEach(x => p.give(Item.of(x)))
-  p.addTag('klasa_' + id)
+  p.addTag('klasa_' + id); p.addTag('ma_klase')
   s.tell(Text.of('⚔ ' + p.username + ' wybiera klasę: ').gray().append(Text.of(k.nazwa).color(k.kolor).bold()))
   p.tell(Text.of('Załóż księgę czarów w slocie na księgę (ekwipunek → akcesoria). Drzewko masz pod klawiszem K.').green())
   return 1
@@ -89,7 +89,7 @@ const wybierzPod = (p, id) => {
   if (d.getString('pod') !== '') { p.tell(Text.of('Masz już podklasę: ' + kl.pod[d.getString('pod')]).red()); return 0 }
   d.putString('pod', id)
   kat(s, p, 'unlock', kid + '_' + id)
-  p.addTag('podklasa_' + id)
+  p.addTag('podklasa_' + id); p.addTag('ma_podklase')
   s.tell(Text.of('★ ' + p.username + ' zostaje: ').gray().append(Text.of(kl.pod[id]).color(kl.kolor).bold()))
   return 1
 }
@@ -167,6 +167,8 @@ ServerEvents.commandRegistry(e => {
 })
 PlayerEvents.loggedIn(e => {
   const p = e.player, d = dane(p.server, p.uuid.toString())
+  if (d.getString('klasa') !== '') p.addTag('ma_klase')
+  if (d.getString('pod') !== '') p.addTag('ma_podklase')
   if (d.getString('klasa') === '') p.server.scheduleInTicks(60, () => menuKlas(p))
   else if (d.getBoolean('pod_odblok') && d.getString('pod') === '') p.server.scheduleInTicks(60, () => menuPod(p, d))
 })

@@ -1,0 +1,425 @@
+{
+	id: "1854B10E001F9BF2"
+	filename: "mityczni"
+	group: "3A6E4CC6DD22C427"
+	order_index: 6
+	icon: {
+		id: "kubejs:esencja_mityczna"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "779CF2FF213AFEC9"
+			icon: {
+				id: "kubejs:pieczec_lich"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 16
+					id: "5507EC115CC9C619"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+					id: "5A3D95B84996B314"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"530F3864227C4D63"
+			]
+		}
+		{
+			id: "7CD2C66E952B1A3A"
+			icon: {
+				id: "kubejs:pieczec_lich"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_lich"
+					icon: {
+						id: "kubejs:pieczec_lich"
+						count: 1
+					}
+					id: "5BEA7E23B460CDBE"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "5B593CF94875930E"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "31CFF369ED33EF81"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "3339FB86CDB2F8F7"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"779CF2FF213AFEC9"
+			]
+		}
+		{
+			id: "3B9AFB7F79132A21"
+			icon: {
+				id: "kubejs:pieczec_paladyn"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_paladyn"
+					icon: {
+						id: "kubejs:pieczec_paladyn"
+						count: 1
+					}
+					id: "77044340D8E2FDE3"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "7CD56AFBDAFB0147"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "3BDA59C04D9DDD81"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "3142EC8A42A4F901"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"779CF2FF213AFEC9"
+			]
+		}
+		{
+			id: "3CC665C450AF1391"
+			icon: {
+				id: "kubejs:esencja_mityczna"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "30C5BBA2572D7570"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "56F30CBD211DF1FD"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"779CF2FF213AFEC9"
+			]
+		}
+		{
+			id: "30CC26B63D746795"
+			icon: {
+				id: "kubejs:pieczec_kolos"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_kolos"
+					icon: {
+						id: "kubejs:pieczec_kolos"
+						count: 1
+					}
+					id: "126D9E5A27FB7A04"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "3309E63E95BE8D3F"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "18209B69A33EC775"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "169EE7C4F7DD990A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"7CD2C66E952B1A3A"
+				"3B9AFB7F79132A21"
+			]
+		}
+		{
+			id: "38CF158CE4101A5E"
+			icon: {
+				id: "kubejs:pieczec_zwiastun"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_zwiastun"
+					icon: {
+						id: "kubejs:pieczec_zwiastun"
+						count: 1
+					}
+					id: "1925292AABB5D7F9"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "57B91AEF8E2B781D"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "14D535D6286DD75E"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "33D26727D9C054DC"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"7CD2C66E952B1A3A"
+				"3B9AFB7F79132A21"
+			]
+		}
+		{
+			id: "1F0D6919B7C0F7CC"
+			icon: {
+				id: "kubejs:pieczec_straznik"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_straznik"
+					icon: {
+						id: "kubejs:pieczec_straznik"
+						count: 1
+					}
+					id: "5CE7F12B004C2E5F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "7F61A39464CD5929"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "761BF682042D307D"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "3EB28EA665A327D6"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"30CC26B63D746795"
+				"38CF158CE4101A5E"
+			]
+		}
+		{
+			id: "7BD65133A0B306C7"
+			icon: {
+				id: "kubejs:pieczec_ignis"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "mit_ubity_ignis"
+					icon: {
+						id: "kubejs:pieczec_ignis"
+						count: 1
+					}
+					id: "30E4BC5B1322A9E7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 1
+					id: "18395DB5B47E4321"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "1238752F22DB2A31"
+				}
+				{
+					type: "xp"
+					xp: 3000
+					id: "11D86836762C10AB"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 1.5d
+			dependencies: [
+				"30CC26B63D746795"
+				"38CF158CE4101A5E"
+			]
+		}
+		{
+			id: "35A3626A3711DBD4"
+			icon: {
+				id: "minecraft:dragon_egg"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "17AA0AD91F48A212"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 10
+					id: "398C0D06B45D310E"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 5
+					id: "7D72331F6CD26AA2"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"1F0D6919B7C0F7CC"
+				"7BD65133A0B306C7"
+			]
+		}
+	]
+	quest_links: []
+}

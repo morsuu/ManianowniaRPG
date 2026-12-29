@@ -21,10 +21,6 @@
    "required": false
   },
   {
-   "id": "legendary_monsters:skeletosaurus",
-   "required": false
-  },
-  {
    "id": "legendary_monsters:overgrown_colossus",
    "required": false
   },
@@ -98,6 +94,10 @@
   },
   {
    "id": "legendary_monsters:lava_eater",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:skeletosaurus",
    "required": false
   },
   {

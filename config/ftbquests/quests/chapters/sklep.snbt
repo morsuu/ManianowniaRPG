@@ -1,0 +1,561 @@
+{
+	id: "1CFE40E2F8979B7D"
+	filename: "sklep"
+	group: "56AD3BE6A734709B"
+	order_index: 12
+	icon: {
+		id: "lightmanscurrency:coin_gold"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "74338A5821E48978"
+			icon: {
+				id: "lightmanscurrency:coin_copper"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 1
+					id: "716D6C7BD9FAC182"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:wallet_leather"
+						count: 1
+					}
+					count: 1
+					id: "30161317D87CD36E"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"72252B6A1318964E"
+			]
+		}
+		{
+			id: "16A41CCEABD250AC"
+			icon: {
+				id: "lightmanscurrency:atm"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:atm"
+						count: 1
+					}
+					count: 1
+					id: "5031AA5F20FCB84C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 3
+					id: "188F0D8940AB980A"
+				}
+			]
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "767995F1AD76FC0B"
+			icon: {
+				id: "minecraft:experience_bottle"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					consume_items: true
+					id: "10BAF46803EA59F3"
+				}
+			]
+			rewards: [
+				{
+					type: "command"
+					command: "rpg zwrot {p}"
+					permission_level: 2
+					silent: true
+					icon: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					id: "3D62541730E30B74"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 4.5d
+			y: 2.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "321E484B0B81F88B"
+			icon: {
+				id: "runes:arcane_stone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 2
+					consume_items: true
+					id: "1E20CB5BE9EE60F9"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:arcane_stone"
+						count: 1
+					}
+					count: 16
+					id: "399A86E19C95BBDC"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:fire_stone"
+						count: 1
+					}
+					count: 16
+					id: "5A787EE43DA4E3BF"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:frost_stone"
+						count: 1
+					}
+					count: 16
+					id: "1F68C34A778058D4"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:healing_stone"
+						count: 1
+					}
+					count: 16
+					id: "7BEF85A5613391AD"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 6.5d
+			y: 2.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "35B0161BFA0505F8"
+			icon: {
+				id: "minecraft:spectral_arrow"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 2
+					consume_items: true
+					id: "7E760F3D41771437"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1
+					}
+					count: 64
+					id: "3AABA26A64802C1C"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:spectral_arrow"
+						count: 1
+					}
+					count: 16
+					id: "1CF667846F314F1A"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 8.5d
+			y: 2.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "353EF43EC5FDA0D3"
+			icon: {
+				id: "minecraft:golden_apple"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					consume_items: true
+					id: "3B17FF0C048751D1"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 4
+					id: "3B1387ECF50E19A8"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 10.5d
+			y: 2.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "32B5D38FB839C259"
+			icon: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					consume_items: true
+					id: "748CE75F0977962D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:totem_of_undying"
+						count: 1
+					}
+					count: 1
+					id: "10D41DF5EBC57F09"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 12.5d
+			y: 2.0d
+			dependencies: [
+				"74338A5821E48978"
+				"39D6564BB1C6AC96"
+			]
+		}
+		{
+			id: "1CCBAEF881281C6A"
+			icon: {
+				id: "minecraft:enchanting_table"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					consume_items: true
+					id: "7BFCE81384785F59"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 32
+					id: "70E5DC563644B841"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 4.5d
+			y: 4.0d
+			dependencies: [
+				"74338A5821E48978"
+			]
+		}
+		{
+			id: "1201CECC0FD239C3"
+			icon: {
+				id: "jewelry:sapphire"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					consume_items: true
+					id: "77D99FC3A89E732C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "jewelry:ruby"
+						count: 1
+					}
+					count: 1
+					id: "328771EE97C31C54"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:sapphire"
+						count: 1
+					}
+					count: 1
+					id: "7835FE06A1EA28F6"
+					team_reward: true
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:topaz"
+						count: 1
+					}
+					count: 1
+					id: "5179CAFEF9DF719B"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 6.5d
+			y: 4.0d
+			dependencies: [
+				"74338A5821E48978"
+				"39D6564BB1C6AC96"
+			]
+		}
+		{
+			id: "5FB295717D489678"
+			icon: {
+				id: "minecraft:netherite_ingot"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 4
+					consume_items: true
+					id: "12EC7865209409FA"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1
+					}
+					count: 1
+					id: "54BB4CB76DFCECC0"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 8.5d
+			y: 4.0d
+			dependencies: [
+				"74338A5821E48978"
+				"39D6564BB1C6AC96"
+			]
+		}
+		{
+			id: "115E7951844EDC01"
+			icon: {
+				id: "kubejs:odlamek_duszy"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+					consume_items: true
+					id: "37D91902E7063904"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 2
+					id: "32C16C6A4BA9AE6F"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 10.5d
+			y: 4.0d
+			dependencies: [
+				"74338A5821E48978"
+				"39D6564BB1C6AC96"
+			]
+		}
+		{
+			id: "1B8DAC36610DC333"
+			icon: {
+				id: "kubejs:esencja_mityczna"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 3
+					consume_items: true
+					id: "36EA93DA4E69780B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "1B9B755DF1DF0878"
+					team_reward: true
+				}
+			]
+			can_repeat: true
+			x: 12.5d
+			y: 4.0d
+			dependencies: [
+				"74338A5821E48978"
+				"530F3864227C4D63"
+			]
+		}
+		{
+			id: "1B7E3E60FE5422FA"
+			icon: {
+				id: "lightmanscurrency:display_case"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:display_case"
+						count: 1
+					}
+					count: 1
+					id: "781AACEEEBED768E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "7EAB91E5B7210BA7"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "5140A32A0B828627"
+				}
+			]
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"16A41CCEABD250AC"
+			]
+		}
+	]
+	quest_links: []
+}

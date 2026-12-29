@@ -1,0 +1,622 @@
+{
+	id: "5D300328065BE180"
+	filename: "akt2"
+	group: "3A6E4CC6DD22C427"
+	order_index: 2
+	icon: {
+		id: "minecraft:heart_of_the_sea"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "53217F29901F2732"
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "biome"
+					biome: "minecraft:desert"
+					id: "585F1F472CE41CCE"
+				}
+				{
+					type: "biome"
+					biome: "#minecraft:is_ocean"
+					id: "3E9189EC3C06B0D4"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "70A4BEA82B04436A"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:turtle_helmet"
+						count: 1
+					}
+					count: 1
+					id: "18C1B1CAADE7532E"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "7DAFE255E2A1FB50"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"39D6564BB1C6AC96"
+			]
+		}
+		{
+			id: "3B6B3C13ADC78E18"
+			icon: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 16
+					id: "77FB25B8D0D2ED31"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 16
+					id: "3E17FE5B1F595A47"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "744A073CA04B6309"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"53217F29901F2732"
+			]
+		}
+		{
+			id: "77B1E5A8C1D5B769"
+			icon: {
+				id: "block_factorys_bosses:sandworm_gauntlet"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_block_factorys_bosses_sandworm"
+					icon: {
+						id: "block_factorys_bosses:sandworm_gauntlet"
+						count: 1
+					}
+					id: "564A1C1732DBCF6D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "5E92C0E9051DB217"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 1
+					id: "1171405FF05210AE"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "7F2CE832A8C27B5B"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "19938CD259734B2B"
+			icon: {
+				id: "block_factorys_bosses:kraken_trident"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_block_factorys_bosses_kraken"
+					icon: {
+						id: "block_factorys_bosses:kraken_trident"
+						count: 1
+					}
+					id: "55DDD51609C2FA53"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "1236791CEC8AB8E3"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 1
+					id: "52CFF19889F947D6"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "5B1A495838D4EB21"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "3FD6841746AFD710"
+			icon: {
+				id: "aquamirae:shell_horn"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "aquamirae:shell_horn"
+						count: 1
+					}
+					count: 1
+					id: "3D3AB129E49E6A8E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 6
+					id: "7CD8B42260554268"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:cooked_salmon"
+						count: 1
+					}
+					count: 16
+					id: "50EF62D3CD59E4E3"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "7E936E968ED992C2"
+				}
+			]
+			x: 4.4d
+			y: -1.5d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "31BB53430005F1FC"
+			icon: {
+				id: "bosses_of_mass_destruction:void_thorn"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_bosses_of_mass_destruction_void_blossom"
+					icon: {
+						id: "bosses_of_mass_destruction:void_thorn"
+						count: 1
+					}
+					id: "71D536BD9696747A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "17D8EB7ECCF479B8"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 1
+					id: "1CC458F026CA440E"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "5F18B78AAC9497AA"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: 3.0d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "7560EB0554D2D993"
+			icon: {
+				id: "legendary_monsters:sand_cannon"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_dune_sentinel"
+					icon: {
+						id: "legendary_monsters:sand_cannon"
+						count: 1
+					}
+					id: "171970488756D620"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "388A1E35D2243DA3"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "57AAED9A5421CCE9"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: -3.0d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "52F1E9D7A4A49EC1"
+			icon: {
+				id: "legendary_monsters:the_great_frost"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_frostbitten_golem"
+					icon: {
+						id: "legendary_monsters:the_great_frost"
+						count: 1
+					}
+					id: "16A2477409E8E02B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "7C0F4071F3E14F8E"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "13A907335BA9EA38"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: 4.5d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "527C4ADD111D96BF"
+			icon: {
+				id: "legendary_monsters:ancient_spike"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_ancient_guardian"
+					icon: {
+						id: "legendary_monsters:ancient_spike"
+						count: 1
+					}
+					id: "7BA7E3D71FCC4425"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "5CB8C01C28A42E23"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "5B49B3B72748B562"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: -4.5d
+			dependencies: [
+				"3B6B3C13ADC78E18"
+			]
+		}
+		{
+			id: "1251E070F23174E6"
+			icon: {
+				id: "cataclysm:desert_eye"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "cataclysm:cursed_pyramid"
+					id: "30B2BD2A30C1C404"
+				}
+				{
+					type: "item"
+					item: {
+						id: "cataclysm:necklace_of_the_desert"
+						count: 1
+					}
+					count: 1
+					id: "3835949EED43AB98"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "169C7E665BCA8A65"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 4
+					id: "37825638FA1BDC8B"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "135904752B4680A4"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"77B1E5A8C1D5B769"
+				"19938CD259734B2B"
+			]
+		}
+		{
+			id: "5F7F654575918A03"
+			icon: {
+				id: "aquamirae:tidepiercer"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_aquamirae_captain_cornelia"
+					icon: {
+						id: "aquamirae:tidepiercer"
+						count: 1
+					}
+					id: "7F1CC3909708A7A5"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "5E9F52D1D44CF87D"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 1
+					id: "765A93B7529B6947"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "10B317F894004D45"
+				}
+			]
+			x: 6.6000000000000005d
+			y: -1.5d
+			dependencies: [
+				"3FD6841746AFD710"
+			]
+		}
+		{
+			id: "7CAC7B25EAA13001"
+			icon: {
+				id: "aquamirae:fin"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_aquamirae_maze_mother"
+					icon: {
+						id: "aquamirae:fin"
+						count: 1
+					}
+					id: "39AC1C0CE5D68992"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "3B838AD4DFC2BDC0"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "5539C82AA6329A0B"
+				}
+			]
+			optional: true
+			x: 6.6000000000000005d
+			y: -3.0d
+			dependencies: [
+				"3FD6841746AFD710"
+			]
+		}
+		{
+			id: "327F9C73A43704A0"
+			icon: {
+				id: "cataclysm:wrath_of_the_desert"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_ancient_remnant"
+					icon: {
+						id: "cataclysm:necklace_of_the_desert"
+						count: 1
+					}
+					id: "32D01CD7A1528F9C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 4
+					id: "788888BE595B7CC3"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 3
+					id: "5FDB8DD1D4C26A70"
+				}
+				{
+					type: "xp"
+					xp: 900
+					id: "12C302DB2663967A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"1251E070F23174E6"
+			]
+		}
+	]
+	quest_links: []
+}

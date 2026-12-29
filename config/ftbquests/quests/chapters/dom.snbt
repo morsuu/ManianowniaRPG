@@ -1,0 +1,442 @@
+{
+	id: "32B892DB4728D05D"
+	filename: "dom"
+	group: "56AD3BE6A734709B"
+	order_index: 9
+	icon: {
+		id: "handcrafted:oak_fancy_bed"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3BBB0CD9F6794101"
+			icon: {
+				id: "minecraft:red_bed"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "dom_1"
+					icon: {
+						id: "kubejs:klucz_domu"
+						count: 1
+					}
+					id: "354C9BDF3F68006B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "5C6250677506480A"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:glass_pane"
+						count: 1
+					}
+					count: 16
+					id: "5B1705118DE7408A"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "500E4E22F8624A03"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"3D3F4C7495E1FB7E"
+			]
+		}
+		{
+			id: "1DC3136CAF6B2546"
+			icon: {
+				id: "handcrafted:oak_couch"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "dom_2"
+					icon: {
+						id: "handcrafted:oak_couch"
+						count: 1
+					}
+					id: "34F1847C0C174C7A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "52B7A9070FE0D4E7"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:bookshelf"
+						count: 1
+					}
+					count: 6
+					id: "733FA06B0E074AF3"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "77A57CC91F0F195F"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"3BBB0CD9F6794101"
+			]
+		}
+		{
+			id: "38380BDD033A86BA"
+			icon: {
+				id: "minecraft:oak_stairs"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7C6B2B8B1F821A8E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:oak_log"
+						count: 1
+					}
+					count: 32
+					id: "553EB0989F375C24"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:bricks"
+						count: 1
+					}
+					count: 32
+					id: "74AF52EC9DA18355"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"3BBB0CD9F6794101"
+			]
+		}
+		{
+			id: "1A2DDFAB31952778"
+			icon: {
+				id: "handcrafted:oak_table"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "handcrafted:oak_chair"
+						count: 1
+					}
+					count: 1
+					id: "12B7844B92A9694E"
+				}
+				{
+					type: "item"
+					item: {
+						id: "handcrafted:oak_table"
+						count: 1
+					}
+					count: 1
+					id: "78850FB1CC37CA35"
+				}
+				{
+					type: "item"
+					item: {
+						id: "handcrafted:oak_cupboard"
+						count: 1
+					}
+					count: 1
+					id: "3D15938D19C5DB3D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:white_wool"
+						count: 1
+					}
+					count: 16
+					id: "122C0D873BB3DC78"
+				}
+				{
+					type: "xp"
+					xp: 100
+					id: "5E60D0A8EE73ED89"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"3BBB0CD9F6794101"
+			]
+		}
+		{
+			id: "747413B1A92EC6FC"
+			icon: {
+				id: "supplementaries:globe"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "supplementaries:jar"
+						count: 1
+					}
+					count: 1
+					id: "5A0D285BA7F75BD5"
+				}
+				{
+					type: "item"
+					item: {
+						id: "supplementaries:sack"
+						count: 1
+					}
+					count: 1
+					id: "1030EB3FBBF0E09D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "supplementaries:globe"
+						count: 1
+					}
+					count: 1
+					id: "7FBF8A37D5E6D319"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "350FCEF007B6D39A"
+				}
+			]
+			x: 2.2d
+			y: 3.0d
+			dependencies: [
+				"3BBB0CD9F6794101"
+			]
+		}
+		{
+			id: "1059BBD0AB5E9806"
+			icon: {
+				id: "mcwroofs:oak_roof"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "dom_3"
+					icon: {
+						id: "minecraft:bricks"
+						count: 1
+					}
+					id: "7A1EEE3F7CC16DC9"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "77637680C2F57D36"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:lantern"
+						count: 1
+					}
+					count: 8
+					id: "75946A4439386601"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "1E5B12AB5F10682A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"1DC3136CAF6B2546"
+			]
+		}
+		{
+			id: "325D85182CD5D12A"
+			icon: {
+				id: "minecraft:lantern"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "supplementaries:sconce"
+						count: 1
+					}
+					count: 4
+					id: "58384BC9D9B63DDA"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:glowstone"
+						count: 1
+					}
+					count: 8
+					id: "7F1954D0DA451785"
+				}
+			]
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"38380BDD033A86BA"
+			]
+		}
+		{
+			id: "500A4A43997342AC"
+			icon: {
+				id: "handcrafted:oak_fancy_bed"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "dom_4"
+					icon: {
+						id: "handcrafted:oak_fancy_bed"
+						count: 1
+					}
+					id: "144551D6D7341DD5"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+					id: "1AF018D5CF4D6027"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:enchanted_golden_apple"
+						count: 1
+					}
+					count: 1
+					id: "7F60CB7E6C6FF807"
+				}
+				{
+					type: "xp"
+					xp: 900
+					id: "539EA886AD615A12"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"1059BBD0AB5E9806"
+			]
+		}
+		{
+			id: "76786B4DC905135C"
+			icon: {
+				id: "minecraft:beacon"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "dom_5"
+					icon: {
+						id: "minecraft:beacon"
+						count: 1
+					}
+					id: "76C21CDB4F7D25B7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_emerald"
+						count: 1
+					}
+					count: 2
+					id: "56C7A8AEF5478BB2"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:esencja_mityczna"
+						count: 1
+					}
+					count: 1
+					id: "75147E6A0949F290"
+				}
+				{
+					type: "xp"
+					xp: 2000
+					id: "5222A46CA9155416"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"500A4A43997342AC"
+			]
+		}
+	]
+	quest_links: []
+}

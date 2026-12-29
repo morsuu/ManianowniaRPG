@@ -1,0 +1,513 @@
+{
+	id: "13EE90EA659316E5"
+	filename: "akt4"
+	group: "3A6E4CC6DD22C427"
+	order_index: 4
+	icon: {
+		id: "aether:holystone"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "3BEB8E473294512F"
+			icon: {
+				id: "minecraft:glowstone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "dimension"
+					dimension: "aether:the_aether"
+					id: "7449D41138C9049C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "102E74616E2AA303"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:phantom_membrane"
+						count: 1
+					}
+					count: 4
+					id: "7EF4F6D15605B79E"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "3DAADEAC1E3FC03D"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"35B3689B6535CCA6"
+			]
+		}
+		{
+			id: "173E524144D592F0"
+			icon: {
+				id: "aether:zanite_gemstone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "aether:zanite_gemstone"
+						count: 1
+					}
+					count: 16
+					id: "139628E18890064D"
+				}
+				{
+					type: "item"
+					item: {
+						id: "aether:ambrosium_shard"
+						count: 1
+					}
+					count: 16
+					id: "3C49E972E422BC00"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "3E52BA87A0CD93A6"
+				}
+				{
+					type: "item"
+					item: {
+						id: "aether:skyroot_bucket"
+						count: 1
+					}
+					count: 2
+					id: "574BB8A1FB1DD19E"
+				}
+				{
+					type: "xp"
+					xp: 300
+					id: "576F51636C54E87A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"3BEB8E473294512F"
+			]
+		}
+		{
+			id: "11191B266E917DF5"
+			icon: {
+				id: "legendary_monsters:axe_of_lightning"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_legendary_monsters_cloud_golem"
+					icon: {
+						id: "legendary_monsters:axe_of_lightning"
+						count: 1
+					}
+					id: "3D522E518BF48FC9"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "7BB21F29481B179C"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 2
+					id: "3ACE6FC1B4DE4423"
+				}
+				{
+					type: "xp"
+					xp: 700
+					id: "36140F1EFFE2A54E"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"3BEB8E473294512F"
+			]
+		}
+		{
+			id: "54A51EDC6F120D2D"
+			icon: {
+				id: "cataclysm:cursium_ingot"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_maledictus"
+					icon: {
+						id: "cataclysm:cursed_eye"
+						count: 1
+					}
+					id: "7ED26AB25A10F27D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 4
+					id: "1B5824CAB79E1FB4"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 3
+					id: "1E9813C716E43057"
+				}
+				{
+					type: "xp"
+					xp: 1200
+					id: "583D63CCEDB05DD8"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"3BEB8E473294512F"
+			]
+		}
+		{
+			id: "3B4B683D33CD55C7"
+			icon: {
+				id: "cataclysm:storm_eye"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_cataclysm_scylla"
+					icon: {
+						id: "cataclysm:storm_eye"
+						count: 1
+					}
+					id: "3E7AF26FA0D3F64B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 4
+					id: "5F6E73E0E9B22153"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 3
+					id: "547ECDB4FD099FE4"
+				}
+				{
+					type: "xp"
+					xp: 1200
+					id: "77E0422D245574D3"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 3.0d
+			dependencies: [
+				"3BEB8E473294512F"
+			]
+		}
+		{
+			id: "3EAB06C818584083"
+			icon: {
+				id: "aether:bronze_dungeon_key"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_aether_slider"
+					icon: {
+						id: "aether:bronze_dungeon_key"
+						count: 1
+					}
+					id: "150F383ECB88178E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "12CD9C2C90535529"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 2
+					id: "76CAFB207B38F77E"
+				}
+				{
+					type: "xp"
+					xp: 600
+					id: "17ECCBB644B129D2"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"173E524144D592F0"
+			]
+		}
+		{
+			id: "7BFB6EE04F925F50"
+			icon: {
+				id: "aether:incubator"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "aether:incubator"
+						count: 1
+					}
+					count: 1
+					id: "766140B9EFF7E946"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "aether:aechor_petal"
+						count: 1
+					}
+					count: 8
+					id: "1B9EC5685D51EEDD"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "36F8E0A839403D05"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"173E524144D592F0"
+			]
+		}
+		{
+			id: "7C2701039AD60032"
+			icon: {
+				id: "aether:victory_medal"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "aether:victory_medal"
+						count: 1
+					}
+					count: 10
+					id: "3DA7D2A456B375F9"
+				}
+				{
+					type: "gamestage"
+					stage: "ubity_aether_valkyrie_queen"
+					icon: {
+						id: "aether:silver_dungeon_key"
+						count: 1
+					}
+					id: "37BEB2CE21419CC7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 3
+					id: "1B385E77CFE82A9A"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 3
+					id: "760CAF8F46526FE9"
+				}
+				{
+					type: "xp"
+					xp: 900
+					id: "5B7015EF3D5AAD55"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"3EAB06C818584083"
+			]
+		}
+		{
+			id: "51C600C641B1C556"
+			icon: {
+				id: "aether:gold_dungeon_key"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ubity_aether_sun_spirit"
+					icon: {
+						id: "aether:gold_dungeon_key"
+						count: 1
+					}
+					id: "5E6BA9083C1DAA3B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 8
+					id: "144F88CCB14928EF"
+				}
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 4
+					id: "1F8CE3EDFBC53DD3"
+				}
+				{
+					type: "xp"
+					xp: 2000
+					id: "5FAF8EDB21A4DD92"
+				}
+				{
+					type: "command"
+					command: "rpg mit {p}"
+					permission_level: 2
+					silent: true
+					icon: {
+						id: "minecraft:nether_star"
+						count: 1
+					}
+					id: "573D74EA92E2D1A9"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"7C2701039AD60032"
+			]
+		}
+		{
+			id: "3B818BE2379814D8"
+			icon: {
+				id: "minecraft:nether_star"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "10347B9F4D7B5A4B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "7C1C381B835EB959"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "7D0A78FBFEB3142D"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 11.0d
+			y: 0.0d
+			dependencies: [
+				"51C600C641B1C556"
+			]
+		}
+	]
+	quest_links: []
+}

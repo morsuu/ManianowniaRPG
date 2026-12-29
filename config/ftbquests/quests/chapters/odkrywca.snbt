@@ -1,0 +1,699 @@
+{
+	id: "313FD5C982569C7E"
+	filename: "odkrywca"
+	group: "7189B5A5DA8C846F"
+	order_index: 13
+	icon: {
+		id: "minecraft:spyglass"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5F2051E1043BE22F"
+			icon: {
+				id: "explorerscompass:explorerscompass"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "784D049A29355DB2"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1
+					}
+					count: 16
+					id: "7CE9A7751B79A30A"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 1
+					}
+					count: 64
+					id: "7AD9E3EC2E327E64"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"36D2F9D680208F01"
+			]
+		}
+		{
+			id: "72F7EA55FEC3D48B"
+			icon: {
+				id: "minecraft:barrel"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "explorify:tavern"
+					id: "18265709B88B75FD"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "56198F092723A79A"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "726E92193DAF457D"
+				}
+			]
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"5F2051E1043BE22F"
+			]
+		}
+		{
+			id: "14224795FFEB56B8"
+			icon: {
+				id: "minecraft:ladder"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:firewatch_tower_forest"
+					id: "1EEBBF378BB7F490"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "14DAB6E9D822BC4C"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "1956C33A3D60C24B"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"5F2051E1043BE22F"
+			]
+		}
+		{
+			id: "17D8A8CA90298AF6"
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:bandit_village"
+					id: "34830D1323652ECA"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "35FBA9F8911378DC"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "34118E76F0D3C1BD"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"5F2051E1043BE22F"
+			]
+		}
+		{
+			id: "14E5873DD194E727"
+			icon: {
+				id: "minecraft:cobweb"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "structory:old_manor"
+					id: "32C05A0CE50A7A49"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "52A4990FB7CBA3D9"
+				}
+				{
+					type: "xp"
+					xp: 120
+					id: "5B6FD1F4C57374C8"
+				}
+			]
+			x: 2.2d
+			y: 3.0d
+			dependencies: [
+				"5F2051E1043BE22F"
+			]
+		}
+		{
+			id: "11350B264934BC2E"
+			icon: {
+				id: "minecraft:iron_axe"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:illager_fort"
+					id: "59813C04422F5930"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "3B43FC9C7B5D3612"
+				}
+				{
+					type: "xp"
+					xp: 220
+					id: "32616C2BDED77616"
+				}
+			]
+			x: 4.4d
+			y: 1.0d
+			dependencies: [
+				"72F7EA55FEC3D48B"
+				"14224795FFEB56B8"
+			]
+		}
+		{
+			id: "5CF0E94DBE119D2A"
+			icon: {
+				id: "minecraft:red_mushroom"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:mushroom_mines"
+					id: "17CAB259429064D7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "54980D5037A79E53"
+				}
+				{
+					type: "xp"
+					xp: 220
+					id: "53AE54147E4BA63A"
+				}
+			]
+			x: 4.4d
+			y: -1.0d
+			dependencies: [
+				"72F7EA55FEC3D48B"
+				"14224795FFEB56B8"
+			]
+		}
+		{
+			id: "73F22A7D2D45C247"
+			icon: {
+				id: "minecraft:enchanting_table"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "terralith:mage_tower"
+					id: "556B8C61B0BAE64B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "507458AB5F6E14C3"
+				}
+				{
+					type: "xp"
+					xp: 220
+					id: "3B9610095D6205A1"
+				}
+			]
+			x: 4.4d
+			y: 4.0d
+			dependencies: [
+				"72F7EA55FEC3D48B"
+				"14224795FFEB56B8"
+			]
+		}
+		{
+			id: "13E0BB8DFF501F0D"
+			icon: {
+				id: "minecraft:bone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:creeping_crypt"
+					id: "11966680E0FA0C81"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "7FE902D1F368DFF7"
+				}
+				{
+					type: "xp"
+					xp: 220
+					id: "7F633374E9055DD5"
+				}
+			]
+			x: 4.4d
+			y: -4.0d
+			dependencies: [
+				"72F7EA55FEC3D48B"
+				"14224795FFEB56B8"
+			]
+		}
+		{
+			id: "762C1270015DAD50"
+			icon: {
+				id: "minecraft:diamond_sword"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:keep_kayra"
+					id: "5E7709EB4840B5D2"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "3FF67E739587B53C"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "79625C9A5EF30362"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "12089C63413BDC64"
+			icon: {
+				id: "minecraft:gold_block"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:shiraz_palace"
+					id: "5910AE7D387473C1"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "7235AA045735C76D"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "362CFCDCDDEE937A"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 1.5d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "197E56CC7E674B07"
+			icon: {
+				id: "minecraft:poisonous_potato"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:plague_asylum"
+					id: "36791CE94BED8201"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "718E1BB10BBDDEBA"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "3FA487A829EA1A18"
+				}
+			]
+			x: 6.6000000000000005d
+			y: -1.5d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "361F34527096FA01"
+			icon: {
+				id: "minecraft:shield"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:coliseum"
+					id: "7A30208B14FC4FD3"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "5FCADD47C3C9D6DB"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "5BC50F8BC3A25B95"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 3.0d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "5B1820F628374BCB"
+			icon: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:illager_manor"
+					id: "36B4CC044960FC99"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "350E0A59C4C14893"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "1F269F61E77A2F2D"
+				}
+			]
+			x: 6.6000000000000005d
+			y: -3.0d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "1BD7793FD9A7E554"
+			icon: {
+				id: "minecraft:sculk_shrieker"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "minecraft:ancient_city"
+					id: "77EDCB854CDFC515"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 8
+					id: "1C1BAAE3074A3489"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "1A21782EB26290F0"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 4.5d
+			dependencies: [
+				"11350B264934BC2E"
+				"5CF0E94DBE119D2A"
+			]
+		}
+		{
+			id: "729FECCEB97AB88B"
+			icon: {
+				id: "minecraft:elytra"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "dungeons_arise:heavenly_challenger"
+					id: "3388F0A440F992EE"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "77EE1B34D6341BAE"
+				}
+				{
+					type: "xp"
+					xp: 700
+					id: "13A230A490F1C80C"
+				}
+			]
+			x: 8.8d
+			y: 1.0d
+			dependencies: [
+				"762C1270015DAD50"
+				"12089C63413BDC64"
+			]
+		}
+		{
+			id: "72CB6CE7AC2DD286"
+			icon: {
+				id: "minecraft:blaze_rod"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:nether_keep"
+					id: "59FE281E3D4DF9DA"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "74533056F637F6C3"
+				}
+				{
+					type: "xp"
+					xp: 700
+					id: "3DE451712B04D968"
+				}
+			]
+			x: 8.8d
+			y: -1.0d
+			dependencies: [
+				"762C1270015DAD50"
+				"12089C63413BDC64"
+			]
+		}
+		{
+			id: "571ABAA8E28E826A"
+			icon: {
+				id: "minecraft:golden_axe"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:piglin_donjon"
+					id: "553AEAD7A0A03C94"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "1CD069D9F8C2B1F8"
+				}
+				{
+					type: "xp"
+					xp: 700
+					id: "1075A95CE60EAEA5"
+				}
+			]
+			x: 8.8d
+			y: 4.0d
+			dependencies: [
+				"762C1270015DAD50"
+				"12089C63413BDC64"
+			]
+		}
+		{
+			id: "5BF41F710E88BA1D"
+			icon: {
+				id: "minecraft:purpur_block"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "structure"
+					structure: "nova_structures:end_castle"
+					id: "54D337D1075D3084"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 2
+					id: "7BD13A5D485FBC31"
+				}
+				{
+					type: "xp"
+					xp: 700
+					id: "12DFA277020E22E9"
+				}
+			]
+			x: 8.8d
+			y: -4.0d
+			dependencies: [
+				"762C1270015DAD50"
+				"12089C63413BDC64"
+			]
+		}
+	]
+	quest_links: []
+}

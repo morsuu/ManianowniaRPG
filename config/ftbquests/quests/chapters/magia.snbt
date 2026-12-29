@@ -1,0 +1,853 @@
+{
+	id: "1F618B25A6013F0D"
+	filename: "magia"
+	group: "1304A53FDFE9C53C"
+	order_index: 7
+	icon: {
+		id: "spell_engine:spell_binding"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "31FFF748ED0DB38E"
+			icon: {
+				id: "spell_engine:spell_binding"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spell_engine:spell_binding"
+						count: 1
+					}
+					count: 1
+					id: "5E080D0DBC4BCA1C"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 16
+					id: "7A45956DDB3A345B"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:bookshelf"
+						count: 1
+					}
+					count: 4
+					id: "30921C9ABC3FF42E"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "74FC74723540E350"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"15DFD45A4F0E68A4"
+			]
+		}
+		{
+			id: "32BD7E2B0DC1617E"
+			icon: {
+				id: "runes:crafting_altar"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "runes:crafting_altar"
+						count: 1
+					}
+					count: 1
+					id: "3DE04D68B2066A62"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:arcane_stone"
+						count: 1
+					}
+					count: 16
+					id: "305ED088A05368B7"
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:healing_stone"
+						count: 1
+					}
+					count: 16
+					id: "31E892DD34909F63"
+				}
+			]
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "15C97839EE3984C4"
+			icon: {
+				id: "spell_engine:spell_scroll"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "spell_engine:spell_scroll"
+						count: 1
+					}
+					count: 1
+					id: "32674A33ED7DCC50"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:experience_bottle"
+						count: 1
+					}
+					count: 8
+					id: "5E4312AA9C4FEDC9"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "1A7818EFCE0F7791"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "398195F87CC364C9"
+			icon: {
+				id: "dummmmmmy:target_dummy"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "dummmmmmy:target_dummy"
+						count: 1
+					}
+					count: 1
+					id: "1312834DE54CA122"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 150
+					id: "1978050B32923C8E"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "10970AFD09CF0F9A"
+			icon: {
+				id: "wizards:staff_wizard"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_mag"
+					icon: {
+						id: "wizards:staff_wizard"
+						count: 1
+					}
+					id: "39636CB14F55B1F4"
+				}
+				{
+					type: "item"
+					item: {
+						id: "wizards:staff_wizard"
+						count: 1
+					}
+					count: 1
+					id: "7A11D2D4E3B6D1E5"
+				}
+				{
+					type: "item"
+					item: {
+						id: "wizards:wizard_robe_chest"
+						count: 1
+					}
+					count: 1
+					id: "514295E03BCF8E74"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:arcane_stone"
+						count: 1
+					}
+					count: 32
+					id: "53A3682FAACC1067"
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:fire_stone"
+						count: 1
+					}
+					count: 32
+					id: "3C8E2010B2705BB3"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "3F9C22487F47991B"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "1C7CB1494AADA0CB"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 3.0d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "7FA9E306B633EFF2"
+			icon: {
+				id: "paladins:iron_claymore"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_paladyn"
+					icon: {
+						id: "paladins:iron_claymore"
+						count: 1
+					}
+					id: "578C471BFB80FECC"
+				}
+				{
+					type: "item"
+					item: {
+						id: "paladins:iron_claymore"
+						count: 1
+					}
+					count: 1
+					id: "327E412D6A8F5BFE"
+				}
+				{
+					type: "item"
+					item: {
+						id: "paladins:paladin_armor_chest"
+						count: 1
+					}
+					count: 1
+					id: "5C67E28285B4CE60"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:healing_stone"
+						count: 1
+					}
+					count: 48
+					id: "7D4DB67D6CAF8BBB"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "1313B0C447D29D07"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "1170591A048413C5"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: -3.0d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "14677F9AFEA6E62D"
+			icon: {
+				id: "paladins:holy_staff"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_kaplan"
+					icon: {
+						id: "paladins:holy_staff"
+						count: 1
+					}
+					id: "5EA8613602F0B419"
+				}
+				{
+					type: "item"
+					item: {
+						id: "paladins:holy_staff"
+						count: 1
+					}
+					count: 1
+					id: "71D371176C4D8919"
+				}
+				{
+					type: "item"
+					item: {
+						id: "paladins:priest_robe_chest"
+						count: 1
+					}
+					count: 1
+					id: "13F273772FAD3977"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:healing_stone"
+						count: 1
+					}
+					count: 64
+					id: "152A350AEA17DB2D"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "1E597987716DC2E8"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "1927839388B3D49C"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 4.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "544D7E6BE7902171"
+			icon: {
+				id: "rogues:iron_double_axe"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_wojownik"
+					icon: {
+						id: "rogues:iron_double_axe"
+						count: 1
+					}
+					id: "3677546AB2C170CD"
+				}
+				{
+					type: "item"
+					item: {
+						id: "rogues:iron_double_axe"
+						count: 1
+					}
+					count: 1
+					id: "350858017395E518"
+				}
+				{
+					type: "item"
+					item: {
+						id: "rogues:warrior_armor_chest"
+						count: 1
+					}
+					count: 1
+					id: "1ABC99B0DEDE05FD"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1
+					}
+					count: 16
+					id: "519D55152F787902"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "119A0A185B5AAC61"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "19A17C76936294DB"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: -4.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "10FF28E59874BF5D"
+			icon: {
+				id: "rogues:iron_dagger"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_lotrzyk"
+					icon: {
+						id: "rogues:iron_dagger"
+						count: 1
+					}
+					id: "3FCE4B9281D06C44"
+				}
+				{
+					type: "item"
+					item: {
+						id: "rogues:iron_dagger"
+						count: 1
+					}
+					count: 1
+					id: "7BF1304438F7E2EA"
+				}
+				{
+					type: "item"
+					item: {
+						id: "rogues:rogue_armor_chest"
+						count: 1
+					}
+					count: 1
+					id: "72C24ED8A308DE96"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:sugar"
+						count: 1
+					}
+					count: 16
+					id: "7DE94ED8BFC432B6"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:spider_eye"
+						count: 1
+					}
+					count: 8
+					id: "7E592F7CBA504859"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "513D97970FE84A9E"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "3CE2FE14F44F5C16"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 6.0d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "3A5937A040C24CF5"
+			icon: {
+				id: "archers:composite_longbow"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_lucznik"
+					icon: {
+						id: "archers:composite_longbow"
+						count: 1
+					}
+					id: "1B4AB256F791A251"
+				}
+				{
+					type: "item"
+					item: {
+						id: "archers:composite_longbow"
+						count: 1
+					}
+					count: 1
+					id: "1A107AC1F58C4E9F"
+				}
+				{
+					type: "item"
+					item: {
+						id: "archers:archer_armor_chest"
+						count: 1
+					}
+					count: 1
+					id: "7AF3FE7CB4C1A56E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1
+					}
+					count: 64
+					id: "70F4E57888CFFDA7"
+				}
+				{
+					type: "item"
+					item: {
+						id: "archers:small_quiver"
+						count: 1
+					}
+					count: 1
+					id: "71747B0FC1646A84"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "11405D1A12CAF367"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "57B0AE68C7EA4F96"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: -6.0d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "3618FEC9121E7B7F"
+			icon: {
+				id: "witcher_rpg:silver_witcher_sword"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "klasa_wiedzmin"
+					icon: {
+						id: "witcher_rpg:silver_witcher_sword"
+						count: 1
+					}
+					id: "1B72C673102BB039"
+				}
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:silver_witcher_sword"
+						count: 1
+					}
+					count: 1
+					id: "35C21AA9C1B05852"
+				}
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:wolven_chest"
+						count: 1
+					}
+					count: 1
+					id: "7ACF6C6365900E2D"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:silver_ingot"
+						count: 1
+					}
+					count: 8
+					id: "7AB37961B8DCEF05"
+				}
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:steel_ingot"
+						count: 1
+					}
+					count: 8
+					id: "100D994A36254F06"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "5327E63416BCE851"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "7D7486CB1DCB9182"
+				}
+			]
+			optional: true
+			x: 2.2d
+			y: 7.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+			]
+		}
+		{
+			id: "35F24695BFD6DF92"
+			icon: {
+				id: "arsenal:unique_longsword_sw"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "50CA89FB552A7665"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:odlamek_duszy"
+						count: 1
+					}
+					count: 2
+					id: "1362CC61D3F52CB8"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "5594E7C6E5283D10"
+				}
+			]
+			x: 2.2d
+			y: -7.5d
+			dependencies: [
+				"31FFF748ED0DB38E"
+				"3BEB8E473294512F"
+			]
+		}
+		{
+			id: "39FBA2AAE84E49C7"
+			icon: {
+				id: "runes:medium_rune_pouch"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "runes:medium_rune_pouch"
+						count: 1
+					}
+					count: 1
+					id: "1379264F1A2F4645"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "runes:fire_stone"
+						count: 1
+					}
+					count: 32
+					id: "347011B540537336"
+				}
+				{
+					type: "item"
+					item: {
+						id: "runes:frost_stone"
+						count: 1
+					}
+					count: 32
+					id: "3598B4BFBC731889"
+				}
+			]
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"32BD7E2B0DC1617E"
+			]
+		}
+		{
+			id: "52A29E1DD1608201"
+			icon: {
+				id: "witcher_rpg:wolf_school_medallion"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:wolf_school_medallion"
+						count: 1
+					}
+					count: 1
+					id: "1DC6FC88B3A6F10B"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:enhanced_diagram"
+						count: 1
+					}
+					count: 1
+					id: "78A3431646D694A4"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "51150309619D245E"
+				}
+			]
+			optional: true
+			x: 4.4d
+			y: 7.5d
+			dependencies: [
+				"3618FEC9121E7B7F"
+			]
+		}
+		{
+			id: "1F46C0EF3E4D145A"
+			icon: {
+				id: "witcher_rpg:master_spell_book"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:master_spell_book"
+						count: 1
+					}
+					count: 1
+					id: "7E1ECFF32F8A53E8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "witcher_rpg:superior_diagram"
+						count: 1
+					}
+					count: 1
+					id: "7134213BE979D3EF"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "5AF7B19547E3E341"
+				}
+				{
+					type: "xp"
+					xp: 500
+					id: "76BCF6C00BB0D8ED"
+				}
+			]
+			optional: true
+			x: 6.6000000000000005d
+			y: 7.5d
+			dependencies: [
+				"52A29E1DD1608201"
+			]
+		}
+	]
+	quest_links: []
+}

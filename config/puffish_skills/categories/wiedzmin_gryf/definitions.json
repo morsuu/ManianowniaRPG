@@ -148,7 +148,7 @@
  "stream": {
   "title": "Strumień ognia",
   "description": {
-   "text": "Igni przypala wrogów na 3 s.",
+   "text": "Igni spowalnia trafionych wrogów na 3 s.",
    "color": "green"
   },
   "icon": {

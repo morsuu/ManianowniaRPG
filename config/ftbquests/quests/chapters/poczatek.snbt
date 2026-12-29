@@ -1,0 +1,378 @@
+{
+	id: "52781899D8BE83CB"
+	filename: "poczatek"
+	group: "3A6E4CC6DD22C427"
+	order_index: 0
+	icon: {
+		id: "kubejs:klucz_domu"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "72252B6A1318964E"
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "1FCFEC0ED4C5EAF7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:bread"
+						count: 1
+					}
+					count: 16
+					id: "33ADE955D4482551"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:torch"
+						count: 1
+					}
+					count: 32
+					id: "51498913BC29D7E5"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 10
+					id: "126518BCEF8BB005"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "387EBD65B9847525"
+			icon: {
+				id: "spell_engine:spell_book"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ma_klase"
+					icon: {
+						id: "spell_engine:spell_book"
+						count: 1
+					}
+					id: "12387F6D46AA6603"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1
+					}
+					count: 8
+					id: "3961FA90602A745C"
+				}
+				{
+					type: "xp"
+					xp: 50
+					id: "7A713680B3062F60"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"72252B6A1318964E"
+			]
+		}
+		{
+			id: "323615530FAA0CFD"
+			icon: {
+				id: "minecraft:white_banner"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "75BB3B0127627325"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 10
+					id: "55B09D0DA720638F"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"72252B6A1318964E"
+			]
+		}
+		{
+			id: "77556B56AFF70C06"
+			icon: {
+				id: "minecraft:oak_sapling"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "39A55BA0BDA543E1"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 80
+					id: "1D3E1850F9E64548"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"387EBD65B9847525"
+			]
+		}
+		{
+			id: "15DFD45A4F0E68A4"
+			icon: {
+				id: "spell_engine:spell_binding"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5062D6FC65D5EEC4"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 12
+					id: "319D3CC58FA0ED0E"
+				}
+				{
+					type: "xp"
+					xp: 60
+					id: "1F49C0E2B071B5AE"
+				}
+			]
+			x: 4.4d
+			y: 1.5d
+			dependencies: [
+				"387EBD65B9847525"
+			]
+		}
+		{
+			id: "7B309E62AAC00069"
+			icon: {
+				id: "minecraft:feather"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5AF70484A9B21C30"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:cooked_beef"
+						count: 1
+					}
+					count: 8
+					id: "7C8EE3B2461F8873"
+				}
+			]
+			x: 4.4d
+			y: -1.5d
+			dependencies: [
+				"387EBD65B9847525"
+			]
+		}
+		{
+			id: "36D2F9D680208F01"
+			icon: {
+				id: "explorerscompass:explorerscompass"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "5FFA2193B24FC7ED"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "explorerscompass:explorerscompass"
+						count: 1
+					}
+					count: 1
+					id: "3EC9CD3EA5D1C5EB"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 10
+					id: "1C144A418BAA8B9F"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"77556B56AFF70C06"
+			]
+		}
+		{
+			id: "7E89B7CDB5BD3FC8"
+			icon: {
+				id: "minecraft:iron_chestplate"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1
+					}
+					count: 32
+					id: "3770A1E56A2EF818"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:golden_apple"
+						count: 1
+					}
+					count: 2
+					id: "587596794FFDBF9C"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "505F9FBD54878B12"
+				}
+				{
+					type: "xp"
+					xp: 100
+					id: "7D41A2B6B7B1499A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 8.8d
+			y: 0.0d
+			dependencies: [
+				"36D2F9D680208F01"
+			]
+		}
+		{
+			id: "1BBFCC397F652300"
+			icon: {
+				id: "gravestone:gravestone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3C5C26DED3D44A40"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:ender_pearl"
+						count: 1
+					}
+					count: 2
+					id: "58E2676BE1705D14"
+				}
+			]
+			x: 8.8d
+			y: 1.5d
+			dependencies: [
+				"36D2F9D680208F01"
+			]
+		}
+		{
+			id: "3D3F4C7495E1FB7E"
+			icon: {
+				id: "kubejs:klucz_domu"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "3B5E9F8B9318CC48"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "kubejs:klucz_domu"
+						count: 1
+					}
+					count: 1
+					id: "50321B20A79657D4"
+				}
+				{
+					type: "item"
+					item: {
+						id: "minecraft:red_bed"
+						count: 1
+					}
+					count: 1
+					id: "3B10A265904354BF"
+				}
+			]
+			x: 11.0d
+			y: 0.0d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+	]
+	quest_links: []
+}

@@ -1,0 +1,1044 @@
+{
+	"chapter_group.3A6E4CC6DD22C427.title": "KAMPANIA"
+	"chapter_group.1304A53FDFE9C53C.title": "ROZWÓJ POSTACI"
+	"chapter_group.56AD3BE6A734709B.title": "DOM I ŻYCIE"
+	"chapter_group.7189B5A5DA8C846F.title": "ŚWIAT"
+	"chapter.52781899D8BE83CB.title": "Początek"
+	"chapter.52781899D8BE83CB.chapter_subtitle": [
+		"Tu zaczynasz"
+	]
+	"task.1FCFEC0ED4C5EAF7.title": "Zaczynamy!"
+	"quest.72252B6A1318964E.title": "Witaj w Manianowni!"
+	"quest.72252B6A1318964E.quest_desc": [
+		"Świat pękł, a z rozdarcia wyszli bossowie. Ktoś musi to posprzątać. Pech chciał, że to wy."
+		""
+		"Księga questów poprowadzi was za rękę przez każdy mod. Złote zębatki to główna kampania, reszta to poboczne. Nic nie znika na czas, więc rób w swoim tempie."
+		""
+		"Po zaliczeniu zadania KLIKNIJ nagrodę, żeby ją odebrać. Każdy w drużynie odbiera własną."
+	]
+	"task.75BB3B0127627325.title": "Jesteśmy w drużynie"
+	"quest.323615530FAA0CFD.title": "Jedna drużyna"
+	"quest.323615530FAA0CFD.quest_desc": [
+		"Załóżcie wspólną drużynę, ZANIM ruszycie dalej. Wtedy postęp questów liczy się wszystkim."
+		""
+		"1. Jedna osoba wpisuje: /ftbteams party create Manianownia"
+		"2. Zaprasza resztę: /ftbteams party invite <nick>"
+		"3. Każdy wpisuje: /ftbteams party join Manianownia (albo klika zaproszenie na czacie)"
+		""
+		"Grasz solo? Po prostu odhacz."
+	]
+	"task.12387F6D46AA6603.title": "Wybierz klasę"
+	"quest.387EBD65B9847525.title": "Kim jesteś?"
+	"quest.387EBD65B9847525.quest_desc": [
+		"Wpisz /klasa i wybierz jedną z siedmiu: Mag, Paladyn, Kapłan, Wojownik, Łotrzyk, Łucznik albo Wiedźmin. Wybór jest na stałe, więc dogadajcie się: tarcza, leczenie i obrażenia to dobry skład."
+		""
+		"Od tej chwili bossowie dają ci łup pod TWOJĄ klasę."
+	]
+	"task.5062D6FC65D5EEC4.title": "Księga założona"
+	"quest.15DFD45A4F0E68A4.title": "Pierwszy czar"
+	"quest.15DFD45A4F0E68A4.quest_desc": [
+		"Otwórz ekwipunek i włóż księgę zaklęć do slotu na księgę. Weź do ręki broń swojej klasy: nad paskiem pojawią się umiejętności."
+		""
+		"Czary magów, paladynów i kapłanów zużywają runy, resztę robisz „z palca”."
+	]
+	"task.39A55BA0BDA543E1.title": "Wydałem punkt"
+	"quest.77556B56AFF70C06.title": "Drzewko umiejętności"
+	"quest.77556B56AFF70C06.quest_desc": [
+		"Naciśnij K. Masz drzewko klasy, wspólne drzewko „Podróżnik” i mistrzostwo broni. Punkty lecą za pokonane potwory."
+		""
+		"Punktów jest MNIEJ niż umiejętności, więc składasz własny build. Czerwone linie to wybór albo-albo. Pomyłka? W sklepie kupisz zwrot punktów."
+	]
+	"task.5AF70484A9B21C30.title": "Umiem w uniki"
+	"quest.7B309E62AAC00069.title": "Przewrót"
+	"quest.7B309E62AAC00069.quest_desc": [
+		"R to przewrót. Unikaj nim ciosów bossów, bo stanie w miejscu boli."
+		""
+		"Ważne klawisze:"
+		"U questy, K drzewko, R przewrót, B plecak, N terminal magazynu, M mapa, J punkty na mapie"
+		"C / Y / X moce hełmu, napierśnika i butów z bossów, V moc broni"
+	]
+	"task.5FFA2193B24FC7ED.title": "Rozumiem"
+	"quest.36D2F9D680208F01.title": "Dokąd teraz?"
+	"quest.36D2F9D680208F01.quest_desc": [
+		"Oto Kompas Odkrywcy. Prawy klik otwiera listę wszystkich budowli: wpisujesz nazwę, a on pokazuje drogę. Każdy quest o miejscu podaje nazwę do wpisania."
+		""
+		"Do tego masz minimapę i mapę świata (M)."
+	]
+	"quest.7E89B7CDB5BD3FC8.title": "Porządny sprzęt"
+	"quest.7E89B7CDB5BD3FC8.quest_desc": [
+		"Zanim ruszysz na bossa, zbierz żelazo. Zbroja klasowa jest lepsza od zwykłej: w EMI (panel po prawej) wpisz np. rogues, paladins, wizards, archers albo witcher i sprawdź receptury (klawisz R nad przedmiotem w ekwipunku)."
+	]
+	"task.3C5C26DED3D44A40.title": "Wiem, gdzie szukać rzeczy"
+	"quest.1BBFCC397F652300.title": "Jak umrzesz"
+	"quest.1BBFCC397F652300.quest_desc": [
+		"Po śmierci rzeczy czekają w nagrobku. Podejdź i odbierz je. Podniesiesz też skrzynie i moby: kucnij z pustymi rękami i kliknij prawym (Carry On)."
+	]
+	"task.3B5E9F8B9318CC48.title": "Biorę klucz"
+	"quest.3D3F4C7495E1FB7E.title": "Klucz do domu"
+	"quest.3D3F4C7495E1FB7E.quest_desc": [
+		"Budowanie się opłaca! Postaw łóżko pod dachem i kliknij je kluczem. Gra oceni dom, a siedzenie w nim daje premie: serca, szybsze kopanie, szczęście, a na końcu siłę."
+		""
+		"Szczegóły w rozdziale „Dom”."
+	]
+	"chapter.1FD53BF7DF7FCB47.title": "Akt I: Pogranicze"
+	"chapter.1FD53BF7DF7FCB47.chapter_subtitle": [
+		"Pierwsze rozdarcia"
+	]
+	"task.3690694249739BCD.title": "Znajdź wioskę"
+	"quest.1A3B845E77A6792F.title": "Plotki z tawerny"
+	"quest.1A3B845E77A6792F.quest_desc": [
+		"Wieśniacy mówią o potworze w śniegach i wieży, w której nocą palą się niebieskie światła. Znajdź wioskę, pohandluj, przenocuj."
+	]
+	"quest.7C60213DE8FE4140.title": "Pierwszy loch"
+	"quest.7C60213DE8FE4140.quest_desc": [
+		"Rozgrzewka: ruiny, obozy i kopalnie mają poziom trudności 1-2. Im wyższy poziom miejsca (zobaczysz komunikat), tym mocniejsze moby i LEPSZY sprzęt w skrzyniach."
+		""
+		"Skrzynie mają osobny loot dla każdego gracza, więc otwieraj wszystkie."
+	]
+	"task.5B2B379FC6AE5E4A.title": "Pokonaj: Wroughtnaut"
+	"quest.39EAB67FB94E78BA.title": "Zardzewiały strażnik"
+	"quest.39EAB67FB94E78BA.quest_desc": [
+		"Głęboko pod ziemią stoi opancerzony kolos. Ciosy odbijają się od niego, więc daj mu uderzyć, a potem bij w ODSŁONIĘTE PLECY."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: wrought_chamber"
+	]
+	"task.323C2C6397440183.title": "Pokonaj: Frostmaw"
+	"quest.7C4DA032EA4215CE.title": "Nie budź go"
+	"quest.7C4DA032EA4215CE.quest_desc": [
+		"Frostmaw śpi w śniegu. Możesz ukraść mu lodowy kryształ albo go obudzić i wygrać uczciwie. Weź jedzenie i kogoś do towarzystwa."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostmaw_spawn"
+	]
+	"task.50D22DFC395377DE.title": "Pokonaj: Overgrown Colossus"
+	"quest.3EBCBA1BBC8A4AAC.title": "Omszały kolos"
+	"quest.3EBCBA1BBC8A4AAC.quest_desc": [
+		"W świątyni w dżungli drzemie kolos porośnięty mchem."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mossy_temple"
+	]
+	"task.3A7C16DB7332334F.title": "Pokonaj: Skor"
+	"quest.56D583D9E6B51489.title": "Skor, pan śniegów"
+	"quest.56D583D9E6B51489.quest_desc": [
+		"Pierwszy prawdziwy boss kampanii. Kryjówka yeti leży na śnieżnych równinach. Trzymaj dystans, gdy skacze, i turlaj się W BOK."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: yeti_hideout"
+	]
+	"quest.560BFABFCA1D780E.title": "Gwiazda dusz"
+	"quest.560BFABFCA1D780E.quest_desc": [
+		"Nocny Licz karmi się duszami. Zabijaj nieumarłych, a co jakiś czas wypadnie Gwiazda dusz (Soul Star). Rzuć jedną jak oko Endera, a pokaże drogę do jego wieży."
+	]
+	"task.736A03DC6994828E.title": "Dotrzyj do wieży"
+	"quest.117AE881C30ABB4C.title": "Wieża Licza"
+	"quest.117AE881C30ABB4C.quest_desc": [
+		"Wieża stoi w zimnych krainach. Przygotuj się na dole: na szczycie nie będzie czasu."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: lich_tower"
+	]
+	"task.3671E90B56559EDB.title": "Pokonaj: Night Lich"
+	"reward.178FC49CDCAEA2DB.title": "Odblokuj podklasę"
+	"quest.323F98DB01676D14.title": "Koniec wiecznej nocy"
+	"quest.323F98DB01676D14.quest_desc": [
+		"Włóż Gwiazdy dusz w ołtarze na szczycie wieży. Licz teleportuje się, rzuca kometami i woła pomocników. Najpierw pomocnicy, potem on. Komety da się odbić ciosem."
+	]
+	"task.31AE494F2DBA8648.title": "Wybierz podklasę"
+	"quest.39D6564BB1C6AC96.title": "Twoja ścieżka"
+	"quest.39D6564BB1C6AC96.quest_desc": [
+		"Odbierz nagrodę „Odblokuj podklasę” z poprzedniego questa, a potem wpisz /podklasa. Dostajesz całe nowe drzewko pod K."
+		""
+		"Na przykład Paladyn staje się Obrońcą albo Mścicielem, a Wiedźmin wybiera szkołę."
+	]
+	"task.569E55FD91C4400C.title": "Pokonaj: Umvuthi"
+	"quest.512491AFF6261507.title": "Ptak słońca"
+	"quest.512491AFF6261507.quest_desc": [
+		"Umvuthi to nie zawsze wróg. Możesz z nim handlować (lubi złoto) i zdobyć błogosławieństwo słońca. Ale ma też świetną maskę."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: umvuthana_grove"
+	]
+	"task.1AB7AA05834165A0.title": "Pokonaj: Tongbi"
+	"quest.3BC238047643266F.title": "Próba rzeźbiarza"
+	"quest.3BC238047643266F.quest_desc": [
+		"Mistrz geomancji mieszka na szczycie klasztoru w górach. Daj mu Bluff Rod (z kamiennych Bluffów), żeby zacząć próbę, albo go pokonaj."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: monastery (mowziesmobs)"
+	]
+	"chapter.5D300328065BE180.title": "Akt II: Morze i piaski"
+	"chapter.5D300328065BE180.chapter_subtitle": [
+		"Drugie rozdarcie"
+	]
+	"task.585F1F472CE41CCE.title": "Dotrzyj na pustynię"
+	"task.3E9189EC3C06B0D4.title": "Wypłyń na ocean"
+	"quest.53217F29901F2732.title": "Dwa kierunki"
+	"quest.53217F29901F2732.quest_desc": [
+		"Rozdarcie rośnie. Jedni mówią o czerwiu pod piaskami, inni o mackach w głębinach. Zacznij, gdzie chcesz."
+		""
+		"Czas na diamenty i drugi tier zbroi klasowej."
+	]
+	"quest.3B6B3C13ADC78E18.title": "Diamentowy poziom"
+	"quest.3B6B3C13ADC78E18.quest_desc": [
+		"Sprzęt z aktu I zacznie odstawać. Diamentowe bronie i zbroje klas (assassin, berserker, crusader, prior, ranger, szaty żywiołów) to standard na ten akt."
+	]
+	"task.564A1C1732DBCF6D.title": "Pokonaj: Sirok"
+	"quest.77B1E5A8C1D5B769.title": "Sirok, czerw pustyni"
+	"quest.77B1E5A8C1D5B769.quest_desc": [
+		"Gniazdo jest na pustyni. Patrz na piasek: gdy się rusza, uciekaj w bok. Bij, kiedy głowa jest na wierzchu."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sandworm_nest"
+	]
+	"task.55DDD51609C2FA53.title": "Pokonaj: Nerakyss"
+	"quest.19938CD259734B2B.title": "Nerakyss, Kraken"
+	"quest.19938CD259734B2B.quest_desc": [
+		"Statek-widmo dryfuje na głębokim oceanie. Walczycie na pokładzie: używajcie armat i odcinajcie macki."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: kraken_ship"
+	]
+	"quest.3FD6841746AFD710.title": "Lodowy labirynt"
+	"quest.3FD6841746AFD710.quest_desc": [
+		"Głęboki zamarznięty ocean to cmentarzysko statków. Na pirackich statkach leży Róg z muszli (Shell Horn). Ubierz coś na oddychanie pod wodą."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: pirate_ship"
+	]
+	"task.7F1CC3909708A7A5.title": "Pokonaj: Kapitan Cornelia"
+	"quest.5F7F654575918A03.title": "Duch kapitan Cornelii"
+	"quest.5F7F654575918A03.quest_desc": [
+		"Zadmij w Róg z muszli przy wodzie, w Lodowym Labiryncie. Cornelia nie lubi gości."
+	]
+	"task.39AC1C0CE5D68992.title": "Pokonaj: Maze Mother"
+	"quest.7CAC7B25EAA13001.title": "Matka labiryntu"
+	"quest.7CAC7B25EAA13001.quest_desc": [
+		"Coś wielkiego pływa pod krami. Z jej łupów i płetw zrobisz sprzęt do walki pod wodą."
+	]
+	"task.71D536BD9696747A.title": "Pokonaj: Void Blossom"
+	"quest.31BB53430005F1FC.title": "Kwiat pustki"
+	"quest.31BB53430005F1FC.quest_desc": [
+		"Zrób Void Lily (konwalia + odłamek ametystu) i patrz, dokąd lecą pyłki. Kwiat rośnie na samym dnie jaskiń. Niszcz pąki, bo go leczą."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: void_blossom"
+	]
+	"task.171970488756D620.title": "Pokonaj: Dune Sentinel"
+	"quest.7560EB0554D2D993.title": "Wydmowy wartownik"
+	"quest.7560EB0554D2D993.quest_desc": [
+		"Starożytna machina wojenna pilnuje zrujnowanej piramidy."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_pyramid"
+	]
+	"task.16A2477409E8E02B.title": "Pokonaj: Frostbitten Golem"
+	"quest.52F1E9D7A4A49EC1.title": "Najzimniejszy golem"
+	"quest.52F1E9D7A4A49EC1.quest_desc": [
+		"Świątynia w śniegach, a w środku golem, który zamraża na kość."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostbitten_temple"
+	]
+	"task.7BA7E3D71FCC4425.title": "Pokonaj: Ancient Guardian"
+	"quest.527C4ADD111D96BF.title": "Jednoręki strażnik"
+	"quest.527C4ADD111D96BF.quest_desc": [
+		"Naciekowa twierdza kryje się w ciemnych lasach i tajdze."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_stronghold"
+	]
+	"task.30B2BD2A30C1C404.title": "Znajdź piramidę"
+	"quest.1251E070F23174E6.title": "Przeklęta piramida"
+	"quest.1251E070F23174E6.quest_desc": [
+		"Największa budowla pustyni. W środku pułapki, Kobolediator i Wadjet. Pędzlem wykop z podejrzanego piasku Naszyjnik pustyni."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: cursed_pyramid"
+	]
+	"task.32D01CD7A1528F9C.title": "Pokonaj: Ancient Remnant"
+	"quest.327F9C73A43704A0.title": "Śmierć znajdzie sposób"
+	"quest.327F9C73A43704A0.quest_desc": [
+		"Użyj naszyjnika na wielkim szkielecie w sercu piramidy. Ancient Remnant szarżuje i zasypuje piachem. Trzymajcie się rozproszeni."
+	]
+	"chapter.5F775041268B266C.title": "Akt III: Piekło"
+	"chapter.5F775041268B266C.chapter_subtitle": [
+		"Trzecie rozdarcie"
+	]
+	"task.14D18399AE70BB03.title": "Wejdź do Netheru"
+	"quest.3F091FD73DEF501C.title": "Zejście"
+	"quest.3F091FD73DEF501C.quest_desc": [
+		"Trzecie rozdarcie bije z Netheru. Potwory są tu o dwa poziomy silniejsze. Weź ognioodporność i jeden element ze złota dla piglinów."
+	]
+	"quest.1FD2E2325D26E8F5.title": "Netheryt"
+	"quest.1FD2E2325D26E8F5.quest_desc": [
+		"Trzeci tier zbroi i broni klasowych to netheryt. Szukaj pradawnych szczątków nisko, około poziomu 15."
+	]
+	"task.74247DB13E71FE28.title": "Pokonaj: Helvar"
+	"quest.5F4F203D593B7B44.title": "Helvar, rycerz podziemi"
+	"quest.5F4F203D593B7B44.quest_desc": [
+		"Arena w Netherze, w środku rycerz, który nie odpuszcza. Uczcie się jego kombinacji: po trzecim ciosie jest okienko."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: underworld_arena"
+	]
+	"task.76204E95CA0032D2.title": "Pokonaj: Ashlord"
+	"quest.7905BDE0221D6862.title": "Ashlord, smok piekieł"
+	"quest.7905BDE0221D6862.quest_desc": [
+		"Smocza wieża stoi na POWIERZCHNI, wśród równin, dżungli i bagien. Łucznicy i magowie robią tu robotę, reszta bije, gdy ląduje."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: dragon_tower"
+	]
+	"task.3CA59F487F900F33.title": "Pokonaj: Netherite Monstrosity"
+	"quest.757C4323DAC51DBB.title": "Kuźnia dusz"
+	"quest.757C4323DAC51DBB.quest_desc": [
+		"Netherytowa Potworność to żywa machina wojenna w Soul Black Smith. Ma mnóstwo zdrowia, więc zabierzcie jedzenie i cierpliwość."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_black_smith"
+	]
+	"task.7B81365F234B0080.title": "Znajdź arenę"
+	"quest.5A0F79FABE878EC4.title": "Płonące popioły"
+	"quest.5A0F79FABE878EC4.quest_desc": [
+		"Ignis śpi w Burning Arena. Pokonaj Ignited Revenanta, a z jego łupów zrób Płonące popioły (recepturę pokaże EMI)."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: burning_arena"
+	]
+	"task.1AB13E41D74E8ED5.title": "Pokonaj: Ignis"
+	"quest.35B3689B6535CCA6.title": "Ignis"
+	"quest.35B3689B6535CCA6.quest_desc": [
+		"Połóż popioły na Ołtarzu Ognia. Ignis blokuje tarczą, więc atakujcie z dwóch stron i nie stójcie w ogniu. Ignitium to najlepszy materiał tego aktu."
+	]
+	"task.3C90231932D54218.title": "Pokonaj: Nether Gauntlet"
+	"quest.38AD6F2063B021C0.title": "Piekielna rękawica"
+	"quest.38AD6F2063B021C0.quest_desc": [
+		"Wielka latająca pięść z okiem. Celuj w OKO, gdy dłoń jest otwarta. Zniszcz pieczęć w środku areny, żeby ją zbudzić."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gauntlet_arena"
+	]
+	"task.73D0A44689AC6E64.title": "Pokonaj: The Harbinger"
+	"quest.3A884E75457B8823.title": "Zwiastun"
+	"quest.3A884E75457B8823.quest_desc": [
+		"Pod ziemią, na powierzchniowym świecie, stoi Pradawna Fabryka. Zwiastuna budzi gwiazda Netheru."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_factory"
+	]
+	"task.19DB1D340CAE6A7F.title": "Pokonaj: Wither"
+	"quest.148272FD340EDE2C.title": "Wither"
+	"quest.148272FD340EDE2C.quest_desc": [
+		"Klasyk, ale przeskalowany do waszej ekipy. Gwiazda przyda się na Zwiastuna i na pieczęcie."
+	]
+	"task.3D4AD471AC7BA222.title": "Pokonaj: Possessed Paladin"
+	"quest.575EF4340E07214F.title": "Opętany paladyn"
+	"quest.575EF4340E07214F.quest_desc": [
+		"Upadłe Królestwo stoi w lasach na powierzchni. Najpierw rycerze, potem ich pan."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: collapsed_kingdom"
+	]
+	"task.3BE00BE8E6DE881C.title": "Pokonaj: Lava Eater"
+	"quest.70AA7BC47BB1E7C1.title": "Pożeracz lawy"
+	"quest.70AA7BC47BB1E7C1.quest_desc": [
+		"Bestia z lawy na pustkowiach Netheru."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: lava_eater_spawn"
+	]
+	"task.1C06573D1794506F.title": "Pokonaj: Skeletosaurus"
+	"quest.19A782C504BE9211.title": "Pradawny szkielet"
+	"quest.19A782C504BE9211.quest_desc": [
+		"W dolinie dusz leży gniazdo czegoś, co wymarło, ale nie do końca."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: skeletosaurus_nest"
+	]
+	"task.7239B9DE900AD1FC.title": "Pokonaj: Withered Abomination"
+	"quest.7A9530B178B7C40D.title": "Pożeracz dusz"
+	"quest.7A9530B178B7C40D.quest_desc": [
+		"Ruiny fortecy dusz."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_fortress_remains"
+	]
+	"task.7476031D20BF0D67.title": "Pokonaj: Warped Fungussus"
+	"quest.3D618E8509934C9B.title": "Spaczony grzyb"
+	"quest.3D618E8509934C9B.quest_desc": [
+		"Mieszka w spaczonym lesie i lubi się teleportować."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: warped_fungussus_nest"
+	]
+	"chapter.13EE90EA659316E5.title": "Akt IV: Niebo"
+	"chapter.13EE90EA659316E5.chapter_subtitle": [
+		"Czwarte rozdarcie"
+	]
+	"task.7449D41138C9049C.title": "Wejdź do Aetheru"
+	"quest.3BEB8E473294512F.title": "Portal z jasnogłazu"
+	"quest.3BEB8E473294512F.quest_desc": [
+		"Zbuduj ramę portalu jak do Netheru, ale z JASNOGŁAZU, i zalej ją WODĄ. Po drugiej stronie są latające wyspy."
+		""
+		"Uwaga: zwykłe narzędzia działają tu słabo, zrób miejscowe. Spadając z wyspy, wrócisz do zwykłego świata z wysoka!"
+	]
+	"quest.173E524144D592F0.title": "Miejscowe materiały"
+	"quest.173E524144D592F0.quest_desc": [
+		"Zanit im bardziej zużyty, tym szybszy. Odłamki ambrozjum działają jako paliwo ołtarza, światło i przekąska."
+	]
+	"quest.7BFB6EE04F925F50.title": "Lataj z klasą"
+	"quest.7BFB6EE04F925F50.quest_desc": [
+		"W inkubatorze wyklujesz Moa, czyli ptaka do jazdy, który skacze w powietrzu. Karm pisklę płatkami aechora."
+	]
+	"task.150F383ECB88178E.title": "Pokonaj: Slider"
+	"quest.3EAB06C818584083.title": "Brązowy loch"
+	"quest.3EAB06C818584083.quest_desc": [
+		"Slider to wielki kamienny blok, na który działa tylko KILOF. Stój przy ścianie i schodź mu z drogi."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: bronze_dungeon"
+	]
+	"task.37BEB2CE21419CC7.title": "Pokonaj: Valkyrie Queen"
+	"quest.7C2701039AD60032.title": "Srebrny loch"
+	"quest.7C2701039AD60032.quest_desc": [
+		"W świątyni na chmurach pojedynkuj się z Walkiriami (prawy klik zaczyna walkę). Za 10 medali Królowa przyjmie wyzwanie."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: silver_dungeon"
+	]
+	"task.5E6BA9083C1DAA3B.title": "Pokonaj: Sun Spirit"
+	"reward.573D74EA92E2D1A9.title": "Mityczna pasywka"
+	"quest.51C600C641B1C556.title": "Duch słońca"
+	"quest.51C600C641B1C556.quest_desc": [
+		"Złoty loch to wulkaniczna kula. Duch słońca jest odporny na broń: ODBIJAJ w niego lodowe kryształy, uderzając je."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gold_dungeon"
+	]
+	"task.10347B9F4D7B5A4B.title": "Wybrałem mit"
+	"quest.3B818BE2379814D8.title": "Mityczna moc"
+	"quest.3B818BE2379814D8.quest_desc": [
+		"Odbierz nagrodę „Mityczna pasywka” z poprzedniego questa i otwórz K. W nowym drzewku wybierasz JEDNĄ z trzech: przeżycie śmiertelnego ciosu, pasywki obu podklas naraz albo czystą potęgę."
+	]
+	"task.3D522E518BF48FC9.title": "Pokonaj: Cumulonimbus"
+	"quest.11191B266E917DF5.title": "Bogowie burzy"
+	"quest.11191B266E917DF5.quest_desc": [
+		"Świątynia w chmurach wisi nad szczytami gór w zwykłym świecie."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: cloudy_temple"
+	]
+	"task.7ED26AB25A10F27D.title": "Pokonaj: Maledictus"
+	"quest.54A51EDC6F120D2D.title": "Klątwa Maledictusa"
+	"quest.54A51EDC6F120D2D.quest_desc": [
+		"Lodowe więzienie na śnieżnych równinach. Draugry, a na końcu ich przeklęty pan. Cursium daje świetną zbroję."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frosted_prison"
+	]
+	"task.3E7AF26FA0D3F64B.title": "Pokonaj: Scylla"
+	"quest.3B4B683D33CD55C7.title": "Cesarzowa burz"
+	"quest.3B4B683D33CD55C7.quest_desc": [
+		"Akropol nad ciepłym oceanem. Scylla walczy piorunami i wodą."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: acropolis"
+	]
+	"chapter.797EDBD9678A69F3.title": "Akt V: Pustka"
+	"chapter.797EDBD9678A69F3.chapter_subtitle": [
+		"Źródło rozdarcia"
+	]
+	"quest.777804E6B8A55C79.title": "Oczy na drogę"
+	"quest.777804E6B8A55C79.quest_desc": [
+		"Źródło rozdarcia jest w Kresie. Potrzebujecie dwunastu oczu Endera."
+	]
+	"task.55D616B9E3E54F72.title": "Wejdź do Kresu"
+	"quest.130998F954384A58.title": "Twierdza"
+	"quest.130998F954384A58.quest_desc": [
+		"Rzucaj oczy, znajdź twierdzę i portal. Twierdze są tu większe niż w zwykłej grze, a skrzynie sowite."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: stronghold"
+	]
+	"task.5E5F0D4C311B9EA0.title": "Pokonaj: Smok Kresu"
+	"quest.79B1964A38E38AA0.title": "Smok Kresu"
+	"quest.79B1964A38E38AA0.quest_desc": [
+		"Znacie zasady, tylko że smok jest przeskalowany do ekipy. Najpierw kryształy."
+	]
+	"task.12A53DFDAD5F6FF0.title": "Pokonaj: Ender Guardian"
+	"quest.1CFF2DB99E158BFF.title": "Zrujnowana cytadela"
+	"quest.1CFF2DB99E158BFF.quest_desc": [
+		"Strażnik Kresu siedzi w podziemiach cytadeli. Uważaj na pułapki teleportujące i kopnięcia w górę."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_citadel"
+	]
+	"task.7DAAF0867F71B284.title": "Pokonaj: Obsidilith"
+	"quest.5A8FC2B1B3417CE5.title": "Obsydilit"
+	"quest.5A8FC2B1B3417CE5.quest_desc": [
+		"Na zewnętrznych wyspach stoi arena z ramami portalu. Włóż w nie oczy Endera, a monolit się obudzi. Każdy kolor to inny atak, obserwuj ziemię."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: obsidilith_arena"
+	]
+	"task.5C716321366F52B9.title": "Pokonaj: The Leviathan"
+	"quest.75B77F1E34990B4B.title": "Lewiatan"
+	"quest.75B77F1E34990B4B.quest_desc": [
+		"Ostatni strażnik śpi w Zatopionym Mieście. Zrób Ofiarę otchłani i połóż ją na Ołtarzu Otchłani. Walka toczy się POD WODĄ: oddychanie i pływanie to podstawa."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sunken_city"
+	]
+	"task.5195F165F04540E5.title": "To jeszcze nie koniec"
+	"quest.530F3864227C4D63.title": "Rozdarcie zamknięte?"
+	"quest.530F3864227C4D63.quest_desc": [
+		"Rozdarcie się zasklepiło, ale coś zostało po waszej stronie. Mityczne wersje dawnych wrogów czekają na złamanie pieczęci."
+		""
+		"Przejdźcie do rozdziału „Mityczni”. Tu zaczyna się prawdziwy grind."
+	]
+	"task.76A03C8FA32B1B2C.title": "Pokonaj: Shulker Mimic"
+	"quest.57F068F788B61772.title": "Skrzynka z zębami"
+	"quest.57F068F788B61772.quest_desc": [
+		"Wieża shulkerów, w której nie działa grawitacja."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: shulker_tower"
+	]
+	"task.1E7F6BA06D54F6AE.title": "Pokonaj: The Obliterator"
+	"quest.338F4FA8BED4D578.title": "Niszczyciel"
+	"quest.338F4FA8BED4D578.quest_desc": [
+		"Najtrudniejszy boss Kresu, na stacji kosmicznej. Bez dobrego sprzętu nawet nie podchodź."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: space_station"
+	]
+	"chapter.1854B10E001F9BF2.title": "Mityczni"
+	"chapter.1854B10E001F9BF2.chapter_subtitle": [
+		"Endgame"
+	]
+	"quest.779CF2FF213AFEC9.title": "Pieczęcie"
+	"quest.779CF2FF213AFEC9.quest_desc": [
+		"Odłamki duszy spadają z każdego bossa. Ułóż z nich pieczęć (receptury w EMI, wpisz „pieczęć”), wyjdź na otwarte niebo i kliknij nią ziemię."
+		""
+		"Bossowie nie znikają na zawsze: kolejne kryjówki znajdziesz kompasem, więc odłamki da się farmić."
+	]
+	"task.5BEA7E23B460CDBE.title": "Pokonaj: Mityczny Licz"
+	"quest.7CD2C66E952B1A3A.title": "Mityczny Licz"
+	"quest.7CD2C66E952B1A3A.quest_desc": [
+		"Szybki, wściekły i ma dużo pomocników."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.77044340D8E2FDE3.title": "Pokonaj: Upadły Paladyn"
+	"quest.3B9AFB7F79132A21.title": "Upadły Paladyn"
+	"quest.3B9AFB7F79132A21.quest_desc": [
+		"Walka wręcz na najwyższym poziomie. Bez tarczy nie podchodź."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.126D9E5A27FB7A04.title": "Pokonaj: Obsydianowy Kolos"
+	"quest.30CC26B63D746795.title": "Obsydianowy Kolos"
+	"quest.30CC26B63D746795.quest_desc": [
+		"Stoi w miejscu, ale ziemia wokół zabija."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.1925292AABB5D7F9.title": "Pokonaj: Mityczny Zwiastun"
+	"quest.38CF158CE4101A5E.title": "Mityczny Zwiastun"
+	"quest.38CF158CE4101A5E.quest_desc": [
+		"Rakiety, lasery i zero litości. Biegajcie."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.5CE7F12B004C2E5F.title": "Pokonaj: Strażnik Pustki"
+	"quest.1F0D6919B7C0F7CC.title": "Strażnik Pustki"
+	"quest.1F0D6919B7C0F7CC.quest_desc": [
+		"Przyciąga, wyrzuca w górę i miażdży."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.30E4BC5B1322A9E7.title": "Pokonaj: Ignis Nieugaszony"
+	"quest.7BD65133A0B306C7.title": "Ignis Nieugaszony"
+	"quest.7BD65133A0B306C7.quest_desc": [
+		"Najtrudniejszy z szóstki. Ogień, tarcza i furia."
+		""
+		"Każdy dostaje esencję i szansę na UNIKAT swojej klasy."
+	]
+	"task.30C5BBA2572D7570.title": "Ulepszyłem przedmiot"
+	"quest.3CC665C450AF1391.title": "Do granic możliwości"
+	"quest.3CC665C450AF1391.quest_desc": [
+		"Esencja w GŁÓWNEJ ręce, broń albo zbroja w DRUGIEJ, prawy klik. Każda esencja to +1 poziom przedmiotu, aż do 12."
+		""
+		"Najpierw ulepszaj broń, potem napierśnik."
+	]
+	"task.17AA0AD91F48A212.title": "Jesteśmy legendą"
+	"quest.35A3626A3711DBD4.title": "Legendy Manianowni"
+	"quest.35A3626A3711DBD4.quest_desc": [
+		"Pokonaliście wszystko, co ten świat miał do pokazania. Teraz możecie ulepszać sprzęt do poziomu 12, dokończyć bestiariusz i zbudować Siedzibę bohatera."
+		""
+		"Dzięki za grę!"
+	]
+	"chapter.1F618B25A6013F0D.title": "Klasy i magia"
+	"chapter.1F618B25A6013F0D.chapter_subtitle": [
+		"Czary, runy, sprzęt klasowy"
+	]
+	"quest.31FFF748ED0DB38E.title": "Stół wiązania zaklęć"
+	"quest.31FFF748ED0DB38E.quest_desc": [
+		"Tu dodajesz nowe czary do swojej księgi. Włóż księgę i lapis, a potem wybierz czar. Im więcej biblioteczek dookoła, tym wyższe poziomy zaklęć."
+	]
+	"quest.32BD7E2B0DC1617E.title": "Ołtarz run"
+	"quest.32BD7E2B0DC1617E.quest_desc": [
+		"Magowie, paladyni i kapłani potrzebują run. Ołtarz robi ich dużo i tanio."
+	]
+	"quest.39FBA2AAE84E49C7.title": "Sakwa na runy"
+	"quest.39FBA2AAE84E49C7.quest_desc": [
+		"Runy w sakwie same trafiają do czarów i nie zajmują ekwipunku."
+	]
+	"quest.15C97839EE3984C4.title": "Zwoje zaklęć"
+	"quest.15C97839EE3984C4.quest_desc": [
+		"W skrzyniach leżą zwoje. Zwój daje dodatkowy czar: włóż go do slotu na zwój albo przenieś do księgi przy Stole wiązania."
+	]
+	"quest.398195F87CC364C9.title": "Worek treningowy"
+	"quest.398195F87CC364C9.quest_desc": [
+		"Manekin pokazuje obrażenia i DPS. Testuj na nim buildy, czary i nowe bronie. Możesz mu założyć zbroję."
+	]
+	"task.39636CB14F55B1F4.title": "Jesteś klasą: Mag"
+	"quest.10970AFD09CF0F9A.title": "Klasa: Mag"
+	"quest.10970AFD09CF0F9A.quest_desc": [
+		"Ogień pali grupy, mróz spowalnia, arkana bije w jeden cel. Kostury są lepsze od różdżek. Szaty danej szkoły zwiększają jej moc."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.578C471BFB80FECC.title": "Jesteś klasą: Paladyn"
+	"quest.7FA9E306B633EFF2.title": "Klasa: Paladyn"
+	"quest.7FA9E306B633EFF2.quest_desc": [
+		"Claymore albo buława z tarczą, młot na grupy. Błysk leczenia ratuje drużynę, a po aktywowaniu trafień rosną obrażenia."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.5EA8613602F0B419.title": "Jesteś klasą: Kapłan"
+	"quest.14677F9AFEA6E62D.title": "Klasa: Kapłan"
+	"quest.14677F9AFEA6E62D.quest_desc": [
+		"Trzymaj się z tyłu. Święty promień leczy swoich i rani wrogów, zależnie od celu."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.3677546AB2C170CD.title": "Jesteś klasą: Wojownik"
+	"quest.544D7E6BE7902171.title": "Klasa: Wojownik"
+	"quest.544D7E6BE7902171.quest_desc": [
+		"Topór dwuręczny na grupy, glewia na dystans. Rzut toporem kruszy pancerz."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.3FCE4B9281D06C44.title": "Jesteś klasą: Łotrzyk"
+	"quest.10FF28E59874BF5D.title": "Klasa: Łotrzyk"
+	"quest.10FF28E59874BF5D.quest_desc": [
+		"Dwa sztylety naraz to najszybsza walka w grze. Atakuj od tyłu i znikaj."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.1B4AB256F791A251.title": "Jesteś klasą: Łucznik"
+	"quest.3A5937A040C24CF5.title": "Klasa: Łucznik"
+	"quest.3A5937A040C24CF5.quest_desc": [
+		"Długi łuk na bossów, krótki w biegu, ciężka kusza na opancerzonych. Weź kołczan!"
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"task.1B72C673102BB039.title": "Jesteś klasą: Wiedźmin"
+	"quest.3618FEC9121E7B7F.title": "Klasa: Wiedźmin"
+	"quest.3618FEC9121E7B7F.quest_desc": [
+		"Srebro na potwory. Adrenalina rośnie w walce, znaki dobijają. Zbroje szkół mają premie za komplet."
+		""
+		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+	]
+	"quest.52A29E1DD1608201.title": "Medalion wiedźmina"
+	"quest.52A29E1DD1608201.quest_desc": [
+		"Medaliony szkół (Wilk, Kot, Niedźwiedź, Gryf) dają mocną technikę. Diagramy i relikty leżą w wiedźmińskich grobach i kryjówkach."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: witcher_grave_cave albo wolven_witcher_hideout"
+	]
+	"quest.1F46C0EF3E4D145A.title": "Mistrzowska księga"
+	"quest.1F46C0EF3E4D145A.quest_desc": [
+		"Łączy szermierkę i znaki w jednej księdze. Potrzebujesz meteorytowego srebra i ciemnej stali."
+	]
+	"task.50CA89FB552A7665.title": "Mam unikat!"
+	"quest.35F24695BFD6DF92.title": "Broń z legend"
+	"quest.35F24695BFD6DF92.quest_desc": [
+		"Unikaty mają własne imiona i pasywki. Wypadają z bossów od aktu IV i z mitycznych. Każdy boss losuje pod twoją klasę."
+	]
+	"chapter.371E4E11DDDF6CB0.title": "Biżuteria i artefakty"
+	"chapter.371E4E11DDDF6CB0.chapter_subtitle": [
+		"Pierścienie, naszyjniki, skarby"
+	]
+	"quest.5B9F3077CA64E84F.title": "Pierwszy pierścień"
+	"quest.5B9F3077CA64E84F.quest_desc": [
+		"Pierścienie i naszyjniki zakładasz w dodatkowych slotach ekwipunku. Na początek miedź i żelazo."
+	]
+	"quest.1DF5D4BC4802BAB3.title": "Zestaw jubilera"
+	"quest.1DF5D4BC4802BAB3.quest_desc": [
+		"Stanowisko do robienia lepszej biżuterii. Postaw je w wiosce, a pojawi się jubiler do handlu."
+	]
+	"quest.36EDB9B2E2B65F96.title": "Żyła klejnotów"
+	"quest.36EDB9B2E2B65F96.quest_desc": [
+		"Kop Gem Vein pod ziemią. Rubin wzmacnia ciosy, topaz ogień i arkana, tanzanit mróz, jadeit strzały, szafir zdrowie, a cytryn leczenie i światło."
+	]
+	"task.7C557C7C4F561311.title": "Noszę dwa pierścienie i naszyjnik"
+	"quest.1F6D126F4175601A.title": "Szlachetna para"
+	"quest.1F6D126F4175601A.quest_desc": [
+		"Załóż komplet kamieni pasujących do twojej klasy: dwa pierścienie i naszyjnik. To jedno z najtańszych wzmocnień w grze."
+	]
+	"quest.345942770F1C9E7B.title": "Netherytowa oprawa"
+	"quest.345942770F1C9E7B.quest_desc": [
+		"Netheryt ulepsza klejnoty przy stole kowalskim. Unikatową biżuterię daje dopiero akt V i mityczni."
+	]
+	"task.705E77F5767F0833.title": "Będę szukać"
+	"quest.17386B293D323701.title": "Artefakty"
+	"quest.17386B293D323701.quest_desc": [
+		"Artefakty to dziwne skarby: podwójny skok, magnes, wampirze rękawice. Leżą w skrzyniach, a czasem w obozowiskach pilnuje ich MIMIK udający skrzynię."
+	]
+	"quest.1111553DA5FB7B2C.title": "Skrzynia, która gryzie"
+	"quest.1111553DA5FB7B2C.quest_desc": [
+		"Pokonaj mimika. Zawsze zostawia artefakt."
+	]
+	"chapter.32B892DB4728D05D.title": "Dom"
+	"chapter.32B892DB4728D05D.chapter_subtitle": [
+		"Budowanie, które się opłaca"
+	]
+	"task.354C9BDF3F68006B.title": "Dom poziomu 1"
+	"quest.3BBB0CD9F6794101.title": "Szałas? Nie, chata"
+	"quest.3BBB0CD9F6794101.quest_desc": [
+		"Kliknij KLUCZEM łóżko stojące pod dachem. Liczy się 12 kategorii po 3 punkty (światło, siedzenia, stół, schowki, kuchnia, rośliny, okna, dach, drzwi, ozdoby, warsztat, łóżko) i 1 punkt za każdy RODZAJ ozdobnego bloku. Klucz podpowie, czego brakuje."
+		""
+		"Poziom 1: 15 punktów. Po minucie w domu jesteś wypoczęty: +2 serca na 10 minut."
+	]
+	"task.34F1847C0C174C7A.title": "Dom poziomu 2"
+	"quest.1DC3136CAF6B2546.title": "Dom, słodki dom"
+	"quest.1DC3136CAF6B2546.quest_desc": [
+		"32 punkty. Dochodzi szybsze kopanie. Meble znajdziesz w EMI pod: handcrafted i furniture."
+	]
+	"task.7A1EEE3F7CC16DC9.title": "Dom poziomu 3"
+	"quest.1059BBD0AB5E9806.title": "Dworek"
+	"quest.1059BBD0AB5E9806.quest_desc": [
+		"50 punktów. +4 serca i szczęście, czyli lepszy loot ze skrzyń."
+	]
+	"task.144551D6D7341DD5.title": "Dom poziomu 4"
+	"quest.500A4A43997342AC.title": "Rezydencja"
+	"quest.500A4A43997342AC.quest_desc": [
+		"70 punktów. Dochodzi szybkość."
+	]
+	"task.76C21CDB4F7D25B7.title": "Dom poziomu 5"
+	"quest.76786B4DC905135C.title": "Siedziba bohatera"
+	"quest.76786B4DC905135C.quest_desc": [
+		"90 punktów: pełne 12 kategorii i ponad 50 rodzajów ozdób. +6 serc, siła i cała reszta na pół godziny. Przed bossem zawsze wpadnij do domu!"
+	]
+	"task.7C6B2B8B1F821A8E.title": "Zbudowałem dach"
+	"quest.38380BDD033A86BA.title": "Dachy i okna"
+	"quest.38380BDD033A86BA.quest_desc": [
+		"Macaw's dodaje dachy, okna, drzwi, mosty, płoty, lampy i meble. W EMI wpisz np. roof, window, bridge."
+	]
+	"quest.1A2DDFAB31952778.title": "Meble"
+	"quest.1A2DDFAB31952778.quest_desc": [
+		"Handcrafted: krzesła, stoły, kanapy, łóżka z poduszkami. Na większości mebli da się usiąść."
+	]
+	"quest.747413B1A92EC6FC.title": "Drobiazgi z duszą"
+	"quest.747413B1A92EC6FC.quest_desc": [
+		"Supplementaries: słoiki na świetliki i ciastka, worki, globusy, wiatrowskazy, tablice ogłoszeń, a nawet ARMATY. Każdy nowy rodzaj to punkt dla domu."
+	]
+	"quest.325D85182CD5D12A.title": "Światło"
+	"quest.325D85182CD5D12A.quest_desc": [
+		"Ładnie i bez potworów. Macaw's Lights ma latarnie uliczne, żyrandole i lampy."
+	]
+	"chapter.10FBBE6688B9B08B.title": "Magazyn i podróże"
+	"chapter.10FBBE6688B9B08B.chapter_subtitle": [
+		"Mniej biegania, więcej grania"
+	]
+	"quest.5C8F1C006266044F.title": "Jeden terminal na wszystko"
+	"quest.5C8F1C006266044F.quest_desc": [
+		"Postaw skrzynie obok siebie, dołącz Inventory Connector, a na nim Terminal. Widzisz i przeszukujesz wszystko w jednym oknie. Zero prądu."
+	]
+	"quest.3EFDDABD80E771D1.title": "Terminal rzemieślniczy"
+	"quest.3EFDDABD80E771D1.quest_desc": [
+		"Magazyn i stół rzemieślniczy naraz. Plusik w EMI sam układa składniki."
+	]
+	"quest.1B9365521CBA8FAD.title": "Kable"
+	"quest.1B9365521CBA8FAD.quest_desc": [
+		"Kable łączą odległe skrzynie w jeden system."
+	]
+	"quest.12FE68EDC9F39DB4.title": "Magazyn w kieszeni"
+	"quest.12FE68EDC9F39DB4.quest_desc": [
+		"Terminal bezprzewodowy otwierasz klawiszem N, gdy patrzysz w stronę terminala z rozsądnej odległości."
+	]
+	"quest.72A608439B8B09B8.title": "Plecak"
+	"quest.72A608439B8B09B8.quest_desc": [
+		"Załóż go na plecy i otwieraj klawiszem B. Ma sloty na narzędzia, zbiorniki na płyny i ulepszenia. W EMI są dziesiątki wzorów."
+	]
+	"quest.5345D928EBF67E4F.title": "Lepszy plecak"
+	"quest.5345D928EBF67E4F.quest_desc": [
+		"Ulepszenia: stół rzemieślniczy, magnes, piec, karmienie. Najlepszy przyjaciel w lochu."
+	]
+	"quest.14ACE423116F8061.title": "Kamień podróżny"
+	"quest.14ACE423116F8061.quest_desc": [
+		"Teleport między aktywowanymi kamieniami. Stoją też w wioskach: kliknij każdy, który miniesz."
+	]
+	"quest.7B7D4D42168A6ABC.title": "Teleport w dłoni"
+	"quest.7B7D4D42168A6ABC.quest_desc": [
+		"Teleportuje z dowolnego miejsca do kamienia podróżnego."
+	]
+	"quest.155B3DDC597B7BB3.title": "Leniwy rolnik"
+	"quest.155B3DDC597B7BB3.quest_desc": [
+		"Prawy klik na dojrzałe zboże zbiera je i od razu sadzi z powrotem."
+	]
+	"task.522FE83228453953.title": "Ogarnięte"
+	"quest.188906A0A51E4903.title": "Porządek"
+	"quest.188906A0A51E4903.quest_desc": [
+		"Przyciski sortowania są w oknie ekwipunku i skrzyń (Nemo's Inventory Sorting). Przeciąganie z wciśniętym przyciskiem rozdziela przedmioty (Mouse Tweaks)."
+	]
+	"chapter.5D56D9CC85F16EF1.title": "Kuchnia"
+	"chapter.5D56D9CC85F16EF1.chapter_subtitle": [
+		"Farmer's Delight"
+	]
+	"quest.5471A10165C0DA28.title": "Nóż"
+	"quest.5471A10165C0DA28.quest_desc": [
+		"Nożem ze zwierząt wypada więcej, a z trawy leci słoma."
+	]
+	"quest.5F7D2F26D85E99BF.title": "Deska do krojenia"
+	"quest.5F7D2F26D85E99BF.quest_desc": [
+		"Połóż składnik i kliknij nożem."
+	]
+	"quest.5FC989FE02CD3CBE.title": "Garnek"
+	"quest.5FC989FE02CD3CBE.quest_desc": [
+		"Garnek stawiasz na kuchence albo ognisku. Tu powstają dania z długimi premiami."
+	]
+	"quest.7DFE37B550AF005A.title": "Coś ciepłego"
+	"quest.7DFE37B550AF005A.quest_desc": [
+		"Ciepłe dania dają Comfort, czyli leczenie bez pełnego głodu. Idealne na bossa."
+	]
+	"quest.5D3C22F39ACCDA86.title": "Patelnia"
+	"quest.5D3C22F39ACCDA86.quest_desc": [
+		"Smaży, a w razie czego także bije."
+	]
+	"quest.55A79BF99BC020A7.title": "Uczta drużyny"
+	"quest.55A79BF99BC020A7.quest_desc": [
+		"Postaw przed walką i niech każdy weźmie porcję. Nourishment trzyma głód w miejscu."
+	]
+	"chapter.1CFE40E2F8979B7D.title": "Sklep Manianowni"
+	"chapter.1CFE40E2F8979B7D.chapter_subtitle": [
+		"Wydaj ciężko zarobione"
+	]
+	"quest.74338A5821E48978.title": "Monety"
+	"quest.74338A5821E48978.quest_desc": [
+		"Questy płacą monetami. 10 miedzianych = 1 żelazna, 10 żelaznych = 1 złota, 10 złotych = 1 szmaragdowa. Przeliczysz je bankomatem (ATM)."
+		""
+		"Pozycje poniżej kupujesz ile razy chcesz: klikasz zadanie, żeby oddać monety, a potem JEDNA osoba odbiera towar."
+	]
+	"quest.16A41CCEABD250AC.title": "Bankomat"
+	"quest.16A41CCEABD250AC.quest_desc": [
+		"Wymienia monety na większe i mniejsze."
+	]
+	"quest.1B7E3E60FE5422FA.title": "Własny sklep"
+	"quest.1B7E3E60FE5422FA.quest_desc": [
+		"Gablota sprzedaje innym graczom, gdy cię nie ma. Lepsze towary wymagają lepszych maszyn (vending machine)."
+	]
+	"reward.3D62541730E30B74.title": "Zwróć punkty"
+	"quest.767995F1AD76FC0B.title": "Zwrot punktów umiejętności"
+	"quest.767995F1AD76FC0B.quest_desc": [
+		"Oddaje wszystkie wydane punkty z drzewek osobie, która odbierze towar."
+		""
+		"Cena: 5 x żelazna moneta."
+	]
+	"quest.321E484B0B81F88B.title": "Pakiet run"
+	"quest.321E484B0B81F88B.quest_desc": [
+		"Po 16 z każdej podstawowej."
+		""
+		"Cena: 2 x żelazna moneta."
+	]
+	"quest.35B0161BFA0505F8.title": "Kołczan strzał"
+	"quest.35B0161BFA0505F8.quest_desc": [
+		"64 zwykłe i 16 widmowych."
+		""
+		"Cena: 2 x żelazna moneta."
+	]
+	"quest.353EF43EC5FDA0D3.title": "Złote jabłka"
+	"quest.353EF43EC5FDA0D3.quest_desc": [
+		"Cztery sztuki na trudną walkę."
+		""
+		"Cena: 4 x żelazna moneta."
+	]
+	"quest.32B5D38FB839C259.title": "Totem nieśmiertelności"
+	"quest.32B5D38FB839C259.quest_desc": [
+		"Drogo, ale śmierć kosztuje więcej."
+		""
+		"Cena: 2 x złota moneta."
+	]
+	"quest.1CCBAEF881281C6A.title": "Zakuta wiedza"
+	"quest.1CCBAEF881281C6A.quest_desc": [
+		"32 butelki doświadczenia."
+		""
+		"Cena: 5 x żelazna moneta."
+	]
+	"quest.1201CECC0FD239C3.title": "Losowe klejnoty"
+	"quest.1201CECC0FD239C3.quest_desc": [
+		"Rubin, szafir i topaz."
+		""
+		"Cena: 1 x złota moneta."
+	]
+	"quest.5FB295717D489678.title": "Sztabka netherytu"
+	"quest.5FB295717D489678.quest_desc": [
+		"Dla tych, którzy nie znoszą kopania."
+		""
+		"Cena: 4 x złota moneta."
+	]
+	"quest.115E7951844EDC01.title": "Odłamki duszy"
+	"quest.115E7951844EDC01.quest_desc": [
+		"Skrót do pieczęci dla bogatych."
+		""
+		"Cena: 3 x złota moneta."
+	]
+	"quest.1B8DAC36610DC333.title": "Mityczna esencja"
+	"quest.1B8DAC36610DC333.quest_desc": [
+		"Dla bardzo bogatych."
+		""
+		"Cena: 3 x szmaragdowa moneta."
+	]
+	"chapter.313FD5C982569C7E.title": "Odkrywca"
+	"chapter.313FD5C982569C7E.chapter_subtitle": [
+		"Budowle świata"
+	]
+	"task.784D049A29355DB2.title": "W drogę!"
+	"quest.5F2051E1043BE22F.title": "Ciekawość"
+	"quest.5F2051E1043BE22F.quest_desc": [
+		"Świat jest pełen budowli. Każda ma poziom trudności od 1 do 6 i loot dopasowany do niego. Tu masz przewodnik od najłatwiejszych."
+	]
+	"task.18265709B88B75FD.title": "Znajdź: Tawerna"
+	"quest.72F7EA55FEC3D48B.title": "Tawerna"
+	"quest.72F7EA55FEC3D48B.quest_desc": [
+		"Poziom 1. Można odpocząć i podsłuchać plotki."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: tavern"
+	]
+	"task.1EEBBF378BB7F490.title": "Znajdź: Wieża strażnicza"
+	"quest.14224795FFEB56B8.title": "Wieża strażnicza"
+	"quest.14224795FFEB56B8.quest_desc": [
+		"Poziom 1. Świetny widok, kiepskie sąsiedztwo."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: firewatch_tower_forest"
+	]
+	"task.34830D1323652ECA.title": "Znajdź: Wioska bandytów"
+	"quest.17D8A8CA90298AF6.title": "Wioska bandytów"
+	"quest.17D8A8CA90298AF6.quest_desc": [
+		"Poziom 1. Zajęli wioskę. Oddajcie ją albo zabierzcie dla siebie."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: bandit_village"
+	]
+	"task.32C05A0CE50A7A49.title": "Znajdź: Stary dwór"
+	"quest.14E5873DD194E727.title": "Stary dwór"
+	"quest.14E5873DD194E727.quest_desc": [
+		"Poziom 1. Opuszczony. Chyba."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: old_manor"
+	]
+	"task.59813C04422F5930.title": "Znajdź: Fort złoczyńców"
+	"quest.11350B264934BC2E.title": "Fort złoczyńców"
+	"quest.11350B264934BC2E.quest_desc": [
+		"Poziom 2. Regularna baza z załogą. Wejdźcie razem."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: illager_fort"
+	]
+	"task.17CAB259429064D7.title": "Znajdź: Grzybowe kopalnie"
+	"quest.5CF0E94DBE119D2A.title": "Grzybowe kopalnie"
+	"quest.5CF0E94DBE119D2A.quest_desc": [
+		"Poziom 2. Kopalnia zarosła i ożyła."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mushroom_mines"
+	]
+	"task.556B8C61B0BAE64B.title": "Znajdź: Wieża maga"
+	"quest.73F22A7D2D45C247.title": "Wieża maga"
+	"quest.73F22A7D2D45C247.quest_desc": [
+		"Poziom 2. Mag zostawił po sobie skarby i pułapki."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mage_tower"
+	]
+	"task.11966680E0FA0C81.title": "Znajdź: Pełzająca krypta"
+	"quest.13E0BB8DFF501F0D.title": "Pełzająca krypta"
+	"quest.13E0BB8DFF501F0D.quest_desc": [
+		"Poziom 2. Ciasno, ciemno i coś chrobocze."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: creeping_crypt"
+	]
+	"task.5E7709EB4840B5D2.title": "Znajdź: Zamek Kayry"
+	"quest.762C1270015DAD50.title": "Zamek Kayry"
+	"quest.762C1270015DAD50.quest_desc": [
+		"Poziom 3. Jedna z największych twierdz świata. Dajcie sobie wieczór."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: keep_kayra"
+	]
+	"task.5910AE7D387473C1.title": "Znajdź: Pałac Shiraz"
+	"quest.12089C63413BDC64.title": "Pałac Shiraz"
+	"quest.12089C63413BDC64.quest_desc": [
+		"Poziom 3. Pustynny pałac pełen złota i strażników."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: shiraz_palace"
+	]
+	"task.36791CE94BED8201.title": "Znajdź: Azyl plagi"
+	"quest.197E56CC7E674B07.title": "Azyl plagi"
+	"quest.197E56CC7E674B07.quest_desc": [
+		"Poziom 3. Pacjenci nadal tam są."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: plague_asylum"
+	]
+	"task.7A30208B14FC4FD3.title": "Znajdź: Koloseum"
+	"quest.361F34527096FA01.title": "Koloseum"
+	"quest.361F34527096FA01.quest_desc": [
+		"Poziom 3. Arena czeka na pojedynek."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: coliseum"
+	]
+	"task.36B4CC044960FC99.title": "Znajdź: Posiadłość złoczyńców"
+	"quest.5B1820F628374BCB.title": "Posiadłość złoczyńców"
+	"quest.5B1820F628374BCB.quest_desc": [
+		"Poziom 3. Bogaci, źli i dobrze uzbrojeni."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: illager_manor"
+	]
+	"task.77EDCB854CDFC515.title": "Znajdź: Starożytne miasto"
+	"quest.1BD7793FD9A7E554.title": "Starożytne miasto"
+	"quest.1BD7793FD9A7E554.quest_desc": [
+		"Poziom 3. Ani mru-mru. Strażnik słyszy wszystko."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_city"
+	]
+	"task.3388F0A440F992EE.title": "Znajdź: Niebiański wyzywający"
+	"quest.729FECCEB97AB88B.title": "Niebiański wyzywający"
+	"quest.729FECCEB97AB88B.quest_desc": [
+		"Poziom 4-6. Latający statek nad waszymi głowami."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: heavenly_challenger"
+	]
+	"task.59FE281E3D4DF9DA.title": "Znajdź: Forteca Netheru"
+	"quest.72CB6CE7AC2DD286.title": "Forteca Netheru"
+	"quest.72CB6CE7AC2DD286.quest_desc": [
+		"Poziom 4-6. Piekielna twierdza z najlepszym lootem aktu III."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: nether_keep"
+	]
+	"task.553AEAD7A0A03C94.title": "Znajdź: Donżon piglinów"
+	"quest.571ABAA8E28E826A.title": "Donżon piglinów"
+	"quest.571ABAA8E28E826A.quest_desc": [
+		"Poziom 4-6. Złoto nie pomoże, topór już tak."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: piglin_donjon"
+	]
+	"task.54D337D1075D3084.title": "Znajdź: Zamek Kresu"
+	"quest.5BF41F710E88BA1D.title": "Zamek Kresu"
+	"quest.5BF41F710E88BA1D.quest_desc": [
+		"Poziom 4-6. Ostatni przystanek dla odkrywców."
+		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: end_castle"
+	]
+	"chapter.1352F9D8083162D0.title": "Bestiariusz"
+	"chapter.1352F9D8083162D0.chapter_subtitle": [
+		"Potwory i mniejsi bossowie"
+	]
+	"quest.1D6E72FA692874A3.title": "Łowca"
+	"quest.1D6E72FA692874A3.quest_desc": [
+		"Zwykłe potwory, mniejsi bossowie i dziwadła z wszystkich modów."
+	]
+	"quest.52F97B588BFE6CCF.title": "Mięsożerna roślina"
+	"quest.52F97B588BFE6CCF.quest_desc": [
+		"Wygląda jak krzak w dżungli. Do czasu."
+	]
+	"quest.774F372DB93FC192.title": "Kryształowy krab"
+	"quest.774F372DB93FC192.quest_desc": [
+		"Ucieka i ma diamenty na plecach. Trzeba go trafić KILOFEM."
+	]
+	"quest.5B206D4BD5A1F44C.title": "Naga"
+	"quest.5B206D4BD5A1F44C.quest_desc": [
+		"Pluje kwasem i nurkuje z góry. Mieszka przy klifach."
+	]
+	"quest.36B3E1BDFB105C13.title": "Gadzi krab"
+	"quest.36B3E1BDFB105C13.quest_desc": [
+		"Pilnuje ametystowych gniazd pod ziemią."
+	]
+	"task.548B32E467F81C98.title": "Pokonaj: Kobolediator"
+	"quest.17B8C45F4DA9B418.title": "Kobolediator"
+	"quest.17B8C45F4DA9B418.quest_desc": [
+		"Gladiator z przeklętej piramidy."
+	]
+	"task.77D541B91BB4077E.title": "Pokonaj: Wadjet"
+	"quest.51C7B41BAFCE4CE7.title": "Wadjet"
+	"quest.51C7B41BAFCE4CE7.quest_desc": [
+		"Wężowa strażniczka piramidy."
+	]
+	"task.3287989FDD356B0D.title": "Pokonaj: Coralssus"
+	"quest.1AF8A0A1D8F3EC13.title": "Coralssus"
+	"quest.1AF8A0A1D8F3EC13.quest_desc": [
+		"Koralowy olbrzym z Zatopionego Miasta."
+	]
+	"task.107E2ABF00B01E07.title": "Pokonaj: Ignited Revenant"
+	"quest.3E6B6F0B74BBFC66.title": "Płonący upiór"
+	"quest.3E6B6F0B74BBFC66.quest_desc": [
+		"Kręci się przy Burning Arena."
+	]
+	"task.5686F292384258A4.title": "Pokonaj: Ender Golem"
+	"quest.198326A14B11843C.title": "Golem Kresu"
+	"quest.198326A14B11843C.quest_desc": [
+		"Strażnik cytadeli w Kresie."
+	]
+	"task.1D6D2E9A755C9FF2.title": "Pokonaj: Aptrgangr"
+	"quest.71DF1806CFCB49A2.title": "Aptrgangr"
+	"quest.71DF1806CFCB49A2.quest_desc": [
+		"Nieumarły siepacz z Lodowego Więzienia."
+	]
+	"task.13FE66572325DF4A.title": "Pokonaj: Mossy Golem"
+	"quest.1FD418C625055A02.title": "Omszały golem"
+	"quest.1FD418C625055A02.quest_desc": [
+		"Mniejszy brat kolosa."
+	]
+	"task.3EE53A901B708A4F.title": "Pokonaj: Warden"
+	"quest.7B033A4DC9188E67.title": "Strażnik"
+	"quest.7B033A4DC9188E67.quest_desc": [
+		"Można go zabić. Pytanie po co. Odpowiedź: dla łupu."
+	]
+	"task.581F4E82948E5383.title": "Pokonaj: Elder Guardian"
+	"quest.5D07A8BF144642A2.title": "Starszy strażnik"
+	"quest.5D07A8BF144642A2.quest_desc": [
+		"Podwodny monument, zmęczenie górnicze i laser w twarz."
+	]
+	"quest.5B5CB3B3940D7B3A.title": "Załoga kapitana"
+	"quest.5B5CB3B3940D7B3A.quest_desc": [
+		"Kapitan z pokładu Krakena."
+	]
+	"quest.34B5748A9B87303E.title": "Ogień dziki"
+	"quest.34B5748A9B87303E.quest_desc": [
+		"Większy brat blaze'a. Z fragmentów zrobisz koronę."
+	]
+	"quest.3920941A6084A14F.title": "Lodowy mag"
+	"quest.3920941A6084A14F.quest_desc": [
+		"Zrzuca lodowe bryły. Mieszka w chatce w górach."
+	]
+	"quest.7984693A2294D56B.title": "Iluzjonista"
+	"quest.7984693A2294D56B.quest_desc": [
+		"Który jest prawdziwy?"
+	]
+	"quest.5B9B1A95E4718DB4.title": "Żabnica"
+	"quest.5B9B1A95E4718DB4.quest_desc": [
+		"Światełko w ciemnej wodzie to nie wyjście."
+	]
+	"task.757AA9D16FAFD08F.title": "Mam małego pomocnika"
+	"quest.1603CA1E29A856F1.title": "Miedziany kumpel"
+	"quest.1603CA1E29A856F1.quest_desc": [
+		"Nie wszystko tu chce cię zjeść. Postaw rzeźbioną dynię na bloku miedzi, a ożyje miedziany golem. W świecie są też pingwiny, kraby i jaskry-krowy."
+	]
+	"task.579F52793E85D875.title": "Wioska bezpieczna"
+	"quest.10C1507299A7D1A3.title": "Straż wioski"
+	"quest.10C1507299A7D1A3.quest_desc": [
+		"Kucnij i kliknij wieśniaka bez zawodu, trzymając miecz albo kuszę, a zostanie strażnikiem. Strażnicy bronią wiosek i mogą ci towarzyszyć."
+	]
+}

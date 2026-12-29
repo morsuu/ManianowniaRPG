@@ -10,3 +10,6 @@
 - Bossowie: `python3 narzedzia/bossowie.py` (poziomy 1-8, akty, statystyki, budowle poziom 1-6, skalowanie na gracza: moby +15% zdrowia, bossowie +45%). Lup osobisty pod klase, mityczne pieczecie i esencja (+1 poziom, max 12): kubejs/server_scripts/bossowie.js. Test: `/rpgtest`.
 - Gracz dostaje tagi `ubity_<mod>_<boss>` i `mit_ubity_<id>`: questy moga na nich polegac.
 - Liczby bossow sa wstepne, do strojenia po graniu.
+- Questy: `python3 narzedzia/questy.py` (15 rozdzialow). ID sprawdzane z narzedzia/dane/zrzut_*.json; po zmianie modow odswiez zrzuty. Postep wspolny dla druzyny FTB, nagrody osobiste. Bossowie zaliczani tagami `ubity_*`.
+- Dom: kubejs/server_scripts/dom.js, klucz na lozku, 12 kategorii po 3 pkt + 1 za rodzaj ozdoby, progi 15/32/50/70/90.
+- Easy NPC jest w paczce, ale jeszcze bez uzycia (kandydat na NPC kampanii albo do wyciecia).

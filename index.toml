@@ -18,7 +18,83 @@ hash = "ff38f738149b03272af1c31fa049e3386633cd4a67a508550f5956005e27ec10"
 
 [[files]]
 file = "config/dungeon_difficulty/difficulty_v2.json"
-hash = "13a8143100c1d20af656a81b12c40590550f1517b299460bc5492ab846f5055b"
+hash = "72dda58aeaa1a3503bae8f06bf458c96afce4a85c2cc5cabd77c414e10f5ddaf"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "51ed327f1317b4ca2482d86e1096c4803fff8eb6718a2b535e2fc88f8b516b63"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/akt1.snbt"
+hash = "a67c412f20e2dba3014e57f9dde89effd7b02ddf456dc87e2034ad6fa7ff581f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/akt2.snbt"
+hash = "50b651dcc6399a984ce1e53b0f2cae52d5a227a0fa3653120246195ebd124b6e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/akt3.snbt"
+hash = "c66a36ca0a40113ff3effda159eb982510bbab65a3179655125d3b3ee00fe6bb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/akt4.snbt"
+hash = "d6f31d99082e0df7fd0ee3e69fa81294c4c94086cca66d7ccc6aa55f7b397e50"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/akt5.snbt"
+hash = "8ade985b23f5d7eac616877667b85aeaf1df376259d45f0e0d33e6118ea7ea6f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bestie.snbt"
+hash = "6485aea1906f37f3aaa3689aef26613ea90f7a1b30b4ae838bdc350e7fbb3097"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bizuteria.snbt"
+hash = "8dedbc99421ad068ff266fabf7aa54980d9d8aff4b163667e2bddbaaa446bd45"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dom.snbt"
+hash = "d1b7d28184c2f66087a83ab27e2d44bfe2fc819e98326b0eaa9f0e3a23a44fe4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/kuchnia.snbt"
+hash = "69eba52c7659939531bca158da8fa669c86c4498688e53e4e756b29aaad67534"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magia.snbt"
+hash = "aadd940f2bd3b0f474e777a70dd0fe42614cb127bb344e870b4d398b59bf910d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mityczni.snbt"
+hash = "178a0409fca699320bf3826983f6b50011b75b84d421bb11af5e32a3976b7a86"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/odkrywca.snbt"
+hash = "0f6463d30fb32407d74b84372c90035ca519d378daead9808939b0f3d71194da"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/poczatek.snbt"
+hash = "f770d369df80a75b7b5b6cb67451dc8f0271cef661bea671faa24ae0fb09495c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/sklep.snbt"
+hash = "b65d5bd463466b8a77a35484dbaab404e68ab0bc66b0077e2f405407998a6079"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/wygoda.snbt"
+hash = "45c2f355a9471371b54b0f2d13784d9128c0cd0ca67c244bcfa71702757c4279"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
+
+[[files]]
+file = "config/ftbquests/quests/lang/en_us.snbt"
+hash = "a904856f0eb012571a4ca7a097f7377f0200985457578b1e39874f60a57e5537"
+
+[[files]]
+file = "config/ftbquests/quests/lang/pl_pl.snbt"
+hash = "a904856f0eb012571a4ca7a097f7377f0200985457578b1e39874f60a57e5537"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
@@ -478,7 +554,7 @@ hash = "28a476cd03edd4689db834280ea052472996d1785a7ee3a1748f721c8b106ae0"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/definitions.json"
-hash = "424fcb1e54e84aeef4640a409a87a04732bd70b8c6daef47bf0f39808ba510d6"
+hash = "51ae6c29bdeabac43f90e03dd1999aaa1a8d89159c8d23ffb29959a6df2d376f"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/experience.json"
@@ -649,6 +725,10 @@ file = "kubejs/assets/kubejs/textures/item/esencja_mityczna.png"
 hash = "860fb3025cbc95ca99de51f28a4217a644b97b0cf6f08a008f51de180a836e92"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/klucz_domu.png"
+hash = "dcfe7da71554cf01f0f8274a07448453f7bdd69f945b23add1fd7093044a050d"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/item/odlamek_duszy.png"
 hash = "100ae5f1f67b4eb58e95008d8443896155079869f7a0c42c9f6d77c89bffc07b"
 
@@ -677,24 +757,28 @@ file = "kubejs/assets/kubejs/textures/item/pieczec_zwiastun.png"
 hash = "52dd1999ccac76f051f6de2b69fe25a54f4145a7eabedb0d92c1fc489badf437"
 
 [[files]]
+file = "kubejs/assets/witcher_rpg/lang/pl_pl.json"
+hash = "49a79799ed8b61b51b8029061b264833b5fe7b0aacc62b99098b6812ba1ecb8d"
+
+[[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_1.json"
 hash = "c0539822140d3575c62c1d8fa9e9e5f0b79a13f4d4beec15af4982a0368c2edb"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_2.json"
-hash = "f62857e8884c4943f6029e8ea2951698c618ce0b6d6bc4b8953ed2401cc9c735"
+hash = "b047ca8463981ad90aef5f5d22f256cb6e20fc9c25417dff28cdb4219aa0a91f"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_3.json"
-hash = "5f61ab73f714ab4ec8b0ba25a69187e497c54468432b80560f659bc9ee352491"
+hash = "b62b57db4516412c1e6963bc06d4fd801a58fa90784e72ad35d6b4cca18fb6c5"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_4.json"
-hash = "96d274a6165ad0fd1c0467b79300e27d37b971692dc1e39d299da2ce45a4b41d"
+hash = "eeadff87689ea6d5f7aff8b9a2f22f4ef7d669213de81a0bc7632c1adfa8d851"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_5.json"
-hash = "1b682ceed84e5c9d48a24b1ad42ccef917e6d3ff08eaacd4ac813294f25d302e"
+hash = "028a0d997de5dc0b3811c24eebb5d1a6de4408a1d28be9e6b26f1bae8717457a"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_6.json"
@@ -702,7 +786,7 @@ hash = "ae578b462d39f4f4ae36b2be6ce997d25bc36fc957dd6587aa58a768f339e52f"
 
 [[files]]
 file = "kubejs/data/manianownia/tags/entity_type/bossowie.json"
-hash = "1916ac77fa9b959d54ca9ac6c3326fe18926f11a4bf9371898936998d582a8e1"
+hash = "f5820d586d06ce22c1bbe61abea7de23b44d567f03b4f8b3fe4cfa1d85f98f2d"
 
 [[files]]
 file = "kubejs/data/skill_tree_rpgs/puffish_skills/config.json"
@@ -710,19 +794,23 @@ hash = "c2dc5a2306672668ea64be12d6ceaee262599b8b03264c9ed811e45b975ff132"
 
 [[files]]
 file = "kubejs/server_scripts/a_dane_bossow.js"
-hash = "ab1c711343ff4e50154f8cfaaa9992670e1f51ecc39052b0c4b3144f632f8ed4"
+hash = "5527b5ba295f8f1ec5488f4b6da88c52093ca98144ed82fc1c58efb2d7194ff6"
 
 [[files]]
 file = "kubejs/server_scripts/bossowie.js"
 hash = "aea4a9d568dfed055b9a38034a7374b7ce7243da072d74343f107989624d827b"
 
 [[files]]
+file = "kubejs/server_scripts/dom.js"
+hash = "1d70223c29909097f4c870a7301e6c91a8093a564907263a8764774394997b1a"
+
+[[files]]
 file = "kubejs/server_scripts/klasy.js"
-hash = "07c636374f032a72d5bf8dbcfd987120984b96512011d50422b8b35f3c00e4ca"
+hash = "fa4f56dd7d396c92b626ef21c330c681ea82643f224a8934075badd4e291f517"
 
 [[files]]
 file = "kubejs/startup_scripts/przedmioty.js"
-hash = "009c32d076122ce6f4bfaa62264aa2f03099aec27765f0edae786b658a29b03c"
+hash = "9394be2046514f69ccbddc930a2993578a1eed3e06d04f870cfef5de8fbdafd0"
 
 [[files]]
 file = "mods/aether.pw.toml"

@@ -141,14 +141,6 @@
    "required": false
   },
   {
-   "id": "legendary_monsters:skeletosaurus_nest",
-   "required": false
-  },
-  {
-   "id": "legendary_monsters:ancient_tower_remains",
-   "required": false
-  },
-  {
    "id": "aquamirae:pirate_ship",
    "required": false
   },

@@ -25,11 +25,6 @@ const BOSSOWIE_DANE = {
   "akt": 1,
   "nazwa": "Mossy Golem"
  },
- "legendary_monsters:skeletosaurus": {
-  "poziom": 1,
-  "akt": 1,
-  "nazwa": "Skeletosaurus"
- },
  "legendary_monsters:overgrown_colossus": {
   "poziom": 1,
   "akt": 1,
@@ -124,6 +119,11 @@ const BOSSOWIE_DANE = {
   "poziom": 4,
   "akt": 3,
   "nazwa": "Lava Eater"
+ },
+ "legendary_monsters:skeletosaurus": {
+  "poziom": 4,
+  "akt": 3,
+  "nazwa": "Skeletosaurus"
  },
  "legendary_monsters:withered_abomination": {
   "poziom": 4,

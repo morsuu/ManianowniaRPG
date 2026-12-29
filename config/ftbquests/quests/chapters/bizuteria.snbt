@@ -1,0 +1,315 @@
+{
+	id: "371E4E11DDDF6CB0"
+	filename: "bizuteria"
+	group: "1304A53FDFE9C53C"
+	order_index: 8
+	icon: {
+		id: "jewelry:ruby_ring"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5B9F3077CA64E84F"
+			icon: {
+				id: "jewelry:copper_ring"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "jewelry:copper_ring"
+						count: 1
+					}
+					count: 1
+					id: "1664E634F004B274"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:gold_ingot"
+						count: 1
+					}
+					count: 8
+					id: "5BC404817E105EFD"
+				}
+				{
+					type: "xp"
+					xp: 80
+					id: "1B24B27FCE891E09"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "17386B293D323701"
+			icon: {
+				id: "artifacts:cloud_in_a_bottle"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "705E77F5767F0833"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "182C4EDBD0AE743C"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 1.5d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "1DF5D4BC4802BAB3"
+			icon: {
+				id: "jewelry:jewelers_kit"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "jewelry:jewelers_kit"
+						count: 1
+					}
+					count: 1
+					id: "5D929BE6BF91FD6A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 2
+					id: "1CEC03AEB1DBD737"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "501B562F371A7E1D"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"5B9F3077CA64E84F"
+			]
+		}
+		{
+			id: "1111553DA5FB7B2C"
+			icon: {
+				id: "artifacts:lucky_scarf"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "kill"
+					entity: "artifacts:mimic"
+					value: 1
+					id: "715584130B2F4ED3"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "188B6DBD386E88AE"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "3A9B32A45C40123C"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"17386B293D323701"
+			]
+		}
+		{
+			id: "36EDB9B2E2B65F96"
+			icon: {
+				id: "jewelry:ruby"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "jewelry:ruby"
+						count: 1
+					}
+					count: 1
+					id: "7383C43D3B9B9136"
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:topaz"
+						count: 1
+					}
+					count: 1
+					id: "3FCA9B7288251833"
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:jade"
+						count: 1
+					}
+					count: 1
+					id: "5C34D411D73CB16E"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 4
+					id: "5F5B15FF7FC4AEC8"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "301EA041B4A5F8FC"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"1DF5D4BC4802BAB3"
+			]
+		}
+		{
+			id: "1F6D126F4175601A"
+			icon: {
+				id: "jewelry:ruby_ring"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "7C557C7C4F561311"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "jewelry:sapphire"
+						count: 1
+					}
+					count: 1
+					id: "1405E6393E5F6876"
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:tanzanite"
+						count: 1
+					}
+					count: 1
+					id: "1072523F92C10317"
+				}
+				{
+					type: "item"
+					item: {
+						id: "jewelry:citrine"
+						count: 1
+					}
+					count: 1
+					id: "10F088A558322C50"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "3DC9E3EA760D510C"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 0.0d
+			dependencies: [
+				"36EDB9B2E2B65F96"
+			]
+		}
+		{
+			id: "345942770F1C9E7B"
+			icon: {
+				id: "jewelry:netherite_ruby_ring"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1
+					}
+					count: 1
+					id: "113B3329677DF974"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_gold"
+						count: 1
+					}
+					count: 1
+					id: "56513E92EF80A2E7"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "135992E80169348B"
+				}
+			]
+			x: 6.6000000000000005d
+			y: 1.5d
+			dependencies: [
+				"36EDB9B2E2B65F96"
+				"1FD2E2325D26E8F5"
+			]
+		}
+	]
+	quest_links: []
+}

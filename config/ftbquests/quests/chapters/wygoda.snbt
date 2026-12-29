@@ -1,0 +1,416 @@
+{
+	id: "10FBBE6688B9B08B"
+	filename: "wygoda"
+	group: "56AD3BE6A734709B"
+	order_index: 10
+	icon: {
+		id: "toms_storage:storage_terminal"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5C8F1C006266044F"
+			icon: {
+				id: "toms_storage:storage_terminal"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "toms_storage:inventory_connector"
+						count: 1
+					}
+					count: 1
+					id: "3F59360502324585"
+				}
+				{
+					type: "item"
+					item: {
+						id: "toms_storage:storage_terminal"
+						count: 1
+					}
+					count: 1
+					id: "35B238FE34B1D804"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:chest"
+						count: 1
+					}
+					count: 8
+					id: "38E801FF75C05B45"
+				}
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "1ACA181F5AFCA10E"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "5FD190F9B86779B2"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 0.0d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "72A608439B8B09B8"
+			icon: {
+				id: "travelersbackpack:standard"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "travelersbackpack:standard"
+						count: 1
+					}
+					count: 1
+					id: "1AE56FC18BA16C42"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "travelersbackpack:iron_tier_upgrade"
+						count: 1
+					}
+					count: 1
+					id: "30EC376EAB236EA8"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "7BF31E45644CFBDA"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: 1.5d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "14ACE423116F8061"
+			icon: {
+				id: "waystones:waystone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "waystones:waystone"
+						count: 1
+					}
+					count: 1
+					id: "13C6B736C72EA174"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "waystones:return_scroll"
+						count: 1
+					}
+					count: 3
+					id: "5F5E8BCDE3ACA521"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "1946C5F67315F71A"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 0.0d
+			y: -1.5d
+			dependencies: [
+				"7E89B7CDB5BD3FC8"
+			]
+		}
+		{
+			id: "3EFDDABD80E771D1"
+			icon: {
+				id: "toms_storage:crafting_terminal"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "toms_storage:crafting_terminal"
+						count: 1
+					}
+					count: 1
+					id: "73B59E3EAC9671AF"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 30
+					id: "1529DB612704517C"
+				}
+				{
+					type: "xp"
+					xp: 200
+					id: "178C18ACC5D61C10"
+				}
+			]
+			shape: "gear"
+			size: 1.6d
+			x: 2.2d
+			y: 0.0d
+			dependencies: [
+				"5C8F1C006266044F"
+			]
+		}
+		{
+			id: "1B9365521CBA8FAD"
+			icon: {
+				id: "toms_storage:inventory_cable"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "toms_storage:inventory_cable"
+						count: 1
+					}
+					count: 8
+					id: "1DFFC81239D68026"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:chest"
+						count: 1
+					}
+					count: 16
+					id: "5647DBF1ADA76540"
+				}
+			]
+			x: 2.2d
+			y: 1.5d
+			dependencies: [
+				"5C8F1C006266044F"
+			]
+		}
+		{
+			id: "5345D928EBF67E4F"
+			icon: {
+				id: "travelersbackpack:crafting_upgrade"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "travelersbackpack:crafting_upgrade"
+						count: 1
+					}
+					count: 1
+					id: "51639EFB85DFDE64"
+				}
+				{
+					type: "item"
+					item: {
+						id: "travelersbackpack:magnet_upgrade"
+						count: 1
+					}
+					count: 1
+					id: "5AF941D6D0255ACC"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "travelersbackpack:gold_tier_upgrade"
+						count: 1
+					}
+					count: 1
+					id: "37851FDEF7852414"
+				}
+				{
+					type: "xp"
+					xp: 250
+					id: "5DC0F787C09A0C81"
+				}
+			]
+			x: 2.2d
+			y: 3.0d
+			dependencies: [
+				"72A608439B8B09B8"
+			]
+		}
+		{
+			id: "7B7D4D42168A6ABC"
+			icon: {
+				id: "waystones:warp_stone"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "waystones:warp_stone"
+						count: 1
+					}
+					count: 1
+					id: "12266EF1E39ACAB4"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 6
+					id: "3F9183EBFCF97D71"
+				}
+				{
+					type: "xp"
+					xp: 400
+					id: "1E876C4F4DC3B87B"
+				}
+			]
+			x: 2.2d
+			y: -1.5d
+			dependencies: [
+				"14ACE423116F8061"
+			]
+		}
+		{
+			id: "155B3DDC597B7BB3"
+			icon: {
+				id: "minecraft:wheat"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:wheat"
+						count: 1
+					}
+					count: 32
+					id: "575C67AF890D85B8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "minecraft:bone_meal"
+						count: 1
+					}
+					count: 32
+					id: "7AA66B9BB6674DFC"
+				}
+			]
+			x: 2.2d
+			y: 4.5d
+			dependencies: [
+				"72A608439B8B09B8"
+			]
+		}
+		{
+			id: "188906A0A51E4903"
+			icon: {
+				id: "minecraft:chest"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "522FE83228453953"
+				}
+			]
+			rewards: [
+				{
+					type: "xp"
+					xp: 50
+					id: "34EC006F7BE0CED0"
+				}
+			]
+			x: 2.2d
+			y: -3.0d
+			dependencies: [
+				"5C8F1C006266044F"
+			]
+		}
+		{
+			id: "12FE68EDC9F39DB4"
+			icon: {
+				id: "toms_storage:wireless_terminal"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "item"
+					item: {
+						id: "toms_storage:wireless_terminal"
+						count: 1
+					}
+					count: 1
+					id: "76384828EDBE0B16"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "57382F2FBD5BDD85"
+				}
+				{
+					type: "xp"
+					xp: 300
+					id: "50A6A476E576E2FD"
+				}
+			]
+			x: 4.4d
+			y: 0.0d
+			dependencies: [
+				"3EFDDABD80E771D1"
+			]
+		}
+	]
+	quest_links: []
+}
