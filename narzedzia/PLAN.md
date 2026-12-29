@@ -69,3 +69,6 @@
 
 ## 0.9.5
 - Questy domu: poprawiony czas premii (1,5-3,5 h).
+
+## 0.9.6
+- Logo (instalacja/logo.png) w statusie Discorda, server-icon z logo. Przy zmianie obrazka zmienic NAZWE pliku, bo Discord trzyma stary w pamieci.

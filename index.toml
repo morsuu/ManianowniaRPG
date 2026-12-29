@@ -162,7 +162,7 @@ hash = "09d821dc92abcdddd787be273f100a5e3c3f11022db71a020f6f3de3ee540207"
 
 [[files]]
 file = "config/manianownia-discord.properties"
-hash = "e4d24d1d9638ea09cdc717ce3e6c144fbfd3255975738c3eb7d7bb1d15839438"
+hash = "eb6b1d4b4602fd1f3eec3ee593fb74ad336cedf0f6088779199ab760fbf8fe4c"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
