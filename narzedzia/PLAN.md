@@ -7,3 +7,6 @@
 - Jeden system unikow: Combat Roll. Roll z Bosses'Rise wylaczony, wiec jego bonusy do liczby rolli w loocie trzeba zastapic.
 - Drzewka: `python3 narzedzia/drzewka.py` (NIE brac ze starej paczki). Efekty z modow skill-tree i witcher, wlasny uklad. Punkty: klasa 10, podklasa 11, Podroznik 11, zawsze MNIEJ niz koszt calego drzewka (trzeba wybierac).
 - Wybor klasy: kubejs/server_scripts/klasy.js, osobno dla kazdego gracza. Questy odblokowuja przez: `/rpg podklasa <gracz>` (koniec aktu I), `/rpg mit <gracz>` (akt IV), `/rpg zwrot <gracz>` (zwrot punktow). Mistrzowska ksiega wiedzmina (witcher_rpg:master_spell_book) = dobra nagroda z questa.
+- Bossowie: `python3 narzedzia/bossowie.py` (poziomy 1-8, akty, statystyki, budowle poziom 1-6, skalowanie na gracza: moby +15% zdrowia, bossowie +45%). Lup osobisty pod klase, mityczne pieczecie i esencja (+1 poziom, max 12): kubejs/server_scripts/bossowie.js. Test: `/rpgtest`.
+- Gracz dostaje tagi `ubity_<mod>_<boss>` i `mit_ubity_<id>`: questy moga na nich polegac.
+- Liczby bossow sa wstepne, do strojenia po graniu.

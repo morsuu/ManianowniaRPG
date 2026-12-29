@@ -1,0 +1,2093 @@
+{
+ "meta": {
+  "sanitize_config": true,
+  "rounding_unit": 0.5,
+  "merge_item_modifiers": true
+ },
+ "announcement": {
+  "enabled": true,
+  "check_interval_seconds": 5,
+  "history_size": 2,
+  "roman_format": false
+ },
+ "player_effects": {
+  "enabled": true,
+  "duration_margin_seconds": 3,
+  "skip_creative": true,
+  "rules": [
+   {
+    "zone_matches": {
+     "structure": "#dungeon_difficulty:no_mining"
+    },
+    "effects": [
+     {
+      "id": "dungeon_difficulty:no_mining",
+      "amplifier": 2,
+      "min_level": 0,
+      "amplifier_per_level": 0.0,
+      "ambient": true,
+      "show_particles": false,
+      "show_icon": true
+     }
+    ]
+   }
+  ]
+ },
+ "per_player_difficulty": {
+  "enabled": true,
+  "counting": "EVERYWHERE",
+  "cap": 6,
+  "entities": [
+   {
+    "entity_matches": {
+     "attitude": "ANY",
+     "type": ""
+    },
+    "attributes": [
+     {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.0,
+      "value": 0.15,
+      "offset": 0.0
+     },
+     {
+      "attribute": "minecraft:generic.attack_damage",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.0,
+      "value": 0.04,
+      "offset": 0.0
+     }
+    ],
+    "experience_multiplier": 0.0
+   },
+   {
+    "entity_matches": {
+     "attitude": "ANY",
+     "type": "#manianownia:bossowie"
+    },
+    "attributes": [
+     {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.0,
+      "value": 0.3,
+      "offset": 0.0
+     }
+    ],
+    "experience_multiplier": 0.1
+   }
+  ]
+ },
+ "difficulty_types": [
+  {
+   "name": "adventure",
+   "entities": [
+    {
+     "entity_matches": {
+      "attitude": "ANY",
+      "type": ""
+     },
+     "attributes": [
+      {
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "MULTIPLY_BASE",
+       "randomness": 0.0,
+       "value": 0.15,
+       "offset": 0.0
+      },
+      {
+       "attribute": "minecraft:generic.armor",
+       "operation": "ADDITION",
+       "randomness": 0.0,
+       "value": 1.0,
+       "offset": 0.0
+      },
+      {
+       "attribute": "minecraft:generic.max_health",
+       "operation": "MULTIPLY_BASE",
+       "randomness": 0.1,
+       "value": 0.22,
+       "offset": 0.0
+      }
+     ],
+     "experience_multiplier": 0.2
+    }
+   ]
+  },
+  {
+   "name": "dungeon",
+   "parent": "adventure",
+   "allow_loot_scaling": true,
+   "entities": [
+    {
+     "entity_matches": {
+      "attitude": "ANY",
+      "type": ""
+     },
+     "spawners": {
+      "spawn_range_multiplier": 0.0,
+      "spawn_count_multiplier": 0.5,
+      "max_nearby_entities_multiplier": 0.25,
+      "min_spawn_delay_multiplier": -0.1,
+      "max_spawn_delay_multiplier": -0.1,
+      "required_player_range_multiplier": 0.0
+     },
+     "attributes": [],
+     "experience_multiplier": 0.0
+    }
+   ]
+  },
+  {
+   "name": "heroic",
+   "parent": "dungeon",
+   "entities": []
+  },
+  {
+   "name": "settlement",
+   "entities": []
+  },
+  {
+   "name": "boss",
+   "allow_loot_scaling": true,
+   "entities": [
+    {
+     "entity_matches": {
+      "attitude": "ANY",
+      "type": ""
+     },
+     "attributes": [
+      {
+       "attribute": "minecraft:generic.attack_damage",
+       "operation": "MULTIPLY_BASE",
+       "randomness": 0.0,
+       "value": 0.05,
+       "offset": 0.0
+      },
+      {
+       "attribute": "minecraft:generic.max_health",
+       "operation": "MULTIPLY_BASE",
+       "randomness": 0.0,
+       "value": 0.25,
+       "offset": 0.0
+      }
+     ],
+     "experience_multiplier": 0.15
+    }
+   ]
+  }
+ ],
+ "loot_scaling": {
+  "armor": [
+   {
+    "item_matches": {
+     "id": "",
+     "loot_table_regex": "",
+     "rarity_regex": ""
+    },
+    "attributes": [
+     {
+      "attribute": "minecraft:generic.armor",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.0,
+      "value": 0.05,
+      "offset": 0.0
+     },
+     {
+      "attribute": "minecraft:generic.max_health",
+      "operation": "ADDITION",
+      "randomness": 0.0,
+      "value": 0.5,
+      "offset": 0.0
+     }
+    ]
+   }
+  ],
+  "weapons": [
+   {
+    "item_matches": {
+     "id": "",
+     "loot_table_regex": "",
+     "rarity_regex": ""
+    },
+    "attributes": [
+     {
+      "attribute": "damage",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.03,
+      "value": 0.06,
+      "offset": 0.0
+     },
+     {
+      "attribute": "power",
+      "operation": "MULTIPLY_BASE",
+      "randomness": 0.03,
+      "value": 0.06,
+      "offset": 0.0
+     }
+    ]
+   }
+  ],
+  "smithing_upgrade": {
+   "enabled": true,
+   "add_upon_upgrade": 0,
+   "multiply_upon_upgrade": 1.0
+  }
+ },
+ "dimensions": [
+  {
+   "world_matches": {
+    "dimension": "minecraft:overworld"
+   },
+   "zones": [
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_6"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 6
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_5"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 5
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_4"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 4
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_3"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 3
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_2"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 2
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_1"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 1
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#minecraft:village"
+     },
+     "difficulty": {
+      "name": "settlement",
+      "level": 1
+     }
+    },
+    {
+     "zone_matches": {
+      "biome": "~desert|frozen|snowy|ice|jungle"
+     },
+     "difficulty": {
+      "name": "adventure",
+      "level": 1
+     }
+    }
+   ],
+   "zone_specifiers": [],
+   "entities": [
+    {
+     "entity_type": "mowziesmobs:ferrous_wroughtnaut",
+     "loot_table": "mowziesmobs:entities/ferrous_wroughtnaut",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:frostmaw",
+     "loot_table": "mowziesmobs:entities/frostmaw",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:umvuthi",
+     "loot_table": "mowziesmobs:entities/umvuthi",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:sculptor",
+     "loot_table": "mowziesmobs:entities/sculptor",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:mossy_golem",
+     "loot_table": "legendary_monsters:entities/mossy_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:overgrown_colossus",
+     "loot_table": "legendary_monsters:entities/overgrown_colossus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:yeti",
+     "loot_table": "block_factorys_bosses:entities/yeti",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:lich",
+     "loot_table": "bosses_of_mass_destruction:entities/lich",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "minecraft:elder_guardian",
+     "loot_table": "minecraft:entities/elder_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:frostbitten_golem",
+     "loot_table": "legendary_monsters:entities/frostbitten_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:dune_sentinel",
+     "loot_table": "legendary_monsters:entities/dune_sentinel",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:ancient_guardian",
+     "loot_table": "legendary_monsters:entities/ancient_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:maze_mother",
+     "loot_table": "aquamirae:entities/maze_mother",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:captain_cornelia",
+     "loot_table": "aquamirae:entities/captain_cornelia",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:sandworm",
+     "loot_table": "block_factorys_bosses:entities/sandworm",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:kraken",
+     "loot_table": "block_factorys_bosses:entities/kraken",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:void_blossom",
+     "loot_table": "bosses_of_mass_destruction:entities/void_blossom",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:coralssus",
+     "loot_table": "cataclysm:entities/coralssus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:wadjet",
+     "loot_table": "cataclysm:entities/wadjet",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:kobolediator",
+     "loot_table": "cataclysm:entities/kobolediator",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:ancient_remnant",
+     "loot_table": "cataclysm:entities/ancient_remnant",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "minecraft:warden",
+     "loot_table": "minecraft:entities/warden",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:warped_fungussus",
+     "loot_table": "legendary_monsters:entities/warped_fungussus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:lava_eater",
+     "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:withered_abomination",
+     "loot_table": "legendary_monsters:entities/withered_abomination",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:posessed_paladin",
+     "loot_table": "legendary_monsters:entities/posessed_paladin",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignited_revenant",
+     "loot_table": "cataclysm:entities/ignited_revenant",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:underworld_knight",
+     "loot_table": "block_factorys_bosses:entities/underworld_knight",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:infernal_dragon",
+     "loot_table": "block_factorys_bosses:entities/infernal_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "minecraft:wither",
+     "loot_table": "minecraft:entities/wither",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:gauntlet",
+     "loot_table": "bosses_of_mass_destruction:entities/gauntlet",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:netherite_monstrosity",
+     "loot_table": "cataclysm:entities/netherite_monstrosity",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_harbinger",
+     "loot_table": "cataclysm:entities/the_harbinger",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignis",
+     "loot_table": "cataclysm:entities/ignis",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:slider",
+     "loot_table": "aether:entities/slider",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:cloud_golem",
+     "loot_table": "legendary_monsters:entities/cloud_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:valkyrie_queen",
+     "loot_table": "aether:entities/valkyrie_queen",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:sun_spirit",
+     "loot_table": "aether:entities/sun_spirit",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:aptrgangr",
+     "loot_table": "cataclysm:entities/aptrgangr",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:maledictus",
+     "loot_table": "cataclysm:entities/maledictus",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:scylla",
+     "loot_table": "cataclysm:entities/scylla",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:shulker_mimic",
+     "loot_table": "legendary_monsters:entities/shulker_mimic",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_golem",
+     "loot_table": "cataclysm:entities/ender_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_guardian",
+     "loot_table": "cataclysm:entities/ender_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:obsidilith",
+     "loot_table": "bosses_of_mass_destruction:entities/obsidilith",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "minecraft:ender_dragon",
+     "loot_table": "minecraft:entities/ender_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:the_obliterator",
+     "loot_table": "legendary_monsters:entities/the_obliterator",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_leviathan",
+     "loot_table": "cataclysm:entities/the_leviathan",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    }
+   ]
+  },
+  {
+   "world_matches": {
+    "dimension": "minecraft:the_nether"
+   },
+   "zones": [
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_6"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 6
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_5"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 5
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_4"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 4
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_3"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 3
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_2"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 2
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_1"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 1
+     }
+    }
+   ],
+   "zone_specifiers": [],
+   "entities": [
+    {
+     "entity_type": "mowziesmobs:ferrous_wroughtnaut",
+     "loot_table": "mowziesmobs:entities/ferrous_wroughtnaut",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:frostmaw",
+     "loot_table": "mowziesmobs:entities/frostmaw",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:umvuthi",
+     "loot_table": "mowziesmobs:entities/umvuthi",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:sculptor",
+     "loot_table": "mowziesmobs:entities/sculptor",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:mossy_golem",
+     "loot_table": "legendary_monsters:entities/mossy_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:overgrown_colossus",
+     "loot_table": "legendary_monsters:entities/overgrown_colossus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:yeti",
+     "loot_table": "block_factorys_bosses:entities/yeti",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:lich",
+     "loot_table": "bosses_of_mass_destruction:entities/lich",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "minecraft:elder_guardian",
+     "loot_table": "minecraft:entities/elder_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:frostbitten_golem",
+     "loot_table": "legendary_monsters:entities/frostbitten_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:dune_sentinel",
+     "loot_table": "legendary_monsters:entities/dune_sentinel",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:ancient_guardian",
+     "loot_table": "legendary_monsters:entities/ancient_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:maze_mother",
+     "loot_table": "aquamirae:entities/maze_mother",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:captain_cornelia",
+     "loot_table": "aquamirae:entities/captain_cornelia",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:sandworm",
+     "loot_table": "block_factorys_bosses:entities/sandworm",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:kraken",
+     "loot_table": "block_factorys_bosses:entities/kraken",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:void_blossom",
+     "loot_table": "bosses_of_mass_destruction:entities/void_blossom",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:coralssus",
+     "loot_table": "cataclysm:entities/coralssus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:wadjet",
+     "loot_table": "cataclysm:entities/wadjet",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:kobolediator",
+     "loot_table": "cataclysm:entities/kobolediator",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:ancient_remnant",
+     "loot_table": "cataclysm:entities/ancient_remnant",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "minecraft:warden",
+     "loot_table": "minecraft:entities/warden",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:warped_fungussus",
+     "loot_table": "legendary_monsters:entities/warped_fungussus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:lava_eater",
+     "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:withered_abomination",
+     "loot_table": "legendary_monsters:entities/withered_abomination",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:posessed_paladin",
+     "loot_table": "legendary_monsters:entities/posessed_paladin",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignited_revenant",
+     "loot_table": "cataclysm:entities/ignited_revenant",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:underworld_knight",
+     "loot_table": "block_factorys_bosses:entities/underworld_knight",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:infernal_dragon",
+     "loot_table": "block_factorys_bosses:entities/infernal_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "minecraft:wither",
+     "loot_table": "minecraft:entities/wither",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:gauntlet",
+     "loot_table": "bosses_of_mass_destruction:entities/gauntlet",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:netherite_monstrosity",
+     "loot_table": "cataclysm:entities/netherite_monstrosity",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_harbinger",
+     "loot_table": "cataclysm:entities/the_harbinger",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignis",
+     "loot_table": "cataclysm:entities/ignis",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:slider",
+     "loot_table": "aether:entities/slider",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:cloud_golem",
+     "loot_table": "legendary_monsters:entities/cloud_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:valkyrie_queen",
+     "loot_table": "aether:entities/valkyrie_queen",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:sun_spirit",
+     "loot_table": "aether:entities/sun_spirit",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:aptrgangr",
+     "loot_table": "cataclysm:entities/aptrgangr",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:maledictus",
+     "loot_table": "cataclysm:entities/maledictus",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:scylla",
+     "loot_table": "cataclysm:entities/scylla",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:shulker_mimic",
+     "loot_table": "legendary_monsters:entities/shulker_mimic",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_golem",
+     "loot_table": "cataclysm:entities/ender_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_guardian",
+     "loot_table": "cataclysm:entities/ender_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:obsidilith",
+     "loot_table": "bosses_of_mass_destruction:entities/obsidilith",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "minecraft:ender_dragon",
+     "loot_table": "minecraft:entities/ender_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:the_obliterator",
+     "loot_table": "legendary_monsters:entities/the_obliterator",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_leviathan",
+     "loot_table": "cataclysm:entities/the_leviathan",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    }
+   ],
+   "difficulty": {
+    "name": "adventure",
+    "level": 2
+   }
+  },
+  {
+   "world_matches": {
+    "dimension": "aether:the_aether"
+   },
+   "zones": [
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_6"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 6
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_5"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 5
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_4"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 4
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_3"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 3
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_2"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 2
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_1"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 1
+     }
+    }
+   ],
+   "zone_specifiers": [],
+   "entities": [
+    {
+     "entity_type": "mowziesmobs:ferrous_wroughtnaut",
+     "loot_table": "mowziesmobs:entities/ferrous_wroughtnaut",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:frostmaw",
+     "loot_table": "mowziesmobs:entities/frostmaw",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:umvuthi",
+     "loot_table": "mowziesmobs:entities/umvuthi",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:sculptor",
+     "loot_table": "mowziesmobs:entities/sculptor",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:mossy_golem",
+     "loot_table": "legendary_monsters:entities/mossy_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:overgrown_colossus",
+     "loot_table": "legendary_monsters:entities/overgrown_colossus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:yeti",
+     "loot_table": "block_factorys_bosses:entities/yeti",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:lich",
+     "loot_table": "bosses_of_mass_destruction:entities/lich",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "minecraft:elder_guardian",
+     "loot_table": "minecraft:entities/elder_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:frostbitten_golem",
+     "loot_table": "legendary_monsters:entities/frostbitten_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:dune_sentinel",
+     "loot_table": "legendary_monsters:entities/dune_sentinel",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:ancient_guardian",
+     "loot_table": "legendary_monsters:entities/ancient_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:maze_mother",
+     "loot_table": "aquamirae:entities/maze_mother",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:captain_cornelia",
+     "loot_table": "aquamirae:entities/captain_cornelia",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:sandworm",
+     "loot_table": "block_factorys_bosses:entities/sandworm",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:kraken",
+     "loot_table": "block_factorys_bosses:entities/kraken",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:void_blossom",
+     "loot_table": "bosses_of_mass_destruction:entities/void_blossom",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:coralssus",
+     "loot_table": "cataclysm:entities/coralssus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:wadjet",
+     "loot_table": "cataclysm:entities/wadjet",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:kobolediator",
+     "loot_table": "cataclysm:entities/kobolediator",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:ancient_remnant",
+     "loot_table": "cataclysm:entities/ancient_remnant",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "minecraft:warden",
+     "loot_table": "minecraft:entities/warden",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:warped_fungussus",
+     "loot_table": "legendary_monsters:entities/warped_fungussus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:lava_eater",
+     "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:withered_abomination",
+     "loot_table": "legendary_monsters:entities/withered_abomination",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:posessed_paladin",
+     "loot_table": "legendary_monsters:entities/posessed_paladin",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignited_revenant",
+     "loot_table": "cataclysm:entities/ignited_revenant",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:underworld_knight",
+     "loot_table": "block_factorys_bosses:entities/underworld_knight",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:infernal_dragon",
+     "loot_table": "block_factorys_bosses:entities/infernal_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "minecraft:wither",
+     "loot_table": "minecraft:entities/wither",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:gauntlet",
+     "loot_table": "bosses_of_mass_destruction:entities/gauntlet",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:netherite_monstrosity",
+     "loot_table": "cataclysm:entities/netherite_monstrosity",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_harbinger",
+     "loot_table": "cataclysm:entities/the_harbinger",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignis",
+     "loot_table": "cataclysm:entities/ignis",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:slider",
+     "loot_table": "aether:entities/slider",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:cloud_golem",
+     "loot_table": "legendary_monsters:entities/cloud_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:valkyrie_queen",
+     "loot_table": "aether:entities/valkyrie_queen",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:sun_spirit",
+     "loot_table": "aether:entities/sun_spirit",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:aptrgangr",
+     "loot_table": "cataclysm:entities/aptrgangr",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:maledictus",
+     "loot_table": "cataclysm:entities/maledictus",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:scylla",
+     "loot_table": "cataclysm:entities/scylla",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:shulker_mimic",
+     "loot_table": "legendary_monsters:entities/shulker_mimic",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_golem",
+     "loot_table": "cataclysm:entities/ender_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_guardian",
+     "loot_table": "cataclysm:entities/ender_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:obsidilith",
+     "loot_table": "bosses_of_mass_destruction:entities/obsidilith",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "minecraft:ender_dragon",
+     "loot_table": "minecraft:entities/ender_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:the_obliterator",
+     "loot_table": "legendary_monsters:entities/the_obliterator",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_leviathan",
+     "loot_table": "cataclysm:entities/the_leviathan",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    }
+   ],
+   "difficulty": {
+    "name": "adventure",
+    "level": 3
+   }
+  },
+  {
+   "world_matches": {
+    "dimension": "minecraft:the_end"
+   },
+   "zones": [
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_6"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 6
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_5"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 5
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_4"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 4
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_3"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 3
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_2"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 2
+     }
+    },
+    {
+     "zone_matches": {
+      "structure": "#dungeon_difficulty:level_1"
+     },
+     "difficulty": {
+      "name": "dungeon",
+      "level": 1
+     }
+    }
+   ],
+   "zone_specifiers": [],
+   "entities": [
+    {
+     "entity_type": "mowziesmobs:ferrous_wroughtnaut",
+     "loot_table": "mowziesmobs:entities/ferrous_wroughtnaut",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:frostmaw",
+     "loot_table": "mowziesmobs:entities/frostmaw",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:umvuthi",
+     "loot_table": "mowziesmobs:entities/umvuthi",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "mowziesmobs:sculptor",
+     "loot_table": "mowziesmobs:entities/sculptor",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:mossy_golem",
+     "loot_table": "legendary_monsters:entities/mossy_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:skeletosaurus",
+     "loot_table": "legendary_monsters:entities/skeletosaurus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:overgrown_colossus",
+     "loot_table": "legendary_monsters:entities/overgrown_colossus",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:yeti",
+     "loot_table": "block_factorys_bosses:entities/yeti",
+     "difficulty": {
+      "name": "boss",
+      "level": 1
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:lich",
+     "loot_table": "bosses_of_mass_destruction:entities/lich",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "minecraft:elder_guardian",
+     "loot_table": "minecraft:entities/elder_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:frostbitten_golem",
+     "loot_table": "legendary_monsters:entities/frostbitten_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:dune_sentinel",
+     "loot_table": "legendary_monsters:entities/dune_sentinel",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:ancient_guardian",
+     "loot_table": "legendary_monsters:entities/ancient_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:maze_mother",
+     "loot_table": "aquamirae:entities/maze_mother",
+     "difficulty": {
+      "name": "boss",
+      "level": 2
+     }
+    },
+    {
+     "entity_type": "aquamirae:captain_cornelia",
+     "loot_table": "aquamirae:entities/captain_cornelia",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:sandworm",
+     "loot_table": "block_factorys_bosses:entities/sandworm",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:kraken",
+     "loot_table": "block_factorys_bosses:entities/kraken",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:void_blossom",
+     "loot_table": "bosses_of_mass_destruction:entities/void_blossom",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:coralssus",
+     "loot_table": "cataclysm:entities/coralssus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:wadjet",
+     "loot_table": "cataclysm:entities/wadjet",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:kobolediator",
+     "loot_table": "cataclysm:entities/kobolediator",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "cataclysm:ancient_remnant",
+     "loot_table": "cataclysm:entities/ancient_remnant",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "minecraft:warden",
+     "loot_table": "minecraft:entities/warden",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:warped_fungussus",
+     "loot_table": "legendary_monsters:entities/warped_fungussus",
+     "difficulty": {
+      "name": "boss",
+      "level": 3
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:lava_eater",
+     "loot_table": "legendary_monsters:entities/lava_eater",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:withered_abomination",
+     "loot_table": "legendary_monsters:entities/withered_abomination",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:posessed_paladin",
+     "loot_table": "legendary_monsters:entities/posessed_paladin",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignited_revenant",
+     "loot_table": "cataclysm:entities/ignited_revenant",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:underworld_knight",
+     "loot_table": "block_factorys_bosses:entities/underworld_knight",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "block_factorys_bosses:infernal_dragon",
+     "loot_table": "block_factorys_bosses:entities/infernal_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "minecraft:wither",
+     "loot_table": "minecraft:entities/wither",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:gauntlet",
+     "loot_table": "bosses_of_mass_destruction:entities/gauntlet",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:netherite_monstrosity",
+     "loot_table": "cataclysm:entities/netherite_monstrosity",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_harbinger",
+     "loot_table": "cataclysm:entities/the_harbinger",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:ignis",
+     "loot_table": "cataclysm:entities/ignis",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:slider",
+     "loot_table": "aether:entities/slider",
+     "difficulty": {
+      "name": "boss",
+      "level": 4
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:cloud_golem",
+     "loot_table": "legendary_monsters:entities/cloud_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:valkyrie_queen",
+     "loot_table": "aether:entities/valkyrie_queen",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "aether:sun_spirit",
+     "loot_table": "aether:entities/sun_spirit",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:aptrgangr",
+     "loot_table": "cataclysm:entities/aptrgangr",
+     "difficulty": {
+      "name": "boss",
+      "level": 5
+     }
+    },
+    {
+     "entity_type": "cataclysm:maledictus",
+     "loot_table": "cataclysm:entities/maledictus",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:scylla",
+     "loot_table": "cataclysm:entities/scylla",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:shulker_mimic",
+     "loot_table": "legendary_monsters:entities/shulker_mimic",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_golem",
+     "loot_table": "cataclysm:entities/ender_golem",
+     "difficulty": {
+      "name": "boss",
+      "level": 6
+     }
+    },
+    {
+     "entity_type": "cataclysm:ender_guardian",
+     "loot_table": "cataclysm:entities/ender_guardian",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "bosses_of_mass_destruction:obsidilith",
+     "loot_table": "bosses_of_mass_destruction:entities/obsidilith",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "minecraft:ender_dragon",
+     "loot_table": "minecraft:entities/ender_dragon",
+     "difficulty": {
+      "name": "boss",
+      "level": 7
+     }
+    },
+    {
+     "entity_type": "legendary_monsters:the_obliterator",
+     "loot_table": "legendary_monsters:entities/the_obliterator",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    },
+    {
+     "entity_type": "cataclysm:the_leviathan",
+     "loot_table": "cataclysm:entities/the_leviathan",
+     "difficulty": {
+      "name": "boss",
+      "level": 8
+     }
+    }
+   ],
+   "difficulty": {
+    "name": "adventure",
+    "level": 4
+   }
+  }
+ ]
+}

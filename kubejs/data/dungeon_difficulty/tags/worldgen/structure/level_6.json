@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "cataclysm:sunken_city",
+   "required": false
+  },
+  {
+   "id": "bosses_of_mass_destruction:obsidilith_arena",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:space_station",
+   "required": false
+  },
+  {
+   "id": "aether:gold_dungeon",
+   "required": false
+  }
+ ]
+}

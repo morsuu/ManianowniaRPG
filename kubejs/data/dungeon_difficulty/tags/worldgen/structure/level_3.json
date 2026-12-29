@@ -1,0 +1,160 @@
+{
+ "values": [
+  {
+   "id": "#betterstrongholds:better_strongholds",
+   "required": false
+  },
+  {
+   "id": "#betteroceanmonuments:better_ocean_monuments",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:citadel",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:keep_kayra",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:foundry",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:shiraz_palace",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:plague_asylum",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mechanical_nest",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:coliseum",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:thornborn_towers",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mining_system",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:monastery",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:aviary",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:kisegi_sanctuary",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:ceryneian_hind",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:scorched_mines",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:undead_pirate_ship",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:small_prairie_house",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:illager_manor",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:lone_citadel",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:undead_crypt",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:toxic_lair",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:trident_trial_monument",
+   "required": false
+  },
+  {
+   "id": "#witcher_rpg:feline_hideouts",
+   "required": false
+  },
+  {
+   "id": "#witcher_rpg:griffin_hideouts",
+   "required": false
+  },
+  {
+   "id": "#witcher_rpg:ursine_hideouts",
+   "required": false
+  },
+  {
+   "id": "#witcher_rpg:wolven_hideouts",
+   "required": false
+  },
+  {
+   "id": "bosses_of_mass_destruction:lich_tower",
+   "required": false
+  },
+  {
+   "id": "bosses_of_mass_destruction:void_blossom",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:sandworm_nest",
+   "required": false
+  },
+  {
+   "id": "block_factorys_bosses:kraken_ship",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:frostbitten_temple",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ruined_pyramid",
+   "required": false
+  },
+  {
+   "id": "legendary_monsters:ancient_stronghold",
+   "required": false
+  },
+  {
+   "id": "cataclysm:cursed_pyramid",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:desert_site",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_temple",
+   "required": false
+  },
+  {
+   "id": "cataclysm:amethyst_nest",
+   "required": false
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "values": [
+  {
+   "id": "#bettermineshafts:better_mineshafts",
+   "required": false
+  },
+  {
+   "id": "betterdungeons:small_dungeon",
+   "required": false
+  },
+  {
+   "id": "betterwitchhuts:witch_hut",
+   "required": false
+  },
+  {
+   "id": "betterwitchhuts:witch_circle",
+   "required": false
+  },
+  {
+   "id": "explorify:campsite",
+   "required": false
+  },
+  {
+   "id": "explorify:ruins",
+   "required": false
+  },
+  {
+   "id": "explorify:tavern",
+   "required": false
+  },
+  {
+   "id": "explorify:mausoleum",
+   "required": false
+  },
+  {
+   "id": "explorify:dark_forest_settlement",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/plains",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/savanna",
+   "required": false
+  },
+  {
+   "id": "explorify:watchtower/taiga",
+   "required": false
+  },
+  {
+   "id": "#structory:all_structory_structures",
+   "required": false
+  },
+  {
+   "id": "#minecraft:pillager_outpost",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_campsite",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:bandit_village",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:lighthouse",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:illager_windmill",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:abandoned_temple",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:greenwood_pub",
+   "required": false
+  },
+  {
+   "id": "dungeons_arise:mushroom_house",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:firewatch_tower",
+   "required": false
+  },
+  {
+   "id": "#nova_structures:ruin_town",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:oak_ruins",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:dark_oak_ruins",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:witcher_grave_cave",
+   "required": false
+  },
+  {
+   "id": "witcher_rpg:witcher_grave_dark_oak",
+   "required": false
+  },
+  {
+   "id": "cataclysm:abandoned_village",
+   "required": false
+  }
+ ]
+}

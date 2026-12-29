@@ -6,7 +6,27 @@ hash = "62fec4a03a61e3aeca95a57c1cf95b75839a858eb0a7415ab224a3777d1923fc"
 
 [[files]]
 file = "config/block_factorys_bosses-server.toml"
-hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"
+hash = "770b805894a648e970f2c1a1818e7f5f6792d9cecf513cc6e75fd15a968dd34e"
+
+[[files]]
+file = "config/bosses_of_mass_destruction.json5"
+hash = "476ca4778abcb5c73e09129f17e3a922b8a525c8b148c51069cfc47388aacad6"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "ff38f738149b03272af1c31fa049e3386633cd4a67a508550f5956005e27ec10"
+
+[[files]]
+file = "config/dungeon_difficulty/difficulty_v2.json"
+hash = "13a8143100c1d20af656a81b12c40590550f1517b299460bc5492ab846f5055b"
+
+[[files]]
+file = "config/legendary_monsters-common.toml"
+hash = "8571628deb6636b8d667d18c7ecab260babc4b1d054e120e3f1a5b5d9e18fa70"
+
+[[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "c5764d5fdc4c90e4022200dd93dd18e917e6799f794eed43c6d7e9e4838faacd"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan/category.json"
@@ -625,12 +645,84 @@ file = "config/puffish_skills/config.json"
 hash = "09036fbc52f21e9eaa947d220d59b6eb5e6d6b5abcc4b082f262f74e32a1d335"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/esencja_mityczna.png"
+hash = "860fb3025cbc95ca99de51f28a4217a644b97b0cf6f08a008f51de180a836e92"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/odlamek_duszy.png"
+hash = "100ae5f1f67b4eb58e95008d8443896155079869f7a0c42c9f6d77c89bffc07b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_ignis.png"
+hash = "acca8bd4da165f002a05ad3702a54f63e2f471a6041abc8026a386e999df36d8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_kolos.png"
+hash = "8120c4ea774a6f0b620457868764f34859f0f5a68eed14997d6955d8ee609ad2"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_lich.png"
+hash = "37d3a1c3dd9a32ba41f2519d147700cd55e7490116148e2320a4f0c1c2f4e2e0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_paladyn.png"
+hash = "a14250d0ac1a613ce1d37b2c4d348749d35dda04540c085ad2363b1ed88d6c76"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_straznik.png"
+hash = "0db6fe13a87985a5f6d77306167f71c9203d8a7dda8ff5727f9407240538b96a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/pieczec_zwiastun.png"
+hash = "52dd1999ccac76f051f6de2b69fe25a54f4145a7eabedb0d92c1fc489badf437"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_1.json"
+hash = "c0539822140d3575c62c1d8fa9e9e5f0b79a13f4d4beec15af4982a0368c2edb"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_2.json"
+hash = "f62857e8884c4943f6029e8ea2951698c618ce0b6d6bc4b8953ed2401cc9c735"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_3.json"
+hash = "5f61ab73f714ab4ec8b0ba25a69187e497c54468432b80560f659bc9ee352491"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_4.json"
+hash = "96d274a6165ad0fd1c0467b79300e27d37b971692dc1e39d299da2ce45a4b41d"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_5.json"
+hash = "1b682ceed84e5c9d48a24b1ad42ccef917e6d3ff08eaacd4ac813294f25d302e"
+
+[[files]]
+file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_6.json"
+hash = "ae578b462d39f4f4ae36b2be6ce997d25bc36fc957dd6587aa58a768f339e52f"
+
+[[files]]
+file = "kubejs/data/manianownia/tags/entity_type/bossowie.json"
+hash = "1916ac77fa9b959d54ca9ac6c3326fe18926f11a4bf9371898936998d582a8e1"
+
+[[files]]
 file = "kubejs/data/skill_tree_rpgs/puffish_skills/config.json"
 hash = "c2dc5a2306672668ea64be12d6ceaee262599b8b03264c9ed811e45b975ff132"
 
 [[files]]
+file = "kubejs/server_scripts/a_dane_bossow.js"
+hash = "ab1c711343ff4e50154f8cfaaa9992670e1f51ecc39052b0c4b3144f632f8ed4"
+
+[[files]]
+file = "kubejs/server_scripts/bossowie.js"
+hash = "aea4a9d568dfed055b9a38034a7374b7ce7243da072d74343f107989624d827b"
+
+[[files]]
 file = "kubejs/server_scripts/klasy.js"
 hash = "07c636374f032a72d5bf8dbcfd987120984b96512011d50422b8b35f3c00e4ca"
+
+[[files]]
+file = "kubejs/startup_scripts/przedmioty.js"
+hash = "009c32d076122ce6f4bfaa62264aa2f03099aec27765f0edae786b658a29b03c"
 
 [[files]]
 file = "mods/aether.pw.toml"
@@ -683,6 +775,11 @@ hash = "6c089b21fdb5196851e65e06b9cdce3d8a79b8267eaac6415bf99b8d78522386"
 metafile = true
 
 [[files]]
+file = "mods/attributefix.pw.toml"
+hash = "9e2ce6e2e0180b6f0ca88b329743ceff1fff3e5dce16d21d4cc6cb85787614cd"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "18fe3bf8f5eeea1b64abc3a92dd9783927f78d8d5925e81658c2d086f3162a74"
 metafile = true
@@ -700,6 +797,11 @@ metafile = true
 [[files]]
 file = "mods/better-combat.pw.toml"
 hash = "4f26f796a2314617788db62e445b93a1abbefb4a7153324f21a77944e085284e"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "148c73f035b80d46b6681873d3fb3ef0cfa61e8b7d7c5797cc896b18c6277433"
 metafile = true
 
 [[files]]
@@ -1030,6 +1132,11 @@ metafile = true
 [[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "85e6b07772294c8d58108af077318a3cfd553685a7513d4838985622511262b6"
+metafile = true
+
+[[files]]
+file = "mods/prickle.pw.toml"
+hash = "1aabd77b3940a8309abb5ba23d3445d640c2d28d4533075eda4fc8d62ccefa9f"
 metafile = true
 
 [[files]]
