@@ -1,6 +1,14 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/block_factorys_bosses-client.toml"
+hash = "62fec4a03a61e3aeca95a57c1cf95b75839a858eb0a7415ab224a3777d1923fc"
+
+[[files]]
+file = "config/block_factorys_bosses-server.toml"
+hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "80c48e619b7f88abfb4f8eb53ffc42e077859db28f165523ee6eb24227b7f48d"
 metafile = true
@@ -577,5 +585,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "05f8794c81f32d0a0ab60dcbbf0d1a588450db13080dd3d7411da268e9aedfaf"
+hash = "e93e1688ce85c141b0ea63e8d42a7d69d202731d457d5b04f36e2ba820afa21a"
 preserve = true
