@@ -50,6 +50,10 @@ const odswiezTytul = p => {
 }
 PlayerEvents.loggedIn(e => { ostatniTytul[String(e.player.username)] = null; odswiezTytul(e.player) })
 PlayerEvents.tick(e => { if (e.player.tickCount % 100 == 50 && !e.player.level.isClientSide()) odswiezTytul(e.player) })
+// KubeJS na czas okna chowa ekwipunek i oddaje go tick po zamknieciu, kasujac wszystko, co doszlo w miedzyczasie:
+// dlatego nic nie podnosimy przy otwartym oknie, a zestaw startowy wpada z opoznieniem (klasy.js)
+ItemEvents.canPickUp(e => { if (String(e.player.containerMenu).indexOf('CustomChestMenu') >= 0) e.cancel() })
+
 // druzyna FTB laczy caly postep questow, a u nas kazdy robi swoje
 ServerEvents.command(e => {
   const t = String(e.input || '').replace('/', '')

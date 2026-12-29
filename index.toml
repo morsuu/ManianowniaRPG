@@ -1510,11 +1510,11 @@ hash = "f74a3b7d8fc3e6e176045df8cfda1b1bd86731ed992bc30ea8da809eb01468d0"
 
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
-hash = "5671f51337c0973616bd312109eb19ba840ed990b63056f429bb23bdb5a6f748"
+hash = "cb5b61a2b83f1b266c4cd7c8ad80e0dcf3344ffca1c0d7b3f6ee27acb0c57e5d"
 
 [[files]]
 file = "kubejs/server_scripts/okna.js"
-hash = "d6125cfeacfa22ec8f275fb1da3299dba0d2ba1a2c4ff8a5a29d00d1706b97d7"
+hash = "8e97759289ae606ce39a10adab35b3c427bfa6a05a3b8b7b6823ad06ab53f5e9"
 
 [[files]]
 file = "kubejs/startup_scripts/ikony_gui.js"

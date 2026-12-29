@@ -56,13 +56,22 @@ const kat = (server, p, akcja, id) => { const c = drzewko(id); akcja === 'unlock
 const menuKlas = p => oknoKlas(p)
 const menuPod = (p, d) => oknoPodklas(p)
 
+// zestaw startowy klasy, raz na gracza
+const dajZestaw = (p, d) => {
+  if (d.getBoolean('zestaw_dany')) return 0
+  const k = KLASY[d.getString('klasa')]
+  k.ksiegi.forEach(x => p.give(zrobKsiege(x)))
+  k.start.concat([JEDZENIE]).forEach(x => p.give(Item.of(x)))
+  d.putBoolean('zestaw_dany', true)
+  return 1
+}
+const dajDziennik = (p, d) => { if (d.getBoolean('dziennik_dany')) return; p.give(Item.of('ftbquests:book')); d.putBoolean('dziennik_dany', true) }
 const wybierzKlase = (p, id) => {
   const s = p.server, d = dane(s, p.uuid.toString()), k = KLASY[id]
   if (d.getString('klasa') !== '') { p.tell(Text.of('Masz już klasę: ' + KLASY[d.getString('klasa')].nazwa).red()); return 0 }
   d.putString('klasa', id)
   kat(s, p, 'unlock', id)
-  k.ksiegi.forEach(x => p.give(zrobKsiege(x)))
-  k.start.concat([JEDZENIE]).forEach(x => p.give(Item.of(x)))
+  s.scheduleInTicks(6, () => dajZestaw(p, d))
   p.addTag('klasa_' + id); p.addTag('ma_klase')
   s.tell(Text.of('⚔ ' + p.username + ' wybiera klasę: ').gray().append(Text.of(k.nazwa).color(k.kolor).bold()))
   p.tell(Text.of('Załóż księgę czarów w slocie na księgę (ekwipunek → akcesoria). Drzewko masz pod klawiszem K.').green())
@@ -162,6 +171,11 @@ ServerEvents.commandRegistry(e => {
 PlayerEvents.loggedIn(e => {
   const p = e.player, d = dane(p.server, p.uuid.toString())
   if (d.getString('klasa') !== '') p.addTag('ma_klase')
+  p.server.scheduleInTicks(40, () => {
+    dajDziennik(p, d)
+    // zaleglosc po 0.5.0, w ktorej zestaw znikal razem z oknem
+    if (d.getString('klasa') !== '' && dajZestaw(p, d)) p.tell(Text.of('Masz zaległy zestaw startowy swojej klasy.').green())
+  })
   if (d.getString('pod') !== '') p.addTag('ma_podklase')
   if (d.getString('klasa') === '') p.server.scheduleInTicks(60, () => { menuKlas(p); p.tell(Text.of('Zamknięte okno? Wpisz /klasa').gray()) })
   else if (d.getBoolean('pod_odblok') && d.getString('pod') === '') p.server.scheduleInTicks(60, () => menuPod(p, d))
