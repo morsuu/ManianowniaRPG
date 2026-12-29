@@ -17,6 +17,10 @@ file = "config/cataclysm-common.toml"
 hash = "ff38f738149b03272af1c31fa049e3386633cd4a67a508550f5956005e27ec10"
 
 [[files]]
+file = "config/cumulus_menus-client.toml"
+hash = "2b048cb3912b920eda7c6bc030d5c074d62b9a912ceabea39d83bb19aa18f8cb"
+
+[[files]]
 file = "config/dungeon_difficulty/difficulty_v2.json"
 hash = "72dda58aeaa1a3503bae8f06bf458c96afce4a85c2cc5cabd77c414e10f5ddaf"
 
@@ -74,7 +78,7 @@ hash = "0f6463d30fb32407d74b84372c90035ca519d378daead9808939b0f3d71194da"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poczatek.snbt"
-hash = "f770d369df80a75b7b5b6cb67451dc8f0271cef661bea671faa24ae0fb09495c"
+hash = "101aa0a300b0a9eaf0a9963b87646aba3fab5463a9c7d6673116c4c2ecb95098"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sklep.snbt"
@@ -90,11 +94,11 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a904856f0eb012571a4ca7a097f7377f0200985457578b1e39874f60a57e5537"
+hash = "8be7802ddaacdd1928168036119549f65e9c14666fcb654094cc78ed4f5b9f55"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "a904856f0eb012571a4ca7a097f7377f0200985457578b1e39874f60a57e5537"
+hash = "8be7802ddaacdd1928168036119549f65e9c14666fcb654094cc78ed4f5b9f55"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
@@ -105,8 +109,12 @@ file = "config/mowziesmobs-common.toml"
 hash = "c5764d5fdc4c90e4022200dd93dd18e917e6799f794eed43c6d7e9e4838faacd"
 
 [[files]]
+file = "config/obscuria/aquamirae-early.json"
+hash = "dcad37b6e686a882523f99b8a0f83443597d2e791d1e7818714d045be01f211d"
+
+[[files]]
 file = "config/puffish_skills/categories/kaplan/category.json"
-hash = "f64e067c8d62b097be41225e6a6ae98f92250381ab9e8b30befa87f178708720"
+hash = "6275c4272bb01c2f304b6a05303dc0583d2c4b1c03f829c37b48a23f0bc7dca1"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan/connections.json"
@@ -118,7 +126,7 @@ hash = "66b8264ab5ef1cc99c5bba83f9c6e8b56eae319470e2d4fc573f480741be21e9"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan/skills.json"
@@ -126,7 +134,7 @@ hash = "4f1e26d270ceb4ee35d15b32bfb7e86d7584d5c99f7542ccb8a6b726e05e049e"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_inkwizytor/category.json"
-hash = "9e015e4e257990c083136a7b8875b3c57745ef4304276b9a0b9b0f43fba9c266"
+hash = "b05c823dae93bfda9d807fc36784b1e108cab303a0b05ab3d6d69a89e72b2419"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_inkwizytor/connections.json"
@@ -138,7 +146,7 @@ hash = "3f5e595356422fcaf9fb439db1aee1ca82de76e3fc862e98e71d13184ed37ef1"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_inkwizytor/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_inkwizytor/skills.json"
@@ -146,7 +154,7 @@ hash = "e4e40e6c229942fafc131ae6f795348547fa035b4c10d0f6ba56c53d8c2d6f47"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_mit/category.json"
-hash = "2d3e200aff7dc9bf4762f83f26b1c105ea56c827643545399b44d0fe526ef940"
+hash = "3a58017be46ea2b55f49ec02641ca23d1cbdb376806142ba49ae5d886e0c6994"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_mit/connections.json"
@@ -162,7 +170,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_uzdrowiciel/category.json"
-hash = "cddca411e098d865839b4c3c410881b8c27e33eede3a8527406eaee7b7623652"
+hash = "0fb2c1840a4e290ef204b9b6c042b2d66a3b11c24f93196b37bc078d9da420d0"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_uzdrowiciel/connections.json"
@@ -174,7 +182,7 @@ hash = "a8a8269d32d7a8786fe835acb9de8e792ee4e0b2acd95ec552eaef0ca535379a"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_uzdrowiciel/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/kaplan_uzdrowiciel/skills.json"
@@ -182,7 +190,7 @@ hash = "89d11a126c837b72f159548ea6e8f9e2c18a31a9a06123b174d7d648b7e8b360"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk/category.json"
-hash = "1ae4c71e04e0296128dd0df269c14966b48e3c69c19c08d1948a639e23f4b5a6"
+hash = "4646ad2f01bddda09619f8fd36ebbf4638f2c034c00674c98370f6db04a12d96"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk/connections.json"
@@ -194,7 +202,7 @@ hash = "65d41add780b6d96e72ef41d5c6e731fbd04f25451af6af09fc7c02dc4b50e61"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk/skills.json"
@@ -202,7 +210,7 @@ hash = "bc7cea5723a37d8e8fd3a4a6c7a0e4589e71eed62d1e5d237ff88cb62cad3854"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_mit/category.json"
-hash = "3a2d8fc811b74c2a0d72070e9e316b1ef963c58106766437857e3564544e1949"
+hash = "fb893c652b406838e165922ae62bf6ea8e236f47c22b73614447ecb39aed9215"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_mit/connections.json"
@@ -218,7 +226,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_traper/category.json"
-hash = "6f421ecb0b24a67cbd7553901beb265983ea5695a537b89baebd1bf7746ec50f"
+hash = "f0d76414a6723f2d7cb7f3217c16866aec3fd36fce351908ef9b8eb163adca0e"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_traper/connections.json"
@@ -230,7 +238,7 @@ hash = "24cf2066b502664c4bd5b73daddf7c6dbf77d544083f34d644ff348b45b95885"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_traper/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_traper/skills.json"
@@ -238,7 +246,7 @@ hash = "4ccb23ed8a58a7086e7fc5f54c5636913c3263bb7a41339bd9f1d8bce21edb0d"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_zabojca/category.json"
-hash = "021712ac37957b0c768484ba658fb859c10790acbcaeebcc050af960468d975c"
+hash = "329963a952a1de5e37d0934713f3d0b5bd7e364f7c93fc9c0b9151282d72d6d5"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_zabojca/connections.json"
@@ -250,7 +258,7 @@ hash = "5ee4f29556e6b4534a49c439219f2fb8dd6186c52fb34cb94df9be9f773dbb04"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_zabojca/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/lotrzyk_zabojca/skills.json"
@@ -258,7 +266,7 @@ hash = "99965672587aa034decd7ddd157bb55a0295c6c8f17517e9f93f2f313fcc8ff6"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik/category.json"
-hash = "a7afe0c297c56a15bf6b753ab870399fe33052296c2bb495ee59ea408b6a0217"
+hash = "f6207f5f9f4194df3eb612bbf5b1e94dd93892ecc4ae847c471051111c7acd7d"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik/connections.json"
@@ -270,7 +278,7 @@ hash = "e946141181609dd7a497da3cf92c15fd5cc92ce1d72b6acfe6de957847ff382c"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik/skills.json"
@@ -278,7 +286,7 @@ hash = "c87f947410881ed2c2e85ff2f5f8f33a34d6b15e32ae635dad776199df8bd067"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_bestie/category.json"
-hash = "265ccb6273279a19db9fc6cfc624244df0efc108af348bce96af2d6ab5978ead"
+hash = "f4866bbe0cae5c2289dd4fece86e2a1a0c165d6babbecda04abc0ac56b34e240"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_bestie/connections.json"
@@ -290,7 +298,7 @@ hash = "88c49ad602fbed6802f5cda54f684f0f8857140ef1d8a94de402bd06d8ed0597"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_bestie/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_bestie/skills.json"
@@ -298,7 +306,7 @@ hash = "518462018c209e9959c74e4fc06fd6396dd6879fbb847f91d6466cb594d221b8"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_mit/category.json"
-hash = "b95324530407cea5eca9ad5847f784724388de706d75e460de2b50caa73e3101"
+hash = "037f27be1f8cfefb7531d1eb821dbd131b2c804f5242a78f31f61b6e05f1b30d"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_mit/connections.json"
@@ -314,7 +322,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_snajper/category.json"
-hash = "fc686e0c4c6f6fefe49181b516bd1e77ded9c40dda70784d9302cf658aeeb9c7"
+hash = "dd2c89e9cf399e2b855d29922c0793d9026b1eb094bd4d4f6487d12180687164"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_snajper/connections.json"
@@ -326,7 +334,7 @@ hash = "44e579ee63eb2e954666494480fbccc69a0fc7ec7c54bb88634df61d9835a905"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_snajper/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/lucznik_snajper/skills.json"
@@ -334,7 +342,7 @@ hash = "fb2b6ef37e934568126b41f9d23501951aff710308d01215fce0a0149b4a3952"
 
 [[files]]
 file = "config/puffish_skills/categories/mag/category.json"
-hash = "fcd52fa7938ea1a6dab58541c68a0a59485676f7af503674347aa393b12253cd"
+hash = "8b4355a3487c18730faa28e030a3eb4eb575af70b1a912d9b15ac7853d5e520e"
 
 [[files]]
 file = "config/puffish_skills/categories/mag/connections.json"
@@ -346,7 +354,7 @@ hash = "c2c508b883386f70de97002d773cde20b7362914953aa28c392e41328f899966"
 
 [[files]]
 file = "config/puffish_skills/categories/mag/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/mag/skills.json"
@@ -354,7 +362,7 @@ hash = "18e222a39313440978606f51b417912f57b37ae0f62c6bc53c2b739f7ea35f4f"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_arkana/category.json"
-hash = "e089aa14b199ecb74bbf7bef7155eca7477200adbab08c1fb89b7077bb2e2dd2"
+hash = "73bd3968d521a7c3d4a81b755a20b25ad149427b65f525b17ef5bc5c1ecfa6af"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_arkana/connections.json"
@@ -366,7 +374,7 @@ hash = "54ae5b1d4e163eba03550459d535febccf2aaf4d2a4af3439e60b0f6dc6a150b"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_arkana/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_arkana/skills.json"
@@ -374,7 +382,7 @@ hash = "fc0f353f4829e9aa1df0ea13a9c260ef5dfd277207b514cdde74759d5afbd4e7"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mit/category.json"
-hash = "4e1984f5163a42370d697f9730f3a985121e90b7917f404e6c0af11552500a76"
+hash = "d6d42f3bacaffd0ad48d6be96940c071f494f25223a599698cf8d4dd37d7ead5"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mit/connections.json"
@@ -390,7 +398,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mroz/category.json"
-hash = "8f77935c9515114b87346ab6753f473f728e9c2eb6eb0b88f8beb09009f2887a"
+hash = "661698559c34d70028bdb56ad9458066aba5c3c07d9f4a0593f4896b3e07c47d"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mroz/connections.json"
@@ -402,7 +410,7 @@ hash = "2a9a0630f2a291f87fe588b0ce174082c006e6814b8d0be407b5565c3c927c1f"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mroz/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_mroz/skills.json"
@@ -410,7 +418,7 @@ hash = "395a4d207199cdfe2ca025d5acb5cb66df8f6d24951b3ad2260ac31d914c28af"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_ogien/category.json"
-hash = "a4d126432830a1acfbb9cab40bc8a320f7d3bda4fc1f431ea407884131601135"
+hash = "409a5070aed3eaeb53f0bbe85fd29d3af61111ef023c9776f81265cf99a98225"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_ogien/connections.json"
@@ -422,7 +430,7 @@ hash = "f7a44fcc55ba9db5e7a1ad470ded4a374518af36d691513a9a8dfb3feed48658"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_ogien/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/mag_ogien/skills.json"
@@ -430,7 +438,7 @@ hash = "f278964bfaabab4753237a173eac1768048d35e3b56d04c22553958250828928"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn/category.json"
-hash = "88bdcbfba6e49769443aee76147f29f1387bbb006cf223d39212feb42834e8b4"
+hash = "a1568216503975dab5a741577274a37c411f00f2c4b4e38810e5ff703d71720e"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn/connections.json"
@@ -442,7 +450,7 @@ hash = "ccffd76fdc268b8c211b99648e8c0d05cd719dba196964a76d40ee4f1ac4b4c0"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn/skills.json"
@@ -450,7 +458,7 @@ hash = "57a0d7903fb6aa1c23325dc1bc3767b6fb4c17a187665779e55e750882596949"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_mit/category.json"
-hash = "d092a77f29e4f38695b3cd8186131a4eceb269914847d88143f5c1adda102dc7"
+hash = "9a0061b2e9ef78e9b69df05cc023ffe2dbd27c39709506c919a0bc3b17221f75"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_mit/connections.json"
@@ -466,7 +474,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_msciciel/category.json"
-hash = "49093a2819419b603497ea5dfcf95660f18f3d84e9a94708603a98175cd066c6"
+hash = "219ae203820111eb0dbf00950f5fc22e5529dff13eb9b48a6472040ca6c2e01e"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_msciciel/connections.json"
@@ -478,7 +486,7 @@ hash = "afcb07ccb4f942bfc0cf06704a07b1b023e26007a57f0e68b45cf2e06f33f402"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_msciciel/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_msciciel/skills.json"
@@ -486,7 +494,7 @@ hash = "f5204201c6328b0151022e6139424f87a9b64c61f9c713b148515d9a37b53be2"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_obronca/category.json"
-hash = "e3353f606e5c96a144a6ab9f69e68554ede8696309d962943ffaef8b21774507"
+hash = "a0a0244006bc0df217691fd248c060089925a504829badb28f9436a2d78c223d"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_obronca/connections.json"
@@ -498,7 +506,7 @@ hash = "edb5c72b363af229c6d66ad2214dd8909de8aa836a9a1ea77b43ba2ce4a087b9"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_obronca/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/paladyn_obronca/skills.json"
@@ -506,7 +514,7 @@ hash = "e0b19cff5a809cca16ac118255a276c03cc89398edcb7b6a1a3b22903b8b03af"
 
 [[files]]
 file = "config/puffish_skills/categories/podroznik/category.json"
-hash = "12736a4df9b9824addcd961e4738a88582a1315102c93f1e39a0e28dcb404bbe"
+hash = "ff7ceba6441b67ee184d04f7f38bf8cb1b5856c68e35c6e05b0bbf25e6d30803"
 
 [[files]]
 file = "config/puffish_skills/categories/podroznik/connections.json"
@@ -518,7 +526,7 @@ hash = "402d494de3cde28e70d8118827ee69e42e0c1fd0669c5173a9040627bf6a4771"
 
 [[files]]
 file = "config/puffish_skills/categories/podroznik/experience.json"
-hash = "a7ff59838f600ba5cf413e7ace4a7cc6649fd589f0f48bfe6b7f86ed8127c050"
+hash = "d210664fee819d906b38338aee1ec3bb46dbf078fdc50300289110a9203a6d58"
 
 [[files]]
 file = "config/puffish_skills/categories/podroznik/skills.json"
@@ -526,7 +534,7 @@ hash = "17702a6aedce5e9347727b08d2362ec79d2cae973f4309a261ba75b732793249"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin/category.json"
-hash = "e8d1549d2339d7ea6ac1c48e58142a2a151f955d11b761882f25695b26b67a1d"
+hash = "4373bdf3cb15371031eb0b574a279e993ef0a16572e9d3af9e5bd1f267fe7526"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin/connections.json"
@@ -538,7 +546,7 @@ hash = "9e946f724a0985e24aa531dd53e27c7639229f3e70e68f3d6760b98563bce623"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin/skills.json"
@@ -546,7 +554,7 @@ hash = "ea156c33da214b16e1bde4c435c789faca254ef2cda9e7fbf1fcd4468b9614d2"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/category.json"
-hash = "f5b7807ad6b8a46d07262fec22fa319c064a032d44dda35a329a87fe74ebeffb"
+hash = "ca9176af0973a9f72e51f6b9194515e861d93fdd15ee1c8b95ea06ff907bc94b"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/connections.json"
@@ -558,7 +566,7 @@ hash = "51ae6c29bdeabac43f90e03dd1999aaa1a8d89159c8d23ffb29959a6df2d376f"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_gryf/skills.json"
@@ -566,7 +574,7 @@ hash = "98b87bfedc36b7cac95a366b8ba1541a794f41b34113cfc2b83418ab2b03f187"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_kot/category.json"
-hash = "f28fff18e1f0346c842614a5bf55b9aad7408a39290f0306f0c23da5209ba18b"
+hash = "3dc06e214f7369d185ff74ccbbdc05881fa0ee230fdb30010383ab33cdb46846"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_kot/connections.json"
@@ -578,7 +586,7 @@ hash = "b58d905c8028e1ce2bea6c549aed46f380b8194da0efa5716ce684beade8d93b"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_kot/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_kot/skills.json"
@@ -586,7 +594,7 @@ hash = "279f0f11bc7df0ebd00f71031a6fa4500e6d7f19c56f352a9eb94e09fc6a68bc"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_mit/category.json"
-hash = "b5ee58cbb26c83596b1c702ad1b288f4b3413835cb7d35ece00e969b871d1f4d"
+hash = "a7fefa10bbd78b5bc75bd1f974dce2001792aefd056919e8a48bdc7170662c67"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_mit/connections.json"
@@ -602,7 +610,7 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/category.json"
-hash = "66e6ca6d40cf057bf80de088b49044d32868863a731a8f54c8a73b18148e8340"
+hash = "ccb8705859e6d0efc5c0bb0361b01a772d7b73c50f16bf6f862b51abd2e0ce20"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/connections.json"
@@ -614,7 +622,7 @@ hash = "75feeae0312c6ff0953e5d47aff6bd009b765a9a27602b46f12e347c804dfa7c"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/skills.json"
@@ -622,7 +630,7 @@ hash = "9866b293679af0613810932b26173badc904434dc7c9316e0fa1c077038ad93c"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_wilk/category.json"
-hash = "70b01c891275da885dfdaacb9ff608c8af1635950fbc1cbf2d9e77342fd9d198"
+hash = "dda600429b9b9274b944e158687e66d01d4f74fd40b516387f2609da56031142"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_wilk/connections.json"
@@ -634,7 +642,7 @@ hash = "e9f74c35570b0aa86541fe84bb736b792f19e7b7566053a4feafd20add5c01b5"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_wilk/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wiedzmin_wilk/skills.json"
@@ -642,7 +650,7 @@ hash = "efb09ea9a749b066f3441aea5f14a0e6b163128039983e8b5e18b5c875507b1c"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik/category.json"
-hash = "468235beba579a8965be3c9565825a6aa082a9c017e272d8eba32786c5d02db0"
+hash = "7fbbc2c2fef6330728bdd7a95c08e26d59d1939395f198d238310bc9d0b48841"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik/connections.json"
@@ -654,7 +662,7 @@ hash = "e349598bb386f7ce6eff946267596ce12e9e7c948858ea2693294ee4d56a311d"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik/experience.json"
-hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+hash = "c9d0efb4fc8dbf4a3924086421cd3c1ce6d8b53a85ca4a8435d310de3b2dd59a"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik/skills.json"
@@ -662,7 +670,7 @@ hash = "e0a293e21d2db2b65203c52e633f874263ec285c83ea58e5656785e762b501bb"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_berserker/category.json"
-hash = "80d6b63f273778e1ed328b5f3b5392a90d8e66543d76712b8a5e18be9217059b"
+hash = "076ef2a3c6db8b077cd0c55c6253e86763eb30147d4bb43c232186ad34917e82"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_berserker/connections.json"
@@ -674,7 +682,7 @@ hash = "aa7c7e88d1fc3219aaeab351a159ff4f28f340f68062eb5844acba26ac8b32df"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_berserker/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_berserker/skills.json"
@@ -682,7 +690,7 @@ hash = "52d5fd48f49318776428eef09e45befe2927c1e708ed479df203afe5b779b8f4"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_gladiator/category.json"
-hash = "f98ccef36b4f5558698a3d1ccfe4242659ab222a1cf2046420c07ba0df68d8e7"
+hash = "63f764f9ef649802804cd8f39c2461c1bb379d66de0df7c75c0f6e6dd0766a8c"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_gladiator/connections.json"
@@ -694,7 +702,7 @@ hash = "33b6591171a32bd7e20608dfae9aba2f664fb38cff95ac4b36632a0698964409"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_gladiator/experience.json"
-hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+hash = "3b177b6db9d848e65e725fa75df69b73ef3c050ca0c433bc40eeb66f1ca3ca09"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_gladiator/skills.json"
@@ -702,7 +710,7 @@ hash = "2c8a4c33293b71c28697b107ef0b410d5d42dddfef04dc856c3b92dd6548a310"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_mit/category.json"
-hash = "eb470155236a596d7e1e692616aa1fd05e1ce06a7b2a9115b6f82ef4a786ccd7"
+hash = "d4c1769fc8a7ac9beb0710d4b0500da7879de682123a33d18fb440f07b9ed6a2"
 
 [[files]]
 file = "config/puffish_skills/categories/wojownik_mit/connections.json"
@@ -719,6 +727,334 @@ hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
 [[files]]
 file = "config/puffish_skills/config.json"
 hash = "09036fbc52f21e9eaa947d220d59b6eb5e6d6b5abcc4b082f262f74e32a1d335"
+
+[[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "80d474e93b0e35cd4ac1d8427839f0b59ae5b19bb48d5a475e504fb9e06da090"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/gui.json"
+hash = "e1a94fb0c3ba1d4bfb2b977e611a15fa4a8aac7dc9c0f31b78908d6f98116387"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l105.json"
+hash = "984b503adce77645c2ec229f11ae22bc49af611f94271353fa3fc5975f8d360c"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l107.json"
+hash = "39ad26ce672e8e4301da4a1a4fe39511139dbec21f9a975ab5ff7ba7b90d6b0f"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l108.json"
+hash = "625d8856f332904d6a1d6a515125c09043205c5102e59bd670bff1509cc4dca5"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l112.json"
+hash = "a9d999afc8e528a719975b8c0cec20510ce7130fa9f01a1dd6314d86a7a67ee9"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l116.json"
+hash = "b86f5d00386960f5d5a404d9d73d93f63d7b9e4076f2dfeaae51ee2a5c91e516"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l117.json"
+hash = "bcf00986521caa37c12606fa03f513d03fb994335df206b86c3fc816b0412888"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l118.json"
+hash = "82363109291afca2d3ab0a5304ffacbffa9b9c9d2654975ab6b117201cb98790"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l20.json"
+hash = "6fa532b59369638c256de41512fbb4f4bfc0001ac4559a2ea81120746deb4618"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l21.json"
+hash = "c551738e683eec254efb6f694b35045c74c8b9ab39a91b801b2702580a1a977e"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l30.json"
+hash = "88fb82ac17719ae62ae99eba8ccd3ad2951b7321319e32bb647727a224c95676"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l32.json"
+hash = "b0e8bd849f524c4c7e70b56378d1befe1505d1a443b4a9c0933d7db70792ca23"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l40.json"
+hash = "25495b15515d3a3d7d1b7ab5e8b3934d2cd4e2e2f8392d8c6e10e1085a2f497f"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l43.json"
+hash = "ddf34a4bee7071839664a3b5495a3593d2fc368067c35f960042bc9cdf7edd00"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l50.json"
+hash = "0f4db0dd4645e876658219a10b497ed1cb1672783655b112131654a4a64a11c1"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l54.json"
+hash = "4a335344d74ca35be4ba03b415f97f8733845f5277b72ea3e84b9cad844fb4a7"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l60.json"
+hash = "58d4cb8f3ce78a3a222c29447b01452296f306e9d24ec31c9c9fdaeeb0e10107"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l65.json"
+hash = "effe26d26b42118346924b9c35c0ae43d10631641fcbb8af0e1263222bbc482e"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l7.json"
+hash = "1cc1c4b87d10c3bbcb77700337de07ca64665ea5e35bea5f79a17409414db728"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l70.json"
+hash = "3664fbb82090639a38c42f974fb20518ed4df5936c5864a3a19f9dcb288248b4"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l76.json"
+hash = "42d747f712fca4074a5b946ee3c20eddefa5a6f9310f5ea71ecbb0eacf42c417"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l84.json"
+hash = "1f9535e840d3b4f370503a19e0f839d4d7bffd174f062b888c380ab00f11446b"
+
+[[files]]
+file = "kubejs/assets/kubejs/font/l95.json"
+hash = "8d1036e5d4e49f9b99a57ca21fa05c6d67462789294d67fa3ab8d3bbfe4e2258"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_kaplan.png"
+hash = "93afa219ba7de8439b8f423df9f5dded574b35d33085c1ca04d953d9debf934c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_kaplan_inkwizytor.png"
+hash = "cf1b3dea2f3cad0be0158ea7f6e914173318b603f91121aa0686749eb3265a9d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_kaplan_uzdrowiciel.png"
+hash = "4e6a903977cf9191db1505fa28a34d8d0b6f129492ef5611d0030a9be60edcc7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lotrzyk.png"
+hash = "cbc100e927aa0610d823d11405c4abd4fddb7142e47a52ccbecac23b9302a9ce"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lotrzyk_traper.png"
+hash = "2b26b52fea97b2dd52636c90592d5a6c255e687f05048156a0c2781cd8cbda3a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lotrzyk_zabojca.png"
+hash = "d9c57ea90247b6147b7699c0e5dbe7d939e8fdd65166ac74c48d4539667eaf81"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lucznik.png"
+hash = "913abaf702b7fd6b4c9d49e167e5447613daca393d1878f9f7cd2f21fc8921f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lucznik_bestie.png"
+hash = "842069706d9520b3100876fb3da2270cd1292d897a928d62c298e935a8418e86"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_lucznik_snajper.png"
+hash = "fba7c7bbc7e54e25930ddb5f4b82829e91384d58d0f5be189cf46aeb534dbe66"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_mag.png"
+hash = "3b98021e0a2104a7cb903150dfc6dd162b24c04db4f6fcb0b98e1f096677d426"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_mag_arkana.png"
+hash = "0dfbb302eb883435deb25ca8844081faaed53050796ee8a085a0982b393d528f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_mag_mroz.png"
+hash = "20a82075902a9fc820d562c5808bd0162f8a0b4fc94cb81ab38d4fbece1a1c1b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_mag_ogien.png"
+hash = "79b88885873115b2b957c0245a0a7a8dc6fa5c743767adcde63001be961d2fac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_paladyn.png"
+hash = "2e4093cce33e5cd21bf235bf5a0729c4753ff8c9da5f40f50237d260ea7fd062"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_paladyn_msciciel.png"
+hash = "488c5ca9af464426081d1d63c4b17b1bf2babb1878f3403791b49cefa5b04a96"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_paladyn_obronca.png"
+hash = "cd6aeee951e17cad65319ff17a12add087aabae4b38b95f7025bd663782392a0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wiedzmin.png"
+hash = "a00953132e704a70f1e76658cbf1c7ad1bbdee5d5cf6d30e3f019b9a15763098"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wiedzmin_gryf.png"
+hash = "7c33962021376e86eb24974afc046144d6ace0d0726eba211ab5c63310cb5397"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wiedzmin_kot.png"
+hash = "853289e220f00c476c81d92543143ae40bd50bf5109185d8c4dd23ad070aca88"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wiedzmin_niedzwiedz.png"
+hash = "38aa1e38b46de588f2836bd5dc53029ca0c9b8cad750e6d76763c3abf15ccd15"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wiedzmin_wilk.png"
+hash = "9d384de258d87c200e1188c7a4254ae5916b1ce57b8319fb1d1ca5063c9e4363"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wojownik.png"
+hash = "5e69a44cdb10337048d56e8db13ff632211a1c8e8a33369857cb33e1dcd6fa9d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wojownik_berserker.png"
+hash = "58a3f7f8c7bf254dda266624d39ae282b02303a51e297bc0ac03d61b0671c618"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/ch_wojownik_gladiator.png"
+hash = "587ef6ba58e97ff0670fff55b8a4729c87f13d0bfc953f0da935d28f47a2a320"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_kaplan.png"
+hash = "8ff9a96792a6fef0f35634bb638264d4abd97bb62471e808358203f54d6acab1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_kaplan_inkwizytor.png"
+hash = "95dd1900361a1e2a12ab240b2837c7d618b8009a85b9a9a48682e74ef59c20ec"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_kaplan_uzdrowiciel.png"
+hash = "e608932800da1377ba70bb28ceb1f0d8170bee12347fb093f0d74d4bcf8d5aac"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lotrzyk.png"
+hash = "d268a92a7475e10e6818451ac78f0f4f0b5b22c4c7d919dc204eedc5a19d610f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lotrzyk_traper.png"
+hash = "a68198805f2ee6fea77fd0846eb0b9f8145e9b908475c9fa5466280b98c544c0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lotrzyk_zabojca.png"
+hash = "c5ca88e5ef5837e63530190f5e7a5bc982cf6231e38bfc1041e395f92e60222a"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lucznik.png"
+hash = "88d8f7b171a9e92f3293b9bf9e95833dca5517aeae565e2629d2e0704e14b94d"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lucznik_bestie.png"
+hash = "3899191944e0c4772d62c599e16c8428a1e03bde0f1810ae83a7b188c9aac99f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_lucznik_snajper.png"
+hash = "c6d203f695bdc68981cddf34c9a708345ab4cab4fcd4b5c5f131daccff84bcd8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_mag.png"
+hash = "bfd5a0458c9d8ffc546309dec2f4ae4aa141c43bb4fd38f9e5ef1cc38a74625f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_mag_arkana.png"
+hash = "f523a609e6d42dd89b1caed28aca3da486da4351d3c3c4c8736cbb090160d7ba"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_mag_mroz.png"
+hash = "5b5b5b7fb7f2ce427a53abbdef5d14fb6558ba47670d87ab7592abccea5a5dbf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_mag_ogien.png"
+hash = "038590a53478a0c7ae17ed3676251fb950a154f1fbc83a8cc146ebd30eab7b47"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_paladyn.png"
+hash = "95996717f6de26889f1a013dd3a7d8dfb1bfa3b2ced180a5a28870a6d604a5c5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_paladyn_msciciel.png"
+hash = "1aaefc4495d604321d5678477a2f0d60152139377636ecbb316b2001d05c9994"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_paladyn_obronca.png"
+hash = "1cd80530697edb17f4e4876046373c0a5363db6f48fe38fc1e5b9b83610b0611"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wiedzmin.png"
+hash = "6ab4d8f9d0af072540030568054ebdb07313ff1b23deea852761bf91a125976c"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wiedzmin_gryf.png"
+hash = "0d2fa33ef6a8184ec3763b76c316106fc71e080551a5c24258604b9f44730ade"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wiedzmin_kot.png"
+hash = "605162d78c2d095867d4d40a9cca4f864f670b043cd8703faba00731773c6cd7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wiedzmin_niedzwiedz.png"
+hash = "49fe00c15dbb6e66a621ba16d169136dff636255def0a3180871c23e42e98273"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wiedzmin_wilk.png"
+hash = "808a15e5e2802ca173f028d392be1eef08a2ece0b4891e34a355a9f7630361fd"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wojownik.png"
+hash = "2131adfe0a5f1f497411bf41fbbc8efd1dd952d503b4f3e64e4b245ace2073f9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wojownik_berserker.png"
+hash = "922551ccf8e5fe7742d9162938923af54e88737297ffb16759b8fb0602bc818f"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/duza_wojownik_gladiator.png"
+hash = "fc76825d62f3a5d0772afa8687dad89268a602033465ae5c9e963d67a983aac7"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/nie.png"
+hash = "fdaf217ec9bea88187a9d0b820a708dc473d93752fb729a8e5a02e1bc2e91824"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/panel.png"
+hash = "52bffb776e5285313737ddab5721548973945d165397823814e635a022a1f156"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tak.png"
+hash = "0dabc143e11348e87f5b46f8eea7cb1d9d3e8691f2cde2e21588ae3ca6f078b1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_fiolet.png"
+hash = "1d85b3839657f4190a1a81852cbe55b8feeacf72c4a1d019342a98542f1db810"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_las.png"
+hash = "911038017951f2747ac8bfb63fd738e563a76d50bb6504a5730db7243db13cc8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_morze.png"
+hash = "1b2ea79c887ef7b53d73ae691cd2b13ad4e5f9e5117d753a70924c32515f8f51"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_niebo.png"
+hash = "52b0e23962b122e3a160693d3f5ac5504dfadefbcf23b065d9d2fe005360eee3"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_pieklo.png"
+hash = "75985e57d61b38db15d1ac9a1d5fcfe59d37ad53c01e5970fc8717816c3d12d0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_pustka.png"
+hash = "08ce6e0ec7c3bf4915f417bffda5864086cd197e7fa50be0aad63e15cf52dfaf"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/gui/tlo_zloto.png"
+hash = "2e2f771f47275c20e28c73047651e6ffb51b31dd20b82f14ed2fb442b02cbd09"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/esencja_mityczna.png"
@@ -757,8 +1093,372 @@ file = "kubejs/assets/kubejs/textures/item/pieczec_zwiastun.png"
 hash = "52dd1999ccac76f051f6de2b69fe25a54f4145a7eabedb0d92c1fc489badf437"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/item/ui_pusty.png"
+hash = "7074f74f39a8ad752db14a876089e9867d92b2425c37a6d44a74660f900a877d"
+
+[[files]]
+file = "kubejs/assets/minecraft/texts/splashes.txt"
+hash = "1d41c93e60fbf50554e7d457399e3589174be2d7f4fe09ffcb26199c47043587"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/advancements/window.png"
+hash = "a4faf807217d569a8a4f736b48f9386c697574a882b2e74e2b7db86dffd11003"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/footer_separator.png"
+hash = "f512bcbe555081db307d21051f78e42441b76ad40c291bccb2c371a113762c07"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/header_separator.png"
+hash = "545a3080f117ca84c74f56da41c2a874e88afb8fd81e4022f592ee1601eab02c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_footer_separator.png"
+hash = "f512bcbe555081db307d21051f78e42441b76ad40c291bccb2c371a113762c07"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_header_separator.png"
+hash = "545a3080f117ca84c74f56da41c2a874e88afb8fd81e4022f592ee1601eab02c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_menu_background.png"
+hash = "a89f4ee9b482804ce960e592b34e75cb01554a02fe413a9c51373c7e636427f0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_menu_list_background.png"
+hash = "6e295be873c8c442af29ff8bee30b04d7df954b75996a6edd19d34481bbfb7c7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/menu_background.png"
+hash = "3ae7e384f8d84c835f5085066889e7a2ca574c8a31c7c497f0dcb58fd8ab103d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/menu_list_background.png"
+hash = "6e295be873c8c442af29ff8bee30b04d7df954b75996a6edd19d34481bbfb7c7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/challenge_frame_obtained.png"
+hash = "179b411e9ea289ef51e1a4e2a07e6e1b8bed245940bd0afe5811e62c3e721097"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/challenge_frame_unobtained.png"
+hash = "9d0e286f16f0e13b60330ed93266f3d6ff353aacba4c398916b82e5e31fcaa89"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/goal_frame_obtained.png"
+hash = "4061df2a74d1fbd3f136ba0d18a74c54910da617f121cfc5aa9429e551ca7a9e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/goal_frame_unobtained.png"
+hash = "1f7d4005e1da4f3bd3a49f7d4435f5c2414c14b8be7646a70fa7588f3c6b71c5"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_left.png"
+hash = "ea4f88816de002bf4d659279e82b62f3e0f6f7d7fb2797be005d63be98b60f71"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_left_selected.png"
+hash = "a8b8b5fa4f979dc642b5829c8afc5951b872284ae5fd5aca7218232da6893453"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_middle.png"
+hash = "ea4f88816de002bf4d659279e82b62f3e0f6f7d7fb2797be005d63be98b60f71"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_middle_selected.png"
+hash = "a8b8b5fa4f979dc642b5829c8afc5951b872284ae5fd5aca7218232da6893453"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_right.png"
+hash = "ea4f88816de002bf4d659279e82b62f3e0f6f7d7fb2797be005d63be98b60f71"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_above_right_selected.png"
+hash = "a8b8b5fa4f979dc642b5829c8afc5951b872284ae5fd5aca7218232da6893453"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_left.png"
+hash = "74524b0a3770e363656441c4a4f1b18d88e6ec0497ab338d3407c91b7388e228"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_left_selected.png"
+hash = "f459a9bc86cab777c8a190ba6ac6ae13f7ba612ca0c455129b98a6dcc39159e7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_middle.png"
+hash = "74524b0a3770e363656441c4a4f1b18d88e6ec0497ab338d3407c91b7388e228"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_middle_selected.png"
+hash = "f459a9bc86cab777c8a190ba6ac6ae13f7ba612ca0c455129b98a6dcc39159e7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_right.png"
+hash = "74524b0a3770e363656441c4a4f1b18d88e6ec0497ab338d3407c91b7388e228"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/tab_below_right_selected.png"
+hash = "f459a9bc86cab777c8a190ba6ac6ae13f7ba612ca0c455129b98a6dcc39159e7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/task_frame_obtained.png"
+hash = "5a083772920ab0d833dfc9b407ed929e6b23b58e2c96e3430b841f323056cd39"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/advancements/task_frame_unobtained.png"
+hash = "195f0e7f5984e6058d0f6a82f0066f55410eec04da0a8725039793208d492014"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar.png"
+hash = "01aa86d798dc656bd8d5f2a10b0cc28b0474ddb292b64617979efcbc65c72325"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png"
+hash = "4e119fa635e7dc19aa0ec818811be6db8f9618df04dec88fc5a76a138e6ae1f8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png"
+hash = "7d63beb4e67a1551c53a71c0b05264c8ba4d6482ac431855eae3e74f684657ac"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png"
+hash = "7ac0cdd1c40cd22f61fd93972c1cff12b12d2b41205f29687f1e6a89b9aa7006"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/toast/advancement.png"
+hash = "1b6de60fb909e961580745891f214d81aee6b407ba50147309e29a9f11634dd6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/toast/system.png"
+hash = "1b6de60fb909e961580745891f214d81aee6b407ba50147309e29a9f11634dd6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/toast/system.png.mcmeta"
+hash = "8dc72d98e2742fcb21b0c13e537e11bfcf1d6a9ea8ccaaa1b14863b380ee256d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png"
+hash = "5112c2ff52d6540d0069eacc1785e72164d3a202c7a1ef1eb806f7a15d6bd681"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png"
+hash = "15380574ea4dd164f4b6cd943a93a2035668946b3bff8a71eea23b94819bab24"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png"
+hash = "a7c68a01207dc2cade55a3f74a104000c5241ea07acdbb05f26712d42a4cff1b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox.png"
+hash = "6f339eb540f27077e2415c0f3a99d1915862e58b153143d54b14d671310f3b0a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png"
+hash = "d7e77b150c247dcc785226de7cb05aed88171814a8e8f224327cb661b6760a9b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png"
+hash = "640ef7fe79c3f07615516919d5146375e7fff330982753108f3b81e39d98c01b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png"
+hash = "8bb5156d15f085c383cc3efd9b735dc8e59b7f252d15f623ac133187b3ce0f1d"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png"
+hash = "9c682595b5f46a3d352f8a88286e7cb6dec26abee3f476962a20fbc5e6b39583"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta"
+hash = "a7a4213011b3f07a7bb8f5e81fec3dfe73fed925eff8b609ba8bbc193fa078a9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png"
+hash = "744e710ca2e3870c4147ed2502769f38a0f0b1e4022af6f42cfdfb02eb8c5530"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta"
+hash = "a7a4213011b3f07a7bb8f5e81fec3dfe73fed925eff8b609ba8bbc193fa078a9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png"
+hash = "9636c96f8002bf8f3cfa9f91dc22d1fa7c3289c14c13f6e7a9cdacaa78b95804"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png"
+hash = "a9adb2d0a2c08efe1b1b969b3ac480c7bc16e61a912c80f664ea83bd8cb3d477"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta"
+hash = "b8af61bd9c541771dd12381ae876e334792b8bb9ab93c44c67c532cdbeb3a1b6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png"
+hash = "164612141e18caea2bffe5d5ff066fc02d8809747d216f0083a126501ef9b932"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta"
+hash = "b8af61bd9c541771dd12381ae876e334792b8bb9ab93c44c67c532cdbeb3a1b6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png"
+hash = "115e1600dedce8e37f74e0dd835db439aa8395142d1c535bb0f7dbe889cfabbd"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png"
+hash = "40e59040ceba331dc74a22477cb4fded9710aa4ec53b07cd4c05e22d62c67868"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png.mcmeta"
+hash = "27637ad847b94442c880b08519f0f62fc3ad3f4355d963a458d3f03b94f0f255"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png"
+hash = "e4425fbd5d3d4a65bb372c8532373ab15cdcdc735342a74954e3cbb04c165838"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png.mcmeta"
+hash = "27637ad847b94442c880b08519f0f62fc3ad3f4355d963a458d3f03b94f0f255"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png"
+hash = "fac6aba3f36a27d2756d832e7da4c6b3803b897869e803639ace40ea3041b5aa"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png.mcmeta"
+hash = "27637ad847b94442c880b08519f0f62fc3ad3f4355d963a458d3f03b94f0f255"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png"
+hash = "f65df095ff09236465da119096afc7b0cb7998f62e7234725c318c58a1903056"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png.mcmeta"
+hash = "27637ad847b94442c880b08519f0f62fc3ad3f4355d963a458d3f03b94f0f255"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png"
+hash = "fb456ffc980e5cc919b74f2eaefcd597154bbb91175aa2c94c3aaeb39ee5af49"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png"
+hash = "8f49b321459ab2de51286f548f192861581910d08fe2182d0509e17978739744"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta"
+hash = "305cc395cd8eece44f7fe114558df0f94ee0038c39bf42dd72e629ef386fb93a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/tab_header_background.png"
+hash = "9b099637116911896603f5eeefad0cd239cf5fd1620fa6a09841cfb11662ff9f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "4e18e2a8604ad4c41daa461a868a7aa8bd0ca4641bfafdc038252be03b3d7aa8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_0.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "0e018e11b1722ef48cfacb4423b68f6cf519931d5929d9727a8bfab27881ca4a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_1.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "d610c8c5838ec9aed5478d6ee2a85050b58e7c8bfa8f8ea1afbfa790e8d30b5c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_2.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "84051ef71b0f59546b4d95b7fbb01aa4bcf3e756f897e4c3df900c1944640f8c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_3.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "8f521d20850a3697a7128c27591aee8fbe77e1ba179b4a9a0afa3547f0bd7e61"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_4.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "632ef3b50ca121884baa4d342c89f463fdec3964953eb27e5d5c36d8b7652e94"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_5.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/background/panorama_overlay.png"
+hash = "bd3cacacd8d481b35e33f2b58184a2a2c09c0ca0c498487fefd616ab56d57192"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/edition.png"
+hash = "cdab784c54488f3e91b243528325ac8a9d8f50d6c4611e5c36f8c1c07209f8c2"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/edition.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png"
+hash = "b9b59c456277d3a8ec9ce36d97142af3210bd145efa9654db8ca506988cfc837"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minceraft.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png"
+hash = "b9b59c456277d3a8ec9ce36d97142af3210bd145efa9654db8ca506988cfc837"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/title/minecraft.png.mcmeta"
+hash = "509d96297633e3472c242c3d3b9b3892cf5fd4e75630e7f5773d13d390430693"
+
+[[files]]
 file = "kubejs/assets/witcher_rpg/lang/pl_pl.json"
 hash = "49a79799ed8b61b51b8029061b264833b5fe7b0aacc62b99098b6812ba1ecb8d"
+
+[[files]]
+file = "kubejs/client_scripts/ukryj.js"
+hash = "c7fa653a1185bedb412604b0641c6a14fc13dd8aef7258e51f6a1969761278fc"
 
 [[files]]
 file = "kubejs/data/dungeon_difficulty/tags/worldgen/structure/level_1.json"
@@ -794,19 +1494,31 @@ hash = "c2dc5a2306672668ea64be12d6ceaee262599b8b03264c9ed811e45b975ff132"
 
 [[files]]
 file = "kubejs/server_scripts/a_dane_bossow.js"
-hash = "5527b5ba295f8f1ec5488f4b6da88c52093ca98144ed82fc1c58efb2d7194ff6"
+hash = "9d6fd70167517f1cf3521c94ea4c314a3773cb47bd940e57b45353ba0759c27e"
+
+[[files]]
+file = "kubejs/server_scripts/a_dane_gui.js"
+hash = "39ef7de6777134e99b310c06d4d0619063dde2a81abbdfb5e95d69b9ba81f056"
 
 [[files]]
 file = "kubejs/server_scripts/bossowie.js"
-hash = "aea4a9d568dfed055b9a38034a7374b7ce7243da072d74343f107989624d827b"
+hash = "5d216630e22698f337cd963d8d7d003729c38bff2281750471953fecd527247d"
 
 [[files]]
 file = "kubejs/server_scripts/dom.js"
-hash = "1d70223c29909097f4c870a7301e6c91a8093a564907263a8764774394997b1a"
+hash = "f74a3b7d8fc3e6e176045df8cfda1b1bd86731ed992bc30ea8da809eb01468d0"
 
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
-hash = "fa4f56dd7d396c92b626ef21c330c681ea82643f224a8934075badd4e291f517"
+hash = "5671f51337c0973616bd312109eb19ba840ed990b63056f429bb23bdb5a6f748"
+
+[[files]]
+file = "kubejs/server_scripts/okna.js"
+hash = "d6125cfeacfa22ec8f275fb1da3299dba0d2ba1a2c4ff8a5a29d00d1706b97d7"
+
+[[files]]
+file = "kubejs/startup_scripts/ikony_gui.js"
+hash = "e882d18a529baffc476eefeb3d6861d033d0195d86f500d6520462c8e408b962"
 
 [[files]]
 file = "kubejs/startup_scripts/przedmioty.js"

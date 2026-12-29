@@ -13,3 +13,10 @@
 - Questy: `python3 narzedzia/questy.py` (15 rozdzialow). ID sprawdzane z narzedzia/dane/zrzut_*.json; po zmianie modow odswiez zrzuty. Postep wspolny dla druzyny FTB, nagrody osobiste. Bossowie zaliczani tagami `ubity_*`.
 - Dom: kubejs/server_scripts/dom.js, klucz na lozku, 12 kategorii po 3 pkt + 1 za rodzaj ozdoby, progi 15/32/50/70/90.
 - Easy NPC jest w paczce, ale jeszcze bez uzycia (kandydat na NPC kampanii albo do wyciecia).
+
+## 0.5.0: zasady postępu, okna, styl
+- Questy: każdy osobno (drużyny FTB zablokowane w `okna.js`). Duży boss zalicza i daje łup każdemu, kto trafił choć raz; mniejszy boss (`MALI` w `bossowie.py`) zalicza tylko dobijającemu, łup dostają wszyscy trafiający.
+- XP klas: zabójca 100%, reszta w 48 kratkach 60% (skrypt, nie `team_sharing`).
+- Okna klas: `gui.py` rysuje tło jako glify czcionki w tytule skrzyni; logika w `okna.js`. Tytuł przy nicku: zespół scoreboardu `rpg_*`, poziom = 1 + klasa + podklasa.
+- Styl: `styl.py` (fiolet + złoto) rysuje menu, przyciski, pasek, tła questów i drzewek. Menu Aquamirae i Cumulus wyłączone w configu.
+- W KubeJS licznik ticków to `tickCount`, nie `age`.

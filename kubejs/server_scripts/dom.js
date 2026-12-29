@@ -56,7 +56,7 @@ const premia = (p, lv) => {
 const czasWDomu = {}
 PlayerEvents.tick(e => {
   const p = e.player
-  if (p.age % 100 != 0 || p.level.isClientSide()) return
+  if (p.tickCount % 100 != 0 || p.level.isClientSide()) return
   const d = dane(p.server, p.uuid.toString()), lv = d.getInt('dom_lv'), u = p.uuid.toString()
   if (lv < 1) return
   const dx = p.x - d.getInt('dom_x'), dy = p.y - d.getInt('dom_y'), dz = p.z - d.getInt('dom_z')

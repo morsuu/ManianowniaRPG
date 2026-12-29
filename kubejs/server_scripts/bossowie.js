@@ -85,18 +85,50 @@ const lupMityczny = (p, id) => {
   if (Math.random() < 0.35) daj(p, losuj(zTagu('tier_4_accessories')), 0)
 }
 
-const smiercBossa = (b, wszyscy) => {
-  const dn = BOSSOWIE_DANE[String(b.type)]
-  if (!dn) return 0
+// kto trafil bossa (wlasnorecznie, czarem albo przyzwanym stworem)
+const gracz = x => { if (!x) return null; if (x.isPlayer()) return x; const w = x.getOwner ? x.getOwner() : null; return w && w.isPlayer && w.isPlayer() ? w : null }
+const zapiszTrafienie = (b, zrodlo) => { const g = gracz(zrodlo.actual) || gracz(zrodlo.immediate); if (g) b.persistentData.putBoolean('hit_' + g.uuid.toString(), true); return g }
+// Duch slonca obrywa odbitymi krysztalami, wiec trafienia nie da sie przypisac
+const BEZ_TRAFIEN = ['aether:sun_spirit']
+const smiercBossa = (b, wszyscy, zrodlo) => {
+  const typ = String(b.type), dn = BOSSOWIE_DANE[typ]
+  if (!dn || b.persistentData.getBoolean('nagrodzony')) return 0
   let mit = null
   Object.keys(MITY).forEach(k => { if (b.tags.contains('mit_' + k)) mit = k })
-  const gracze = wszyscy.filter(p => !p.isSpectator() && p.distanceToSqr(b) < ZASIEG * ZASIEG)
-  if (!gracze.length) return 0
+  const blisko = wszyscy.filter(p => !p.isSpectator() && p.distanceToSqr(b) < ZASIEG * ZASIEG)
+  let trafili = blisko.filter(p => b.persistentData.getBoolean('hit_' + p.uuid.toString()))
+  if (BEZ_TRAFIEN.indexOf(typ) >= 0 || trafili.length == 0) trafili = blisko
+  if (trafili.length == 0) return 0
+  b.persistentData.putBoolean('nagrodzony', true)
   if (mit) b.server.tell(Text.of('✦ ' + MITY[mit].nazwa + ' pokonany! ✦').lightPurple().bold())
-  gracze.forEach(p => { if (mit) { lupMityczny(p, mit); p.addTag('mit_ubity_' + mit) } else lupZBossa(p, dn); p.addTag('ubity_' + String(b.type).replace(':', '_')) })
-  return gracze.length
+  const zabojca = zrodlo ? gracz(zrodlo.actual) : null
+  trafili.forEach(p => {
+    if (mit) { lupMityczny(p, mit); p.addTag('mit_ubity_' + mit) } else lupZBossa(p, dn)
+    // maly boss: quest zalicza tylko ten, kto dobil
+    if (!dn.maly || mit || !zabojca || zabojca.uuid.equals(p.uuid)) p.addTag('ubity_' + typ.replace(':', '_'))
+    else p.tell(Text.of('To mniejszy boss: quest zalicza ten, kto go dobije. Teraz twoja kolej!').gray())
+  })
+  return trafili.length
 }
-EntityEvents.death(e => { if (BOSSOWIE_DANE[String(e.entity.type)] && !e.entity.level.isClientSide()) smiercBossa(e.entity, e.entity.level.players) })
+EntityEvents.afterHurt(e => { if (BOSSOWIE_DANE[String(e.entity.type)] && !e.entity.level.isClientSide()) zapiszTrafienie(e.entity, e.source) })
+// doswiadczenie klas: zabojca dostaje pelne z drzewka, reszta w poblizu 60%
+const podzielXp = (ofiara, zabojca) => {
+  const xp = Math.round((Math.min(ofiara.maxHealth, 1200) / 20 + 5) * 0.6)
+  ofiara.level.players.filter(p => !p.isSpectator() && !p.uuid.equals(zabojca.uuid) && p.distanceToSqr(ofiara) < 48 * 48).forEach(p => dajXp(p, xp))
+}
+const dajXp = (p, xp) => {
+  const d = dane(p.server, p.uuid.toString()), k = d.getString('klasa'), l = ['podroznik']
+  if (k !== '') l.push(k)
+  if (d.getString('pod') !== '') l.push(k + '_' + d.getString('pod'))
+  l.forEach(x => { const e = drzewko(x).getExperience(); if (e.isPresent()) e.get().addTotal(p, xp) })
+}
+EntityEvents.death(e => {
+  const b = e.entity
+  if (b.level.isClientSide() || b.isPlayer()) return
+  if (BOSSOWIE_DANE[String(b.type)]) smiercBossa(b, b.level.players, e.source)
+  const z = gracz(e.source.actual)
+  if (z && b.isMonster()) podzielXp(b, z)
+})
 // Aquamirae zostawia tym bossom domyslne 20 zdrowia
 const LATKI = { 'aquamirae:captain_cornelia': [380, 10, 8], 'aquamirae:maze_mother': [180, 9, 4] }
 Object.keys(LATKI).forEach(id => EntityEvents.spawned(id, e => {
@@ -180,7 +212,7 @@ const testBossow = c => {
     const it2 = Item.of('kubejs:pieczec_kolos')
     const zywe = lv.getEntities().filter(x => x.tags.contains('mityczny'))
     console.info('SMIERCTEST pieczec=' + r1 + ' zostalo=' + it.count + ' zywe=' + zywe.length + ' gracze=' + lv.players.length)
-    if (zywe.length > 0) { console.info('SMIERCTEST drugi_blokada=' + zlamPieczec(fp, lv, new $BP(8, 250, 8), it2, 'kolos') + ' lupow=' + smiercBossa(zywe[0], [fp]) + ' tagi=' + fp.tags + ' eq=' + fp.inventory.allItems) ; zywe[0].kill() }
+    if (zywe.length > 0) { console.info('SMIERCTEST drugi_blokada=' + zlamPieczec(fp, lv, new $BP(8, 250, 8), it2, 'kolos') + ' lupow=' + smiercBossa(zywe[0], [fp], null) + ' drugi_raz=' + smiercBossa(zywe[0], [fp], null) + ' tagi=' + fp.tags + ' eq=' + fp.inventory.allItems) ; zywe[0].kill() }
     s.persistentData.remove('mrpg_' + fp.uuid.toString())
     return 1
 }

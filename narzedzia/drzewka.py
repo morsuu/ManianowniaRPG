@@ -40,11 +40,13 @@ def triple(t,x,y,par,ids):
 def E3(l,tier,n): return [(f'{l}_tier_{tier}_spell_{n}_{q}',ef(f'{l}_tier_{tier}_spell_{n}_{q}')) for q in('root','modifier_1','modifier_2')]
 def E1(l,tier,n): k=f'{l}_tier_{tier}_passive_{n}'; return k,ef(k)
 KILL={'type':'puffish_skills:kill_entity','data':{'variables':{'xp':{'operations':[{'type':'get_dropped_experience'}]},'hp':{'operations':[{'type':'get_killed_living_entity'},{'type':'get_max_health'}]}},
- 'experience':'round(min(xp, 300) + min(hp, 1200) / 20)','anti_farming_per_chunk':{'limit_per_chunk':30,'reset_after_seconds':300}},'team_sharing':{'distance_limit':96}}
+ 'experience':'round(min(xp, 300) + min(hp, 1200) / 20)','anti_farming_per_chunk':{'limit_per_chunk':30,'reset_after_seconds':300}}}
 CATS=[]
+TLA={'podroznik':'las','mag':'morze','paladyn':'zloto','kaplan':'niebo','wojownik':'pieklo','lotrzyk':'las','lucznik':'las','wiedzmin':'fiolet','mag_ogien':'pieklo','mag_mroz':'niebo','mag_arkana':'pustka'}
+def tlo(c): return {'texture':'kubejs:textures/gui/tlo_%s.png'%('pustka' if c.endswith('_mit') else TLA.get(c) or TLA[c.split('_')[0]]),'width':512,'height':512,'position':'tile'}
 def cat(cid,t,title,color,icon,desc,limit,expr,open_=False,start=1,bg='minecraft:textures/block/deepslate_bricks.png',xp=True,spent=None):
     p=f'{OUT}/categories/{cid}'; os.makedirs(p); CATS.append(cid)
-    c={'title':{'text':title,'color':color,'bold':True},'description':{'text':desc,'color':'gray'},'icon':item(icon),'background':bg,'unlocked_by_default':open_,'starting_points':start,'exclusive_root':False}
+    c={'title':{'text':title,'color':color,'bold':True},'description':{'text':desc,'color':'gray'},'icon':item(icon),'background':tlo(cid),'unlocked_by_default':open_,'starting_points':start,'exclusive_root':False}
     if spent: c['spent_points_limit']=spent
     F={'category':c,'definitions':t.d,'skills':t.s,'connections':{'normal':{'bidirectional':t.n},'exclusive':{'bidirectional':t.x}}}
     if xp: F['experience']={'experience_per_level':{'type':'expression','data':{'expression':expr}},'level_limit':limit,'sources':[KILL]}

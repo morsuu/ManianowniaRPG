@@ -14,7 +14,12 @@
    "item": "rogues:diamond_dagger"
   }
  },
- "background": "minecraft:textures/block/deepslate_bricks.png",
+ "background": {
+  "texture": "kubejs:textures/gui/tlo_las.png",
+  "width": 512,
+  "height": 512,
+  "position": "tile"
+ },
  "unlocked_by_default": false,
  "starting_points": 1,
  "exclusive_root": false

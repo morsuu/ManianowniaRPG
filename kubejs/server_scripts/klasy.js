@@ -53,20 +53,8 @@ const dane = (server, uuid) => {
 const drzewko = id => $API.getCategory($RL.parse('puffish_skills:' + id)).orElseThrow()
 const kat = (server, p, akcja, id) => { const c = drzewko(id); akcja === 'unlock' ? c.unlock(p) : akcja === 'lock' ? c.lock(p) : c.erase(p) }
 
-const menuKlas = p => {
-  p.tell(Text.of('\n✦ Wybierz swoją klasę ✦').gold().bold())
-  p.tell(Text.of('Kliknij nazwę. Wybór jest na stałe!').gray())
-  Object.keys(KLASY).forEach(id => {
-    const k = KLASY[id]
-    p.tell(Text.of('  ▶ ' + k.nazwa).color(k.kolor).bold().clickSuggestCommand('/klasa ' + id).hover(Text.of('Kliknij, a potem zatwierdź Enterem'))
-      .append(Text.of('  ' + k.opis).gray().bold(false)))
-  })
-}
-const menuPod = (p, d) => {
-  const kl = KLASY[d.getString('klasa')]
-  p.tell(Text.of('\n✦ Wybierz podklasę: ' + kl.nazwa + ' ✦').gold().bold())
-  Object.keys(kl.pod).forEach(id => p.tell(Text.of('  ▶ ' + kl.pod[id]).color(kl.kolor).bold().clickSuggestCommand('/podklasa ' + id).hover(Text.of('Kliknij, a potem zatwierdź Enterem'))))
-}
+const menuKlas = p => oknoKlas(p)
+const menuPod = (p, d) => oknoPodklas(p)
 
 const wybierzKlase = (p, id) => {
   const s = p.server, d = dane(s, p.uuid.toString()), k = KLASY[id]
@@ -130,10 +118,16 @@ const resetKlasy = p => {
 
 ServerEvents.commandRegistry(e => {
   const C = e.commands, A = e.arguments
-  const klasa = C.literal('klasa').executes(c => { menuKlas(c.source.playerOrException); return 1 })
+  const klasa = C.literal('klasa').executes(c => {
+    const p = c.source.playerOrException, k = dane(p.server, p.uuid.toString()).getString('klasa')
+    if (k !== '') { p.tell(Text.of('Masz już klasę: ' + KLASY[k].nazwa).gold()); return 0 }
+    menuKlas(p); return 1
+  })
   const pod = C.literal('podklasa').executes(c => {
     const p = c.source.playerOrException, d = dane(p.server, p.uuid.toString())
     if (d.getString('klasa') === '') { p.tell(Text.of('Najpierw wybierz klasę: /klasa').red()); return 0 }
+    if (!d.getBoolean('pod_odblok')) { p.tell(Text.of('Podklasę odblokujesz w kampanii, po Nocnym Liczu.').red()); return 0 }
+    if (d.getString('pod') !== '') { p.tell(Text.of('Masz już podklasę: ' + KLASY[d.getString('klasa')].pod[d.getString('pod')]).gold()); return 0 }
     menuPod(p, d); return 1
   })
   Object.keys(KLASY).forEach(id => {
@@ -153,7 +147,7 @@ ServerEvents.commandRegistry(e => {
     Object.keys(KLASY).forEach(id => { [id, id + '_mit'].concat(Object.keys(KLASY[id].pod).map(x => id + '_' + x)).forEach(x => drzewko(x)) })
     Object.keys(KLASY).forEach(id => {
       const fp = $FP.get(c.source.level, new $GP($UUID.randomUUID(), 'Test_' + id)), d = dane(c.source.server, fp.uuid.toString())
-      menuKlas(fp); const a = wybierzKlase(fp, id), b = wybierzKlase(fp, id), z = wybierzPod(fp, Object.keys(KLASY[id].pod)[0]); odblokujPod(fp)
+      const a = wybierzKlase(fp, id), b = wybierzKlase(fp, id), z = wybierzPod(fp, Object.keys(KLASY[id].pod)[0]); odblokujPod(fp)
       const w = wybierzPod(fp, Object.keys(KLASY[id].pod)[0]), m = odblokujMit(fp), r = zwrotPunktow(fp)
       const kol = $API.streamUnlockedCategories(fp).map(x => x.getId().toString()).toList().toString()
       const q = resetKlasy(fp)
@@ -169,7 +163,7 @@ PlayerEvents.loggedIn(e => {
   const p = e.player, d = dane(p.server, p.uuid.toString())
   if (d.getString('klasa') !== '') p.addTag('ma_klase')
   if (d.getString('pod') !== '') p.addTag('ma_podklase')
-  if (d.getString('klasa') === '') p.server.scheduleInTicks(60, () => menuKlas(p))
+  if (d.getString('klasa') === '') p.server.scheduleInTicks(60, () => { menuKlas(p); p.tell(Text.of('Zamknięte okno? Wpisz /klasa').gray()) })
   else if (d.getBoolean('pod_odblok') && d.getString('pod') === '') p.server.scheduleInTicks(60, () => menuPod(p, d))
 })
 // Kula Zapomnienia dziala tylko na drzewko, ktorego nie uzywamy (zwrot punktow: /rpg zwrot, pozniej quest)

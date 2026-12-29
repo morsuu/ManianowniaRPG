@@ -12,27 +12,25 @@
 	"quest.72252B6A1318964E.quest_desc": [
 		"Świat pękł, a z rozdarcia wyszli bossowie. Ktoś musi to posprzątać. Pech chciał, że to wy."
 		""
-		"Księga questów poprowadzi was za rękę przez każdy mod. Złote zębatki to główna kampania, reszta to poboczne. Nic nie znika na czas, więc rób w swoim tempie."
+		"Księga questów poprowadzi was za rękę przez każdy mod. Zębatki to główna kampania, kółka to poboczne. Nic nie znika na czas, więc rób w swoim tempie."
 		""
-		"Po zaliczeniu zadania KLIKNIJ nagrodę, żeby ją odebrać. Każdy w drużynie odbiera własną."
+		"Po zaliczeniu zadania KLIKNIJ nagrodę, żeby ją odebrać. Każdy ma własny postęp i własne nagrody."
 	]
-	"task.75BB3B0127627325.title": "Jesteśmy w drużynie"
-	"quest.323615530FAA0CFD.title": "Jedna drużyna"
+	"task.75BB3B0127627325.title": "Rozumiem"
+	"quest.323615530FAA0CFD.title": "Razem raźniej"
 	"quest.323615530FAA0CFD.quest_desc": [
-		"Załóżcie wspólną drużynę, ZANIM ruszycie dalej. Wtedy postęp questów liczy się wszystkim."
+		"Każdy robi questy na własny rachunek i ma własne nagrody."
 		""
-		"1. Jedna osoba wpisuje: /ftbteams party create Manianownia"
-		"2. Zaprasza resztę: /ftbteams party invite <nick>"
-		"3. Każdy wpisuje: /ftbteams party join Manianownia (albo klika zaproszenie na czacie)"
+		"Wspólnie zaliczacie DUŻYCH bossów i mitycznych: wystarczy, że trafisz go choć raz, zanim padnie. Mniejszych dobija każdy sam."
 		""
-		"Grasz solo? Po prostu odhacz."
+		"Doświadczenie klasy leci też za potwory ubite przez kolegę obok, więc trzymajcie się blisko. Nie zakładajcie drużyny FTB, bo połączyłaby wam cały postęp."
 	]
 	"task.12387F6D46AA6603.title": "Wybierz klasę"
 	"quest.387EBD65B9847525.title": "Kim jesteś?"
 	"quest.387EBD65B9847525.quest_desc": [
-		"Wpisz /klasa i wybierz jedną z siedmiu: Mag, Paladyn, Kapłan, Wojownik, Łotrzyk, Łucznik albo Wiedźmin. Wybór jest na stałe, więc dogadajcie się: tarcza, leczenie i obrażenia to dobry skład."
+		"Okno wyboru otwiera się samo, a jeśli je zamkniesz, wpisz /klasa. Siedem chorągwi, siedem klas: kliknij, przeczytaj, wybierz. Wybór jest na stałe, więc dogadajcie się: tarcza, leczenie i obrażenia to dobry skład."
 		""
-		"Od tej chwili bossowie dają ci łup pod TWOJĄ klasę."
+		"Klasę i poziom widać przy twoim nicku, a bossowie dają ci łup pod TWOJĄ klasę."
 	]
 	"task.5062D6FC65D5EEC4.title": "Księga założona"
 	"quest.15DFD45A4F0E68A4.title": "Pierwszy czar"
@@ -95,29 +93,37 @@
 		""
 		"Skrzynie mają osobny loot dla każdego gracza, więc otwieraj wszystkie."
 	]
-	"task.5B2B379FC6AE5E4A.title": "Pokonaj: Wroughtnaut"
+	"task.5B2B379FC6AE5E4A.title": "Dobij: Wroughtnaut"
 	"quest.39EAB67FB94E78BA.title": "Zardzewiały strażnik"
 	"quest.39EAB67FB94E78BA.quest_desc": [
 		"Głęboko pod ziemią stoi opancerzony kolos. Ciosy odbijają się od niego, więc daj mu uderzyć, a potem bij w ODSŁONIĘTE PLECY."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: wrought_chamber"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.323C2C6397440183.title": "Pokonaj: Frostmaw"
 	"quest.7C4DA032EA4215CE.title": "Nie budź go"
 	"quest.7C4DA032EA4215CE.quest_desc": [
 		"Frostmaw śpi w śniegu. Możesz ukraść mu lodowy kryształ albo go obudzić i wygrać uczciwie. Weź jedzenie i kogoś do towarzystwa."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostmaw_spawn"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
-	"task.50D22DFC395377DE.title": "Pokonaj: Overgrown Colossus"
+	"task.50D22DFC395377DE.title": "Dobij: Overgrown Colossus"
 	"quest.3EBCBA1BBC8A4AAC.title": "Omszały kolos"
 	"quest.3EBCBA1BBC8A4AAC.quest_desc": [
 		"W świątyni w dżungli drzemie kolos porośnięty mchem."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: mossy_temple"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.3A7C16DB7332334F.title": "Pokonaj: Skor"
 	"quest.56D583D9E6B51489.title": "Skor, pan śniegów"
 	"quest.56D583D9E6B51489.quest_desc": [
 		"Pierwszy prawdziwy boss kampanii. Kryjówka yeti leży na śnieżnych równinach. Trzymaj dystans, gdy skacze, i turlaj się W BOK."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: yeti_hideout"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"quest.560BFABFCA1D780E.title": "Gwiazda dusz"
 	"quest.560BFABFCA1D780E.quest_desc": [
@@ -134,25 +140,31 @@
 	"quest.323F98DB01676D14.title": "Koniec wiecznej nocy"
 	"quest.323F98DB01676D14.quest_desc": [
 		"Włóż Gwiazdy dusz w ołtarze na szczycie wieży. Licz teleportuje się, rzuca kometami i woła pomocników. Najpierw pomocnicy, potem on. Komety da się odbić ciosem."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.31AE494F2DBA8648.title": "Wybierz podklasę"
 	"quest.39D6564BB1C6AC96.title": "Twoja ścieżka"
 	"quest.39D6564BB1C6AC96.quest_desc": [
-		"Odbierz nagrodę „Odblokuj podklasę” z poprzedniego questa, a potem wpisz /podklasa. Dostajesz całe nowe drzewko pod K."
+		"Odbierz nagrodę „Odblokuj podklasę” z poprzedniego questa, a otworzy się okno wyboru (później: /podklasa). Dostajesz całe nowe drzewko pod K."
 		""
 		"Na przykład Paladyn staje się Obrońcą albo Mścicielem, a Wiedźmin wybiera szkołę."
 	]
-	"task.569E55FD91C4400C.title": "Pokonaj: Umvuthi"
+	"task.569E55FD91C4400C.title": "Dobij: Umvuthi"
 	"quest.512491AFF6261507.title": "Ptak słońca"
 	"quest.512491AFF6261507.quest_desc": [
 		"Umvuthi to nie zawsze wróg. Możesz z nim handlować (lubi złoto) i zdobyć błogosławieństwo słońca. Ale ma też świetną maskę."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: umvuthana_grove"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.1AB7AA05834165A0.title": "Pokonaj: Tongbi"
+	"task.1AB7AA05834165A0.title": "Dobij: Tongbi"
 	"quest.3BC238047643266F.title": "Próba rzeźbiarza"
 	"quest.3BC238047643266F.quest_desc": [
 		"Mistrz geomancji mieszka na szczycie klasztoru w górach. Daj mu Bluff Rod (z kamiennych Bluffów), żeby zacząć próbę, albo go pokonaj."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: monastery (mowziesmobs)"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"chapter.5D300328065BE180.title": "Akt II: Morze i piaski"
 	"chapter.5D300328065BE180.chapter_subtitle": [
@@ -175,12 +187,16 @@
 	"quest.77B1E5A8C1D5B769.quest_desc": [
 		"Gniazdo jest na pustyni. Patrz na piasek: gdy się rusza, uciekaj w bok. Bij, kiedy głowa jest na wierzchu."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sandworm_nest"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.55DDD51609C2FA53.title": "Pokonaj: Nerakyss"
 	"quest.19938CD259734B2B.title": "Nerakyss, Kraken"
 	"quest.19938CD259734B2B.quest_desc": [
 		"Statek-widmo dryfuje na głębokim oceanie. Walczycie na pokładzie: używajcie armat i odcinajcie macki."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: kraken_ship"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"quest.3FD6841746AFD710.title": "Lodowy labirynt"
 	"quest.3FD6841746AFD710.quest_desc": [
@@ -191,35 +207,47 @@
 	"quest.5F7F654575918A03.title": "Duch kapitan Cornelii"
 	"quest.5F7F654575918A03.quest_desc": [
 		"Zadmij w Róg z muszli przy wodzie, w Lodowym Labiryncie. Cornelia nie lubi gości."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
-	"task.39AC1C0CE5D68992.title": "Pokonaj: Maze Mother"
+	"task.39AC1C0CE5D68992.title": "Dobij: Maze Mother"
 	"quest.7CAC7B25EAA13001.title": "Matka labiryntu"
 	"quest.7CAC7B25EAA13001.quest_desc": [
 		"Coś wielkiego pływa pod krami. Z jej łupów i płetw zrobisz sprzęt do walki pod wodą."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.71D536BD9696747A.title": "Pokonaj: Void Blossom"
 	"quest.31BB53430005F1FC.title": "Kwiat pustki"
 	"quest.31BB53430005F1FC.quest_desc": [
 		"Zrób Void Lily (konwalia + odłamek ametystu) i patrz, dokąd lecą pyłki. Kwiat rośnie na samym dnie jaskiń. Niszcz pąki, bo go leczą."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: void_blossom"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
-	"task.171970488756D620.title": "Pokonaj: Dune Sentinel"
+	"task.171970488756D620.title": "Dobij: Dune Sentinel"
 	"quest.7560EB0554D2D993.title": "Wydmowy wartownik"
 	"quest.7560EB0554D2D993.quest_desc": [
 		"Starożytna machina wojenna pilnuje zrujnowanej piramidy."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_pyramid"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.16A2477409E8E02B.title": "Pokonaj: Frostbitten Golem"
+	"task.16A2477409E8E02B.title": "Dobij: Frostbitten Golem"
 	"quest.52F1E9D7A4A49EC1.title": "Najzimniejszy golem"
 	"quest.52F1E9D7A4A49EC1.quest_desc": [
 		"Świątynia w śniegach, a w środku golem, który zamraża na kość."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frostbitten_temple"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.7BA7E3D71FCC4425.title": "Pokonaj: Ancient Guardian"
+	"task.7BA7E3D71FCC4425.title": "Dobij: Ancient Guardian"
 	"quest.527C4ADD111D96BF.title": "Jednoręki strażnik"
 	"quest.527C4ADD111D96BF.quest_desc": [
 		"Naciekowa twierdza kryje się w ciemnych lasach i tajdze."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_stronghold"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.30B2BD2A30C1C404.title": "Znajdź piramidę"
 	"quest.1251E070F23174E6.title": "Przeklęta piramida"
@@ -231,6 +259,8 @@
 	"quest.327F9C73A43704A0.title": "Śmierć znajdzie sposób"
 	"quest.327F9C73A43704A0.quest_desc": [
 		"Użyj naszyjnika na wielkim szkielecie w sercu piramidy. Ancient Remnant szarżuje i zasypuje piachem. Trzymajcie się rozproszeni."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"chapter.5F775041268B266C.title": "Akt III: Piekło"
 	"chapter.5F775041268B266C.chapter_subtitle": [
@@ -250,18 +280,24 @@
 	"quest.5F4F203D593B7B44.quest_desc": [
 		"Arena w Netherze, w środku rycerz, który nie odpuszcza. Uczcie się jego kombinacji: po trzecim ciosie jest okienko."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: underworld_arena"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.76204E95CA0032D2.title": "Pokonaj: Ashlord"
 	"quest.7905BDE0221D6862.title": "Ashlord, smok piekieł"
 	"quest.7905BDE0221D6862.quest_desc": [
 		"Smocza wieża stoi na POWIERZCHNI, wśród równin, dżungli i bagien. Łucznicy i magowie robią tu robotę, reszta bije, gdy ląduje."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: dragon_tower"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.3CA59F487F900F33.title": "Pokonaj: Netherite Monstrosity"
 	"quest.757C4323DAC51DBB.title": "Kuźnia dusz"
 	"quest.757C4323DAC51DBB.quest_desc": [
 		"Netherytowa Potworność to żywa machina wojenna w Soul Black Smith. Ma mnóstwo zdrowia, więc zabierzcie jedzenie i cierpliwość."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_black_smith"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.7B81365F234B0080.title": "Znajdź arenę"
 	"quest.5A0F79FABE878EC4.title": "Płonące popioły"
@@ -273,53 +309,71 @@
 	"quest.35B3689B6535CCA6.title": "Ignis"
 	"quest.35B3689B6535CCA6.quest_desc": [
 		"Połóż popioły na Ołtarzu Ognia. Ignis blokuje tarczą, więc atakujcie z dwóch stron i nie stójcie w ogniu. Ignitium to najlepszy materiał tego aktu."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.3C90231932D54218.title": "Pokonaj: Nether Gauntlet"
 	"quest.38AD6F2063B021C0.title": "Piekielna rękawica"
 	"quest.38AD6F2063B021C0.quest_desc": [
 		"Wielka latająca pięść z okiem. Celuj w OKO, gdy dłoń jest otwarta. Zniszcz pieczęć w środku areny, żeby ją zbudzić."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gauntlet_arena"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.73D0A44689AC6E64.title": "Pokonaj: The Harbinger"
 	"quest.3A884E75457B8823.title": "Zwiastun"
 	"quest.3A884E75457B8823.quest_desc": [
 		"Pod ziemią, na powierzchniowym świecie, stoi Pradawna Fabryka. Zwiastuna budzi gwiazda Netheru."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ancient_factory"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.19DB1D340CAE6A7F.title": "Pokonaj: Wither"
 	"quest.148272FD340EDE2C.title": "Wither"
 	"quest.148272FD340EDE2C.quest_desc": [
 		"Klasyk, ale przeskalowany do waszej ekipy. Gwiazda przyda się na Zwiastuna i na pieczęcie."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.3D4AD471AC7BA222.title": "Pokonaj: Possessed Paladin"
 	"quest.575EF4340E07214F.title": "Opętany paladyn"
 	"quest.575EF4340E07214F.quest_desc": [
 		"Upadłe Królestwo stoi w lasach na powierzchni. Najpierw rycerze, potem ich pan."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: collapsed_kingdom"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
-	"task.3BE00BE8E6DE881C.title": "Pokonaj: Lava Eater"
+	"task.3BE00BE8E6DE881C.title": "Dobij: Lava Eater"
 	"quest.70AA7BC47BB1E7C1.title": "Pożeracz lawy"
 	"quest.70AA7BC47BB1E7C1.quest_desc": [
 		"Bestia z lawy na pustkowiach Netheru."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: lava_eater_spawn"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.1C06573D1794506F.title": "Pokonaj: Skeletosaurus"
+	"task.1C06573D1794506F.title": "Dobij: Skeletosaurus"
 	"quest.19A782C504BE9211.title": "Pradawny szkielet"
 	"quest.19A782C504BE9211.quest_desc": [
 		"W dolinie dusz leży gniazdo czegoś, co wymarło, ale nie do końca."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: skeletosaurus_nest"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.7239B9DE900AD1FC.title": "Pokonaj: Withered Abomination"
+	"task.7239B9DE900AD1FC.title": "Dobij: Withered Abomination"
 	"quest.7A9530B178B7C40D.title": "Pożeracz dusz"
 	"quest.7A9530B178B7C40D.quest_desc": [
 		"Ruiny fortecy dusz."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: soul_fortress_remains"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.7476031D20BF0D67.title": "Pokonaj: Warped Fungussus"
+	"task.7476031D20BF0D67.title": "Dobij: Warped Fungussus"
 	"quest.3D618E8509934C9B.title": "Spaczony grzyb"
 	"quest.3D618E8509934C9B.quest_desc": [
 		"Mieszka w spaczonym lesie i lubi się teleportować."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: warped_fungussus_nest"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"chapter.13EE90EA659316E5.title": "Akt IV: Niebo"
 	"chapter.13EE90EA659316E5.chapter_subtitle": [
@@ -345,12 +399,16 @@
 	"quest.3EAB06C818584083.quest_desc": [
 		"Slider to wielki kamienny blok, na który działa tylko KILOF. Stój przy ścianie i schodź mu z drogi."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: bronze_dungeon"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.37BEB2CE21419CC7.title": "Pokonaj: Valkyrie Queen"
 	"quest.7C2701039AD60032.title": "Srebrny loch"
 	"quest.7C2701039AD60032.quest_desc": [
 		"W świątyni na chmurach pojedynkuj się z Walkiriami (prawy klik zaczyna walkę). Za 10 medali Królowa przyjmie wyzwanie."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: silver_dungeon"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.5E6BA9083C1DAA3B.title": "Pokonaj: Sun Spirit"
 	"reward.573D74EA92E2D1A9.title": "Mityczna pasywka"
@@ -358,6 +416,8 @@
 	"quest.51C600C641B1C556.quest_desc": [
 		"Złoty loch to wulkaniczna kula. Duch słońca jest odporny na broń: ODBIJAJ w niego lodowe kryształy, uderzając je."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: gold_dungeon"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.10347B9F4D7B5A4B.title": "Wybrałem mit"
 	"quest.3B818BE2379814D8.title": "Mityczna moc"
@@ -369,18 +429,24 @@
 	"quest.11191B266E917DF5.quest_desc": [
 		"Świątynia w chmurach wisi nad szczytami gór w zwykłym świecie."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: cloudy_temple"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.7ED26AB25A10F27D.title": "Pokonaj: Maledictus"
 	"quest.54A51EDC6F120D2D.title": "Klątwa Maledictusa"
 	"quest.54A51EDC6F120D2D.quest_desc": [
 		"Lodowe więzienie na śnieżnych równinach. Draugry, a na końcu ich przeklęty pan. Cursium daje świetną zbroję."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: frosted_prison"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.3E7AF26FA0D3F64B.title": "Pokonaj: Scylla"
 	"quest.3B4B683D33CD55C7.title": "Cesarzowa burz"
 	"quest.3B4B683D33CD55C7.quest_desc": [
 		"Akropol nad ciepłym oceanem. Scylla walczy piorunami i wodą."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: acropolis"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"chapter.797EDBD9678A69F3.title": "Akt V: Pustka"
 	"chapter.797EDBD9678A69F3.chapter_subtitle": [
@@ -400,24 +466,32 @@
 	"quest.79B1964A38E38AA0.title": "Smok Kresu"
 	"quest.79B1964A38E38AA0.quest_desc": [
 		"Znacie zasady, tylko że smok jest przeskalowany do ekipy. Najpierw kryształy."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.12A53DFDAD5F6FF0.title": "Pokonaj: Ender Guardian"
 	"quest.1CFF2DB99E158BFF.title": "Zrujnowana cytadela"
 	"quest.1CFF2DB99E158BFF.quest_desc": [
 		"Strażnik Kresu siedzi w podziemiach cytadeli. Uważaj na pułapki teleportujące i kopnięcia w górę."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: ruined_citadel"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.7DAAF0867F71B284.title": "Pokonaj: Obsidilith"
 	"quest.5A8FC2B1B3417CE5.title": "Obsydilit"
 	"quest.5A8FC2B1B3417CE5.quest_desc": [
 		"Na zewnętrznych wyspach stoi arena z ramami portalu. Włóż w nie oczy Endera, a monolit się obudzi. Każdy kolor to inny atak, obserwuj ziemię."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: obsidilith_arena"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.5C716321366F52B9.title": "Pokonaj: The Leviathan"
 	"quest.75B77F1E34990B4B.title": "Lewiatan"
 	"quest.75B77F1E34990B4B.quest_desc": [
 		"Ostatni strażnik śpi w Zatopionym Mieście. Zrób Ofiarę otchłani i połóż ją na Ołtarzu Otchłani. Walka toczy się POD WODĄ: oddychanie i pływanie to podstawa."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: sunken_city"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"task.5195F165F04540E5.title": "To jeszcze nie koniec"
 	"quest.530F3864227C4D63.title": "Rozdarcie zamknięte?"
@@ -426,17 +500,21 @@
 		""
 		"Przejdźcie do rozdziału „Mityczni”. Tu zaczyna się prawdziwy grind."
 	]
-	"task.76A03C8FA32B1B2C.title": "Pokonaj: Shulker Mimic"
+	"task.76A03C8FA32B1B2C.title": "Dobij: Shulker Mimic"
 	"quest.57F068F788B61772.title": "Skrzynka z zębami"
 	"quest.57F068F788B61772.quest_desc": [
 		"Wieża shulkerów, w której nie działa grawitacja."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: shulker_tower"
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.1E7F6BA06D54F6AE.title": "Pokonaj: The Obliterator"
 	"quest.338F4FA8BED4D578.title": "Niszczyciel"
 	"quest.338F4FA8BED4D578.quest_desc": [
 		"Najtrudniejszy boss Kresu, na stacji kosmicznej. Bez dobrego sprzętu nawet nie podchodź."
 		"Podpowiedź: Kompas Odkrywcy (Explorer's Compass) znajdzie to miejsce. Wpisz w nim: space_station"
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
 	"chapter.1854B10E001F9BF2.title": "Mityczni"
 	"chapter.1854B10E001F9BF2.chapter_subtitle": [
@@ -533,49 +611,49 @@
 	"quest.10970AFD09CF0F9A.quest_desc": [
 		"Ogień pali grupy, mróz spowalnia, arkana bije w jeden cel. Kostury są lepsze od różdżek. Szaty danej szkoły zwiększają jej moc."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.578C471BFB80FECC.title": "Jesteś klasą: Paladyn"
 	"quest.7FA9E306B633EFF2.title": "Klasa: Paladyn"
 	"quest.7FA9E306B633EFF2.quest_desc": [
 		"Claymore albo buława z tarczą, młot na grupy. Błysk leczenia ratuje drużynę, a po aktywowaniu trafień rosną obrażenia."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.5EA8613602F0B419.title": "Jesteś klasą: Kapłan"
 	"quest.14677F9AFEA6E62D.title": "Klasa: Kapłan"
 	"quest.14677F9AFEA6E62D.quest_desc": [
 		"Trzymaj się z tyłu. Święty promień leczy swoich i rani wrogów, zależnie od celu."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.3677546AB2C170CD.title": "Jesteś klasą: Wojownik"
 	"quest.544D7E6BE7902171.title": "Klasa: Wojownik"
 	"quest.544D7E6BE7902171.quest_desc": [
 		"Topór dwuręczny na grupy, glewia na dystans. Rzut toporem kruszy pancerz."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.3FCE4B9281D06C44.title": "Jesteś klasą: Łotrzyk"
 	"quest.10FF28E59874BF5D.title": "Klasa: Łotrzyk"
 	"quest.10FF28E59874BF5D.quest_desc": [
 		"Dwa sztylety naraz to najszybsza walka w grze. Atakuj od tyłu i znikaj."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.1B4AB256F791A251.title": "Jesteś klasą: Łucznik"
 	"quest.3A5937A040C24CF5.title": "Klasa: Łucznik"
 	"quest.3A5937A040C24CF5.quest_desc": [
 		"Długi łuk na bossów, krótki w biegu, ciężka kusza na opancerzonych. Weź kołczan!"
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"task.1B72C673102BB039.title": "Jesteś klasą: Wiedźmin"
 	"quest.3618FEC9121E7B7F.title": "Klasa: Wiedźmin"
 	"quest.3618FEC9121E7B7F.quest_desc": [
 		"Srebro na potwory. Adrenalina rośnie w walce, znaki dobijają. Zbroje szkół mają premie za komplet."
 		""
-		"Ten quest robisz tylko, jeśli ktoś w drużynie gra tą klasą."
+		"Ten quest robisz tylko, jeśli grasz tą klasą."
 	]
 	"quest.52A29E1DD1608201.title": "Medalion wiedźmina"
 	"quest.52A29E1DD1608201.quest_desc": [
@@ -754,7 +832,7 @@
 	"quest.74338A5821E48978.quest_desc": [
 		"Questy płacą monetami. 10 miedzianych = 1 żelazna, 10 żelaznych = 1 złota, 10 złotych = 1 szmaragdowa. Przeliczysz je bankomatem (ATM)."
 		""
-		"Pozycje poniżej kupujesz ile razy chcesz: klikasz zadanie, żeby oddać monety, a potem JEDNA osoba odbiera towar."
+		"Pozycje poniżej kupujesz ile razy chcesz: klikasz zadanie, żeby oddać monety, a potem odbierasz towar."
 	]
 	"quest.16A41CCEABD250AC.title": "Bankomat"
 	"quest.16A41CCEABD250AC.quest_desc": [
@@ -767,7 +845,7 @@
 	"reward.3D62541730E30B74.title": "Zwróć punkty"
 	"quest.767995F1AD76FC0B.title": "Zwrot punktów umiejętności"
 	"quest.767995F1AD76FC0B.quest_desc": [
-		"Oddaje wszystkie wydane punkty z drzewek osobie, która odbierze towar."
+		"Oddaje wszystkie wydane punkty z drzewek."
 		""
 		"Cena: 5 x żelazna moneta."
 	]
@@ -966,50 +1044,68 @@
 	"quest.36B3E1BDFB105C13.quest_desc": [
 		"Pilnuje ametystowych gniazd pod ziemią."
 	]
-	"task.548B32E467F81C98.title": "Pokonaj: Kobolediator"
+	"task.548B32E467F81C98.title": "Dobij: Kobolediator"
 	"quest.17B8C45F4DA9B418.title": "Kobolediator"
 	"quest.17B8C45F4DA9B418.quest_desc": [
 		"Gladiator z przeklętej piramidy."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.77D541B91BB4077E.title": "Pokonaj: Wadjet"
+	"task.77D541B91BB4077E.title": "Dobij: Wadjet"
 	"quest.51C7B41BAFCE4CE7.title": "Wadjet"
 	"quest.51C7B41BAFCE4CE7.quest_desc": [
 		"Wężowa strażniczka piramidy."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.3287989FDD356B0D.title": "Pokonaj: Coralssus"
+	"task.3287989FDD356B0D.title": "Dobij: Coralssus"
 	"quest.1AF8A0A1D8F3EC13.title": "Coralssus"
 	"quest.1AF8A0A1D8F3EC13.quest_desc": [
 		"Koralowy olbrzym z Zatopionego Miasta."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.107E2ABF00B01E07.title": "Pokonaj: Ignited Revenant"
+	"task.107E2ABF00B01E07.title": "Dobij: Ignited Revenant"
 	"quest.3E6B6F0B74BBFC66.title": "Płonący upiór"
 	"quest.3E6B6F0B74BBFC66.quest_desc": [
 		"Kręci się przy Burning Arena."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.5686F292384258A4.title": "Pokonaj: Ender Golem"
+	"task.5686F292384258A4.title": "Dobij: Ender Golem"
 	"quest.198326A14B11843C.title": "Golem Kresu"
 	"quest.198326A14B11843C.quest_desc": [
 		"Strażnik cytadeli w Kresie."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.1D6D2E9A755C9FF2.title": "Pokonaj: Aptrgangr"
+	"task.1D6D2E9A755C9FF2.title": "Dobij: Aptrgangr"
 	"quest.71DF1806CFCB49A2.title": "Aptrgangr"
 	"quest.71DF1806CFCB49A2.quest_desc": [
 		"Nieumarły siepacz z Lodowego Więzienia."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
-	"task.13FE66572325DF4A.title": "Pokonaj: Mossy Golem"
+	"task.13FE66572325DF4A.title": "Dobij: Mossy Golem"
 	"quest.1FD418C625055A02.title": "Omszały golem"
 	"quest.1FD418C625055A02.quest_desc": [
 		"Mniejszy brat kolosa."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"task.3EE53A901B708A4F.title": "Pokonaj: Warden"
 	"quest.7B033A4DC9188E67.title": "Strażnik"
 	"quest.7B033A4DC9188E67.quest_desc": [
 		"Można go zabić. Pytanie po co. Odpowiedź: dla łupu."
+		""
+		"Duży boss: zalicza każdemu, kto choć raz go trafi."
 	]
-	"task.581F4E82948E5383.title": "Pokonaj: Elder Guardian"
+	"task.581F4E82948E5383.title": "Dobij: Elder Guardian"
 	"quest.5D07A8BF144642A2.title": "Starszy strażnik"
 	"quest.5D07A8BF144642A2.quest_desc": [
 		"Podwodny monument, zmęczenie górnicze i laser w twarz."
+		""
+		"Mniejszy boss: quest zalicza ten, kto zada ostatni cios."
 	]
 	"quest.5B5CB3B3940D7B3A.title": "Załoga kapitana"
 	"quest.5B5CB3B3940D7B3A.quest_desc": [

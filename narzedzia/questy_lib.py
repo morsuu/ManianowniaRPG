@@ -29,7 +29,7 @@ def T(tag,nazwa,ikona=None):
 def C(nazwa='Rozumiem!'): return ({'type':'checkmark'},nazwa)
 def B(b,ikona='minecraft:wither_skeleton_skull'):
     if b not in BOSS: BLAD.append('boss '+b)
-    return T('ubity_'+b.replace(':','_'),'Pokonaj: '+BOSS[b]['nazwa'],ikona)
+    return T('ubity_'+b.replace(':','_'),('Dobij: ' if BOSS[b]['maly'] else 'Pokonaj: ')+BOSS[b]['nazwa'],ikona)
 # --- nagrody
 def r(i,n=1): return ({'type':'item','item':it(i),'count':n},None)
 def xp(n): return ({'type':'xp','xp':n},None)
@@ -45,6 +45,10 @@ class Ch:
         rr=[]
         for x in rew: rr+= x if isinstance(x,list) else [x]
         o={'id':i,'icon':it(icon),'tasks':[],'rewards':[]}
+        st=[t['stage'][6:] for t,_ in tasks if t.get('stage','').startswith('ubity_')]
+        if st:
+            m=next(v['maly'] for b,v in BOSS.items() if b.replace(':','_')==st[0])
+            desc+='\n\n'+('Mniejszy boss: quest zalicza ten, kto zada ostatni cios.' if m else 'Duży boss: zalicza każdemu, kto choć raz go trafi.')
         for n,(t,nm) in enumerate(tasks):
             t=dict(t); t['id']=hid(f't{k}{n}'); o['tasks'].append(t)
             if nm: LANG[f'task.{t["id"]}.title']=nm
@@ -100,3 +104,41 @@ def zapisz():
     for i,c in enumerate(CH): w(f'chapters/{c.key}.snbt',c.build(i))
     for l in('en_us','pl_pl'): w(f'lang/{l}.snbt',LANG)
     print(len(CH),'rozdzialow',len(WSZ),'questow',sum(len(v[0]['rewards']) for c in CH for v in c.o.values()),'nagrod')
+
+TLO={'akt1':'las','akt2':'morze','akt3':'pieklo','akt4':'niebo','akt5':'pustka','mityczni':'pustka','sklep':'zloto','bizuteria':'zloto','dom':'zloto','kuchnia':'zloto','wygoda':'zloto','odkrywca':'morze','bestie':'las'}
+def motyw(p):
+    """motyw dziennika: fiolet i zloto, osobne tlo na rozdzial"""
+    t="""[*]
+background: kubejs:textures/gui/tlo_fiolet.png; tile_size=512
+chapter_panel_background: hollow_rectangle:#D8A441 + #F217121F; padding=1
+key_reference_background: #F217121F
+selected_chapter_highlight_1: #70D8A441
+selected_chapter_highlight_2: #30D8A441
+text_color: #ECE6F5
+hover_text_color: #FFE9A8
+disabled_text_color: #8D82A3
+widget_border: #7A5320
+widget_background: #552A2138
+symbol_in: #F2C86B
+symbol_out: #7A5320
+context_menu: hollow_rectangle:#D8A441 + #F817121F; padding=1
+quest_view_background: hollow_rectangle:#D8A441 + #FA1B1526; padding=1
+quest_view_border: #7A5320
+quest_view_title: #F2C86B
+tasks_text_color: #B79BE8
+rewards_text_color: #F2C86B
+quest_completed_color: #FFF2C86B
+quest_started_color: #FFD9C2FF
+quest_not_started_color: #FFFFFFFF
+quest_locked_color: #FF7D7093
+dependency_line_completed_color: #F2C86B
+dependency_line_uncompleted_color: #C89A86C4
+dependency_line_unavailable_color: #785F5180
+dependency_line_requires_color: #C88CFF
+dependency_line_required_for_color: #FFE9A8
+"""
+    for c in CH:
+        if c.key in TLO: t+=f"\n[{c.id}]\nbackground: kubejs:textures/gui/tlo_{TLO[c.key]}.png; tile_size=512\n"
+    zle=set(TLO)-{c.key for c in CH}
+    if zle: print('nieznane rozdzialy w TLO',zle,[c.key for c in CH])
+    import os; os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(t)

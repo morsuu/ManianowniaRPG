@@ -100,7 +100,7 @@
 		{
 			id: "323615530FAA0CFD"
 			icon: {
-				id: "minecraft:white_banner"
+				id: "minecraft:goat_horn"
 				count: 1
 			}
 			tasks: [

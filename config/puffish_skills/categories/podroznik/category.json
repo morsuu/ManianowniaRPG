@@ -14,7 +14,12 @@
    "item": "minecraft:compass"
   }
  },
- "background": "minecraft:textures/block/stripped_spruce_log.png",
+ "background": {
+  "texture": "kubejs:textures/gui/tlo_las.png",
+  "width": 512,
+  "height": 512,
+  "position": "tile"
+ },
  "unlocked_by_default": true,
  "starting_points": 1,
  "exclusive_root": false

@@ -1,0 +1,67 @@
+[*]
+background: kubejs:textures/gui/tlo_fiolet.png; tile_size=512
+chapter_panel_background: hollow_rectangle:#D8A441 + #F217121F; padding=1
+key_reference_background: #F217121F
+selected_chapter_highlight_1: #70D8A441
+selected_chapter_highlight_2: #30D8A441
+text_color: #ECE6F5
+hover_text_color: #FFE9A8
+disabled_text_color: #8D82A3
+widget_border: #7A5320
+widget_background: #552A2138
+symbol_in: #F2C86B
+symbol_out: #7A5320
+context_menu: hollow_rectangle:#D8A441 + #F817121F; padding=1
+quest_view_background: hollow_rectangle:#D8A441 + #FA1B1526; padding=1
+quest_view_border: #7A5320
+quest_view_title: #F2C86B
+tasks_text_color: #B79BE8
+rewards_text_color: #F2C86B
+quest_completed_color: #FFF2C86B
+quest_started_color: #FFD9C2FF
+quest_not_started_color: #FFFFFFFF
+quest_locked_color: #FF7D7093
+dependency_line_completed_color: #F2C86B
+dependency_line_uncompleted_color: #C89A86C4
+dependency_line_unavailable_color: #785F5180
+dependency_line_requires_color: #C88CFF
+dependency_line_required_for_color: #FFE9A8
+
+[1FD53BF7DF7FCB47]
+background: kubejs:textures/gui/tlo_las.png; tile_size=512
+
+[5D300328065BE180]
+background: kubejs:textures/gui/tlo_morze.png; tile_size=512
+
+[5F775041268B266C]
+background: kubejs:textures/gui/tlo_pieklo.png; tile_size=512
+
+[13EE90EA659316E5]
+background: kubejs:textures/gui/tlo_niebo.png; tile_size=512
+
+[797EDBD9678A69F3]
+background: kubejs:textures/gui/tlo_pustka.png; tile_size=512
+
+[1854B10E001F9BF2]
+background: kubejs:textures/gui/tlo_pustka.png; tile_size=512
+
+[371E4E11DDDF6CB0]
+background: kubejs:textures/gui/tlo_zloto.png; tile_size=512
+
+[32B892DB4728D05D]
+background: kubejs:textures/gui/tlo_zloto.png; tile_size=512
+
+[10FBBE6688B9B08B]
+background: kubejs:textures/gui/tlo_zloto.png; tile_size=512
+
+[5D56D9CC85F16EF1]
+background: kubejs:textures/gui/tlo_zloto.png; tile_size=512
+
+[1CFE40E2F8979B7D]
+background: kubejs:textures/gui/tlo_zloto.png; tile_size=512
+
+[313FD5C982569C7E]
+background: kubejs:textures/gui/tlo_morze.png; tile_size=512
+
+[1352F9D8083162D0]
+background: kubejs:textures/gui/tlo_las.png; tile_size=512

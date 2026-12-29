@@ -14,7 +14,12 @@
    "item": "wizards:staff_fire"
   }
  },
- "background": "minecraft:textures/block/deepslate_bricks.png",
+ "background": {
+  "texture": "kubejs:textures/gui/tlo_pieklo.png",
+  "width": 512,
+  "height": 512,
+  "position": "tile"
+ },
  "unlocked_by_default": false,
  "starting_points": 1,
  "exclusive_root": false
