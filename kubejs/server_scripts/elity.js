@@ -33,7 +33,7 @@ EntityEvents.death(e => {
   if (!id) return
   let p = e.source.actual && e.source.actual.isPlayer() ? e.source.actual : null
   if (!p) return
-  let d = dane(p.server, p.uuid.toString()), pr = id === 'prastary', n = pr ? 3 : 4 + Math.floor(Math.random() * 5)
+  let d = dane(p.server, p.uuid.toString()), pr = id === 'prastary', n = Math.max(1, Math.round((pr ? 3 : 4 + Math.floor(Math.random() * 5)) * (1 + SZCZ_MONETY * szczescie(p))))
   d.putInt('elity', d.getInt('elity') + 1)
   x.block.popItem(Item.of(pr ? 'lightmanscurrency:coin_iron' : 'lightmanscurrency:coin_copper', n))
   if (pr) x.block.popItem(Item.of('minecraft:experience_bottle', 4))

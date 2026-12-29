@@ -175,6 +175,13 @@
 		""
 		"Na przykład Paladyn staje się Obrońcą albo Mścicielem, a Wiedźmin wybiera szkołę."
 	]
+	"task.7CFC205C27D85389.title": "Włącz zwój klasowy"
+	"quest.350581C4C01FD489.title": "Coś za coś"
+	"quest.350581C4C01FD489.quest_desc": [
+		"Zwój klasowy daje dużą premię i małą karę. Każda klasa ma trzy, a działa jeden naraz: prawy klik włącza, a stary wraca do ekwipunku."
+		""
+		"Wypadają z bossów, a od teraz kupisz je też w /sklep. Po każdym akcie sklep dostaje nowy towar."
+	]
 	"task.569E55FD91C4400C.title": "Dobij: Umvuthi"
 	"quest.512491AFF6261507.title": "Ptak słońca"
 	"quest.512491AFF6261507.quest_desc": [
@@ -937,6 +944,13 @@
 		"Wpisz /sklep albo zapytaj kowalkę Dobrawę w obozie. Płacisz prosto z portfela."
 		""
 		"Kupisz tam runy, strzały, jabłka, totem, klejnoty i zwrot punktów. Jest też FTB Ultimine: kupujesz je RAZ i już zawsze kopiesz całe żyły naraz, trzymając ` (klawisz nad Tabem)."
+	]
+	"task.3D65765C6C836297.title": "Rozbij coś u Dobrawy"
+	"quest.3F9971E5D8FDDE64.title": "Nic się nie marnuje"
+	"quest.3F9971E5D8FDDE64.quest_desc": [
+		"Łup nie dla twojej klasy? Zanieś go kowalce Dobrawie i wybierz „Rozbij zbędny sprzęt”."
+		""
+		"Za rzeczy z lochów i od bossów (te z poziomem) dostajesz monety i materiały. Za zwykły, wykuty sprzęt tylko trochę materiałów. Paska i założonych rzeczy Dobrawa nie rusza."
 	]
 	"task.525EE6BC20942CFF.title": "Rozumiem"
 	"quest.5AD449A0769C6EF6.title": "Podróże za monety"

@@ -31,6 +31,21 @@ const szukajPlacu = (l, sx, sz) => {
   }
   return naj && naj.r <= 5 ? naj : null
 }
+const postawPostacie = (k, x, y, z) => {
+  // poprzednie postacie (po przestawieniu obozu) znikaja, nowe dostaja znacznik
+  ;[['humanoid/kapitan', 0, 2], ['humanoid_slim/kowalka', 3, -2], ['humanoid_slim/mira', -2, -3]].forEach(n => {
+    let gdzie = `${x + n[1] + 0.5} ${y} ${z + n[2] + 0.5}`
+    k(`easy_npc preset import_new data manianownia:easy_npc/preset/${n[0]}.npc.snbt ${gdzie}`)
+    k(`execute positioned ${gdzie} run tag @e[type=easy_npc:${n[0].split('/')[0]},distance=..1.5] add mrpg_oboz`)
+  })
+}
+// po zmianie rozmow w paczce postacie w gotowym obozie trzeba wstawic od nowa (Easy NPC trzyma stara kopie w swiecie)
+const odswiezPostacie = s => {
+  let d = obozDane(s); if (!d.getBoolean('jest') || d.getString('postacie') === WERSJA_POSTACI) return
+  let x = d.getInt('x'), y = d.getInt('y'), z = d.getInt('z'), wym = d.getString('dim') || 'minecraft:overworld', k = c => s.runCommandSilent('execute in ' + wym + ' run ' + c)
+  d.putString('postacie', WERSJA_POSTACI); k(`forceload add ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
+  s.scheduleInTicks(60, () => { k(`kill @e[tag=mrpg_oboz]`); postawPostacie(k, x, y, z); k(`forceload remove ${x - 5} ${z - 5} ${x + 5} ${z + 5}`) })
+}
 const postawOboz = (s, l, x, y, z) => {
   let k = c => s.runCommandSilent('execute in ' + l.dimension + ' run ' + c)
   let b = (dx, dy, dz, id) => k(`setblock ${x + dx} ${y + dy} ${z + dz} ${id}`)
@@ -57,14 +72,9 @@ const postawOboz = (s, l, x, y, z) => {
   })
   ;[[-4, 4], [4, 4]].forEach(q => { b(q[0], 0, q[1], 'spruce_fence'); b(q[0], 1, q[1], 'spruce_fence'); b(q[0], 2, q[1], 'lantern') })
   b(-3, 0, 4, 'purple_banner[rotation=0]'); b(3, 0, 4, 'purple_banner[rotation=0]')
-  // poprzednie postacie (po przestawieniu obozu) znikaja, nowe dostaja znacznik
-  ;[['humanoid/kapitan', 0, 2], ['humanoid_slim/kowalka', 3, -2], ['humanoid_slim/mira', -2, -3]].forEach(n => {
-    let gdzie = `${x + n[1] + 0.5} ${y} ${z + n[2] + 0.5}`
-    k(`easy_npc preset import_new data manianownia:easy_npc/preset/${n[0]}.npc.snbt ${gdzie}`)
-    k(`execute positioned ${gdzie} run tag @e[type=easy_npc:${n[0].split('/')[0]},distance=..1.5] add mrpg_oboz`)
-  })
+  postawPostacie(k, x, y, z)
   k(`forceload remove ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
-  let d = obozDane(s); d.putBoolean('jest', true); d.putInt('x', x); d.putInt('y', y); d.putInt('z', z)
+  let d = obozDane(s); d.putBoolean('jest', true); d.putInt('x', x); d.putInt('y', y); d.putInt('z', z); d.putString('postacie', WERSJA_POSTACI); d.putString('dim', String(l.dimension))
 }
 const gdzieOboz = p => {
   let d = obozDane(p.server)
@@ -73,6 +83,7 @@ const gdzieOboz = p => {
 }
 PlayerEvents.loggedIn(e => {
   let s = e.server, d = obozDane(s)
+  odswiezPostacie(s)
   if (d.getBoolean('jest') || d.getInt('proby') >= 3) return
   s.scheduleInTicks(60, () => {
     if (d.getBoolean('jest')) return

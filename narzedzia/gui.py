@@ -63,11 +63,11 @@ def siatka(kol,wie):
     for r in range(wie):
         for c in range(kol): x,y=c*18,r*18; d.rectangle((x,y,x+17,y+17),fill=hx('221a2e'),outline=ZC); d.line((x+1,y+1,x+16,y+1),fill=CIEN); d.line((x+1,y+1,x+1,y+16),fill=CIEN)
     return im
-glif('siatka',siatka(7,3),35)
+glif('siatka',siatka(7,3),35); glif('siatka9',siatka(9,3),35); glif('siatka1',siatka(1,1),53)
 SP={}
 for i,n in enumerate((1,2,4,8,16,32,64,128,256)): SP[-n]=chr(0xE100+i); SP[n]=chr(0xE110+i)
 json.dump({'providers':[{'type':'space','advances':{v:k for k,v in SP.items()}}]+PR},open(A+'font/gui.json','w',encoding='utf-8'))
-VF=json.load(open(MC+'font/include/default.json'))['providers']; LINIE=[7,20,30,40,50,60,70,84,107,112,116]
+VF=json.load(open(MC+'font/include/default.json'))['providers']; LINIE=[7,20,30,40,50,60,70,84,94,107,112,116]
 for y in LINIE:
     ps=[{'type':'space','advances':{' ':4}}]
     for p in VF: q=dict(p); q['ascent']=p['ascent']-(y-6); ps.append(q)
@@ -134,6 +134,8 @@ for k in KL:
         s.tekst(t,0,y,JASNY,max(6+sz(t)/2,min(170-sz(t)/2,16+18*UKL[k][p])))
     STR['pod_'+k]=s
 s=Strona(); s.tekst('Sklep Manianowni',0,7,ZLOTY,88); s.tekst('Kliknij towar, żeby kupić',0,20,SZARY,88); s.glif('siatka',25); s.tekst('Płacisz z portfela',0,107,JASNY,88); STR['sklep']=s
+s=Strona(); s.tekst('Zwoje klasowe',0,7,ZLOTY,88); s.tekst('Trzy zwoje twojej klasy',0,20,SZARY,88); [s.glif('siatka1',43+36*i) for i in range(3)]; s.tekst('Coś za coś. Działa jeden naraz.',0,84,JASNY,88); STR['zwoje']=s
+s=Strona(); s.tekst('Rozbijanie sprzętu',0,7,ZLOTY,88); s.tekst('Kliknij, co mam rozbić',0,20,SZARY,88); s.glif('siatka9',7); s.tekst('» Zaznacz sprzęt innych klas «',0,94,ZLOTY,88); s.glif('nie',7); s.tekst('Zamknij',0,112,JASNY,34); s.glif('tak',79); s.tekst('Rozbij!',0,112,'ffffff',124); STR['rozbij']=s
 D={'strony':{k:v.seg for k,v in STR.items()},'klasy':{k:{'nazwa':v[0],'opis':v[3]} for k,v in KL.items()},'pod':{k:{'nazwa':v[0],'opis':v[2]} for k,v in PD.items()},'uklad':UKL}
 open('kubejs/server_scripts/a_dane_gui.js','w',encoding='utf-8').write('// Generowane przez narzedzia/gui.py\nconst GUI = '+json.dumps(D,ensure_ascii=True)+'\n')
 R=['// Generowane przez narzedzia/gui.py: niewidoczne w EMI ikony okien',"StartupEvents.registry('item', e => {","  e.create('ui_pusty').texture('kubejs:item/ui_pusty')"]

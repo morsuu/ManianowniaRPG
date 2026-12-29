@@ -1,7 +1,7 @@
-import json,os,hashlib,shutil
+import re,json,os,hashlib,shutil
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 V=lambda n:set(json.load(open(f'narzedzia/dane/zrzut_{n}.json'))['v'])
-ITEMS=V('item')|{'kubejs:klucz_domu'}; STR=V('structure'); ENT=V('entity'); BIO=V('biome'); BOSS=json.load(open('narzedzia/dane/bossowie.json')); BLAD=[]
+ITEMS=V('item')|{'kubejs:klucz_domu'}|{'kubejs:zwoj_'+x for x in re.findall(r'^  (\w+): \{ k:',open('kubejs/startup_scripts/zwoje.js',encoding='utf-8').read(),re.M)}; STR=V('structure'); ENT=V('entity'); BIO=V('biome'); BOSS=json.load(open('narzedzia/dane/bossowie.json')); BLAD=[]
 OUT='config/ftbquests/quests'; LANG={}; GR=[]; CH=[]; WSZ={}
 def hid(s): return ('%016X'%(int(hashlib.sha256(s.encode()).hexdigest()[:16],16)&0x7FFFFFFFFFFFFFFF|0x1000000000000000))
 def it(i,n=1):

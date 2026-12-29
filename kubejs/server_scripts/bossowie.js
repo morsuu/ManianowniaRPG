@@ -39,17 +39,19 @@ const daj = (p, id, poziom, opis) => {
   p.tell(Text.of('  ◆ ').gold().append(st.hoverName).append(Text.of(poziom > 0 ? '  (poziom ' + poziom + ')' : '').aqua()).append(Text.of(opis || '').lightPurple()))
   return st
 }
+const lupZwoj = (p, baza) => { let z = klasaGracza(p) == '' || !szansa(p, baza) ? null : losowyZwoj(p); if (z) { p.give(Item.of('kubejs:zwoj_' + z)); p.tell(Text.of('  ◆ ' + ZW[z].nazwa).lightPurple()) } }
 const lupZBossa = (p, b) => {
   const k = klasaGracza(p), t = TIER[b.akt][Math.random() < 0.65 ? 0 : 1]
   p.tell(Text.of('Twój łup: ' + b.nazwa).gold().bold())
   const bron = Math.random() < 0.45
   const id = k == 'wiedzmin' && !bron ? zbrojaWiedzmina(p, b.akt) : sprzet(k, t, bron ? 'weapons' : 'armors') || sprzet(k, t, bron ? 'armors' : 'weapons') || sprzet(k, 'tier_2', 'weapons')
   daj(p, id, b.poziom)
-  if (Math.random() < 0.35) daj(p, losuj(zTagu((b.akt >= 5 ? 'tier_4' : b.akt >= 3 ? 'tier_3' : b.akt == 2 ? 'tier_2' : 'tier_1') + '_accessories')), 0)
-  if (b.akt >= 4 && Math.random() < (b.akt == 5 ? 0.2 : 0.12)) daj(p, sprzet(k, 'tier_5', 'weapons'), b.poziom, '  UNIKAT!')
+  if (szansa(p, 0.35)) daj(p, losuj(zTagu((b.akt >= 5 ? 'tier_4' : b.akt >= 3 ? 'tier_3' : b.akt == 2 ? 'tier_2' : 'tier_1') + '_accessories')), 0)
+  if (b.akt >= 4 && szansa(p, b.akt == 5 ? 0.2 : 0.12)) daj(p, sprzet(k, 'tier_5', 'weapons'), b.poziom, '  UNIKAT!')
   const n = b.akt >= 3 ? 2 : 1
   p.give(Item.of('kubejs:odlamek_duszy', n))
   p.tell(Text.of('  ◆ Odłamek duszy x' + n).aqua())
+  lupZwoj(p, b.maly ? 0.05 : 0.14)
 }
 
 // ---------- mityczne ----------
@@ -79,10 +81,11 @@ const lupMityczny = (p, id) => {
   p.tell(Text.of('Mityczny łup: ' + m.nazwa).lightPurple().bold())
   const n = 1 + (Math.random() < 0.4 ? 1 : 0)
   p.give(Item.of('kubejs:esencja_mityczna', n)); p.tell(Text.of('  ◆ Mityczna esencja x' + n).lightPurple())
-  if (Math.random() < 0.4) daj(p, sprzet(k, 'tier_5', 'weapons'), 9, '  UNIKAT!')
+  if (szansa(p, 0.4)) daj(p, sprzet(k, 'tier_5', 'weapons'), 9, '  UNIKAT!')
   else if (k == 'wiedzmin') daj(p, zbrojaWiedzmina(p, 6), 9)
   else daj(p, sprzet(k, 'tier_3', Math.random() < 0.5 ? 'armors' : 'weapons'), 9)
-  if (Math.random() < 0.35) daj(p, losuj(zTagu('tier_4_accessories')), 0)
+  if (szansa(p, 0.35)) daj(p, losuj(zTagu('tier_4_accessories')), 0)
+  lupZwoj(p, 0.4)
 }
 
 // kto trafil bossa (wlasnorecznie, czarem albo przyzwanym stworem)

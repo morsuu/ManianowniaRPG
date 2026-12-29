@@ -60,6 +60,7 @@ const sprawdzTytuly = p => {
 const wyslijKarte = p => {
   let d = dane(p.server, p.uuid.toString()), kid = d.getString('klasa'), pr = [], t = zostaloDomu(p), akt = TYTULY[d.getString('tytul')]
   if (akt) pr.push('Tytuł «' + akt.nazwa + '»: ' + akt.opis)
+  let zw = daneZwoju(p); if (zw !== '') pr.push(ZW[zw].nazwa + ': ' + ZW[zw].plus + ', ' + ZW[zw].minus)
   if (t > 0) pr.push('Premia domu: jeszcze ' + czasTxt(Math.ceil(t / 1200)))
   if (p.tags.contains('ultimine')) pr.push('FTB Ultimine: kupione')
   let o = { ultimine: p.tags.contains('ultimine'), naglowek: kid === '' ? '' : (d.getString('pod') === '' ? KLASY[kid].nazwa : KLASY[kid].pod[d.getString('pod')]) + ', poziom ' + poziomPostaci(p, d), aktywny: d.getString('tytul'), premie: pr,
@@ -68,7 +69,7 @@ const wyslijKarte = p => {
   p.sendData('manianownia', { j: JSON.stringify(o) })
   return 1
 }
-PlayerEvents.tick(e => { if (e.player.tickCount % 100 == 23 && !e.player.level.isClientSide()) sprawdzTytuly(e.player) })
+PlayerEvents.tick(e => { if (e.player.tickCount % 100 == 23 && !e.player.level.isClientSide()) { sprawdzTytuly(e.player); sprawdzTowar(e.player) } })
 PlayerEvents.loggedIn(e => e.server.scheduleInTicks(20, () => { zalozPremieTytulu(e.player); wyslijKarte(e.player) }))
 PlayerEvents.respawned(e => e.server.scheduleInTicks(2, () => zalozPremieTytulu(e.player)))
 ServerEvents.commandRegistry(e => {

@@ -1,5 +1,5 @@
 """Postacie obozu (Easy NPC): generuje presety z rozmowami zaleznymi od postepu gracza (tagi). Uzycie: python3 narzedzia/postacie.py"""
-import json,os
+import json,os,hashlib
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT='kubejs/data/manianownia/easy_npc/preset'
 def snbt(o):
@@ -90,7 +90,7 @@ postac('kapitan','humanoid','KNIGHT_02','Kapitan Bogusz','#F2C86B',(1201,2044,-7
 # ===== KOWALKA: sprzet i naprawa =====
 NAPRAWA=guzik('napraw','Napraw (4 żel. monety)',[KONIEC,komenda('/rpg napraw @initiator')])
 DOM=guzik('dom','Znasz się na domach?',do('dom')); MAG=guzik('magazyn','Gdzie trzymać łupy?',do('magazyn'))
-ST=[NAPRAWA,guzik('sklep','Pokaż towar',[KONIEC,komenda('/rpg okno_sklep @initiator')]),DOM,MAG,PA()]
+ST=[NAPRAWA,guzik('sklep','Pokaż towar',[KONIEC,komenda('/rpg okno_sklep @initiator')]),guzik('rozbij','Rozbij zbędny sprzęt',[KONIEC,komenda('/rpg okno_rozbij @initiator')]),DOM,MAG,PA()]
 K=[dialog('zelazo','Dobrawa, kowalka. Na początek żelazo, i to dużo.\n\nZbroja twojej klasy jest lepsza od zwykłej: wpisz jej nazwę w okienku EMI po prawej, a zobaczysz recepturę.',ST,60,etap('kowalka','zelazo',U(BM+'lich'))),
  dialog('diament','Żelazo już ci nie wystarczy. Teraz diament: zbroja i broń klasy z drugiego poziomu.\n\nRunę albo klejnot włożysz w gniazdo. Zawsze to parę procent więcej.',ST,50,etap('kowalka','diament',U(CT+'ancient_remnant'))),
  dialog('netheryt','Na piekło tylko netheryt. Szukaj pradawnych szczątków nisko, koło poziomu 15.\n\nPodnieś nim zbroję klasy na stole kowalskim.',ST,40,etap('kowalka','netheryt',U(CT+'ignis'))),
@@ -109,7 +109,7 @@ M=[dialog('wybor','Rozdarcie zostawiło ślad w każdym z nas. W tobie widzę si
  dialog('drzewka','Naciśnij K. Masz drzewko klasy, Podróżnika, a później także podklasy.\n\nPunktów jest mniej niż umiejętności, więc wybieraj to, czym naprawdę grasz.',[PA('Rozumiem')]),
  dialog('zwrot','Wszystkie punkty wrócą do ciebie i rozdasz je od nowa. Klasa zostaje ta sama.\n\nKosztuje to pięć żelaznych monet.',[guzik('tak','Zróbmy to',[KONIEC,komenda('/rpg zwrot_platny @initiator')]),PA('Jednak nie')])]
 postac('mira','humanoid_slim','MAGE_01','Mira','#C79BFF',(1201,2044,-771,3),M)
-open('kubejs/server_scripts/a_dane_postaci.js','w',encoding='utf-8',newline='\n').write('// generuje narzedzia/postacie.py\nconst ETAPY_POSTACI = '+json.dumps(ETAPY)+'\n')
+open('kubejs/server_scripts/a_dane_postaci.js','w',encoding='utf-8',newline='\n').write('// generuje narzedzia/postacie.py\nconst ETAPY_POSTACI = '+json.dumps(ETAPY)+'\nconst WERSJA_POSTACI = '+json.dumps(hashlib.md5(json.dumps([D,K,M],default=str,sort_keys=True).encode()).hexdigest()[:8])+'\n')
 for x in D+K+M:
     for g in x.get('Buttons',[]):
         if len(g['Name'])>23: print('ZA DLUGI GUZIK',g['Name'],len(g['Name']))

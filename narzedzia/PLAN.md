@@ -39,3 +39,12 @@
 - `logi.js`: kubejs/logi/lagi.json (ZACIECIE > 2 s, LAG < 15 TPS przez minutę, PAD po nieczystym zamknięciu), `/rpg lagi`.
 - Rhino: w funkcjach wołanych wiele razy `let`, nie `const`. `java.lang.Runtime` i `getGameTime()` są niedostępne (`level.time`).
 - Na NeoForge nie ma pluginów Bukkit, więc komendy i ekonomia muszą być w paczce.
+
+## 0.9.0: szczęście, rozbijanie, zwoje, towar po aktach
+- Szczęście (`a_szczescie.js`): za punkt +15% szans na rzadki łup bossów, +20% monet z elit, +10% z rozbijania. Vanilla: tylko wędkowanie i garstka skrzyń. Te same liczby są wpisane w `KartaPostaci.java`.
+- Rozbijanie (`rozbij.js`): monety TYLKO za przedmioty z poziomem (Dungeon Difficulty), inaczej dałoby się je wykuwać. Unikaty zaznacza się ręcznie, dają odłamek duszy.
+- Mennica z Lightman's Currency wyłączona (config lightmanscurrency-common.txt): 1 szmaragd = szmaragdowa moneta psuł całą ekonomię.
+- Zwoje (`startup_scripts/zwoje.js`, `a_zwoje.js`): 3 na klasę, premie procentowe liczą się od sprzętu (łuk, zbroja), więc bez niego są zerowe.
+- `sklep.js`: pole `akt` = towar po bossie kończącym akt.
+- Easy NPC trzyma kopię rozmów w świecie: `odswiezPostacie` wstawia postacie od nowa, gdy zmieni się WERSJA_POSTACI.
+- Następne: arena z falami (0.10.0).

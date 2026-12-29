@@ -546,6 +546,46 @@
 			]
 		}
 		{
+			id: "350581C4C01FD489"
+			icon: {
+				id: "kubejs:zwoj_mag_zar"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "gamestage"
+					stage: "ma_zwoj"
+					icon: {
+						id: "kubejs:zwoj_mag_zar"
+						count: 1
+					}
+					id: "7CFC205C27D85389"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_iron"
+						count: 1
+					}
+					count: 5
+					id: "38FCF32C6EB4F8F5"
+				}
+				{
+					type: "xp"
+					xp: 150
+					id: "764ECB944A7FB356"
+				}
+			]
+			optional: true
+			x: 13.200000000000001d
+			y: 1.5d
+			dependencies: [
+				"323F98DB01676D14"
+			]
+		}
+		{
 			id: "5AB9BB400F676809"
 			icon: {
 				id: "minecraft:writable_book"
@@ -580,7 +620,7 @@
 			]
 			optional: true
 			x: 13.200000000000001d
-			y: 1.5d
+			y: -1.5d
 			dependencies: [
 				"323F98DB01676D14"
 			]

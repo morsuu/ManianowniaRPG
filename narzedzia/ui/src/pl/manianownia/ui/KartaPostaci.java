@@ -58,7 +58,7 @@ public class KartaPostaci extends Screen {
     private static final String[] GRUPY = {"Obrona", "Atak", "Magia", "Ruch", "Pozostałe"};
     private static final List<String> PODSTAWA = List.of("minecraft:generic.max_health", "minecraft:generic.armor", "minecraft:generic.armor_toughness", "minecraft:generic.attack_damage", "minecraft:generic.attack_speed", "minecraft:generic.movement_speed", "minecraft:generic.luck", "minecraft:generic.knockback_resistance");
     private static final List<String> UKRYTE = List.of("minecraft:generic.follow_range", "minecraft:generic.flying_speed", "minecraft:zombie.spawn_reinforcements", "neoforge:nametag_distance", "neoforge:creative_flight", "minecraft:generic.scale", "minecraft:generic.gravity");
-    private static final Map<String, String> ZRODLA = Map.of("manianownia:tytul", "Tytuł", "minecraft:base_attack_damage", "Broń w ręce", "minecraft:base_attack_speed", "Broń w ręce", "minecraft:sprinting", "Sprint");
+    private static final Map<String, String> ZRODLA = Map.of("manianownia:tytul", "Tytuł", "manianownia:zwoj", "Zwój klasowy", "minecraft:base_attack_damage", "Broń w ręce", "minecraft:base_attack_speed", "Broń w ręce", "minecraft:sprinting", "Sprint");
 
     private static int grupa(String id) {
         if (id.contains("spell") || id.contains("witcher_rpg") || id.contains("intensity")) return 2;
@@ -103,6 +103,10 @@ public class KartaPostaci extends Screen {
                     double il = m.amount(); String t = m.operation() == AttributeModifier.Operation.ADD_VALUE ? (il > 0 ? "+" : "") + liczba(il) : proc(il * 100);
                     d.add(Component.literal(t + "  ").withColor(il >= 0 ? ZIEL : 0xFFE07070).append(Component.literal(zrodlo(m.id().toString())).withColor(SZARY)));
                     if (d.size() > 14) { d.add(Component.literal("...").withColor(SZARY)); break; }
+                }
+                if (id.equals("minecraft:generic.luck")) {
+                    d.add(Component.literal("Każdy punkt daje:").withColor(ZJ));
+                    for (String t : new String[]{"+15% szans na rzadki łup z bossów", "+20% monet ze wzmocnionych (★)", "+10% za rozbijanie sprzętu", "ok. +2 pkt proc. na skarb przy wędkowaniu"}) d.add(Component.literal(t).withColor(SZARY));
                 }
                 String s = id.equals("minecraft:generic.max_health") ? liczba(Math.ceil(p.getHealth())) + " / " + liczba(v) : wartosc(id, v, a.getBaseValue(), dom);
                 g.get(grupa(id)).add(new Wiersz(Component.translatable(h.value().getDescriptionId()), s, zmiana ? ZIEL : JASNY, d, false));
