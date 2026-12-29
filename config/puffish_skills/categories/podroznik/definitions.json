@@ -1,0 +1,383 @@
+{
+ "start": {
+  "title": "Podróżnik",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:compass"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wspólne drzewko dla każdej klasy.",
+   "color": "gray"
+  },
+  "size": 1.15
+ },
+ "zdr1": {
+  "title": "Krzepa",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:apple"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "zdr2": {
+  "title": "Hart ducha",
+  "description": {
+   "text": "+4 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": "task",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "panc": {
+  "title": "Gruba skóra",
+  "description": {
+   "text": "+2 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_chestplate"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "odrz": {
+  "title": "Mocne nogi",
+  "description": {
+   "text": "+0.1 odporności na odrzut",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:anvil"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "value": 0.1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "ruch": {
+  "title": "Piechur",
+  "description": {
+   "text": "+4% szybkości ruchu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "upad": {
+  "title": "Kocie łapy",
+  "description": {
+   "text": "+3 bezpiecznej wysokości upadku",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "oddech": {
+  "title": "Nurek",
+  "description": {
+   "text": "+1 zapasu powietrza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:turtle_helmet"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "rol1": {
+  "title": "Zwinność",
+  "description": {
+   "text": "+10% odnawiania przewrotu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "combat_roll:recharge",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rol2": {
+  "title": "Akrobata",
+  "description": {
+   "text": "+0.5 dystansu przewrotu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:phantom_membrane"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "combat_roll:distance",
+     "value": 0.5,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "rol3": {
+  "title": "Drugi oddech",
+  "description": {
+   "text": "+1 dodatkowy przewrót",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wind_charge"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "combat_roll:count",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "kop1": {
+  "title": "Górnik",
+  "description": {
+   "text": "+8% szybkości kopania",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_pickaxe"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "kop2": {
+  "title": "Mistrz kilofa",
+  "description": {
+   "text": "+12% szybkości kopania",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_pickaxe"
+   }
+  },
+  "frame": "task",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "zasieg": {
+  "title": "Budowniczy",
+  "description": {
+   "text": "+1 zasięgu budowania",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bricks"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "szcz": {
+  "title": "Poszukiwacz skarbów",
+  "description": {
+   "text": "+1 szczęścia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "frame": "task",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ }
+}

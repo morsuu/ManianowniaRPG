@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Łotrzyk",
+  "description": {
+   "text": "+3% szybkości ataku",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:iron_dagger"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "b1": {
+  "title": "Szybkie ręce",
+  "description": {
+   "text": "+3% szybkości ataku",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:iron_dagger"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": "Czułe punkty",
+  "description": {
+   "text": "+2% szansy na krytyk",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spider_eye"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "rogue_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/rogue_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/rogue_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shock_powder.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shock_powder.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shock_powder.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/slice_and_dice.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/slice_and_dice.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/slice_and_dice.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rogue_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/rogue_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "rogue_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.rogue_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "rogue_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/rogue_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "szczyt": {
+  "title": "Cień",
+  "description": {
+   "text": "+10% obrażeń krytycznych\n+4% szybkości ruchu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:diamond_sickle"
+   }
+  },
+  "frame": "challenge",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ }
+}

@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Łucznik",
+  "description": {
+   "text": "+3% obrażeń dystansowych",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "archers:composite_longbow"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "b1": {
+  "title": "Celność",
+  "description": {
+   "text": "+3% obrażeń dystansowych",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:arrow"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": "Szybki naciąg",
+  "description": {
+   "text": "+3% szybkości naciągu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "archer_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/archer_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/archer_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/power_shot.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/power_shot.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/power_shot.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/entangling_roots.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/entangling_roots.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/entangling_roots.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/archer_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "archer_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/archer_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "szczyt": {
+  "title": "Sokole oko",
+  "description": {
+   "text": "+6% obrażeń dystansowych\n+3% szansy na krytyk",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "archers:royal_longbow"
+   }
+  },
+  "frame": "challenge",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "critical_strike:chance",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ }
+}

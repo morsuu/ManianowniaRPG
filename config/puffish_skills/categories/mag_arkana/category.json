@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Mag arkanów",
+  "color": "light_purple",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa maga. Potężniejsze czary jednej szkoły.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "wizards:staff_arcane"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

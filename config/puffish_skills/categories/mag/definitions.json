@@ -1,0 +1,1207 @@
+{
+ "start": {
+  "title": "Mag",
+  "description": {
+   "text": "+3% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "wizards:wand_novice"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "arcane_b": {
+  "title": "Arkana",
+  "description": {
+   "text": "+5% mocy arkanów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "wizards:wand_arcane"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:arcane",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "arcane_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/arcane_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/arcane_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_missile.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_missile.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_missile.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_explosion.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_explosion.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/arcane_explosion.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "arcane_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/arcane_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ },
+ "arcane_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/arcane_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ },
+ "fire_b": {
+  "title": "Ogień",
+  "description": {
+   "text": "+5% mocy ognia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "wizards:wand_fire"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:fire",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "fire_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/fire_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/fire_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_breath.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_breath.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_breath.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_slash.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_slash.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/fire_slash.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "fire_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/fire_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ },
+ "fire_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.fire_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "fire_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/fire_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:fire_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ },
+ "frost_b": {
+  "title": "Mróz",
+  "description": {
+   "text": "+5% mocy mrozu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "wizards:wand_frost"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:frost",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "frost_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/frost_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/frost_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_nova.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_nova.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_nova.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_spikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_spikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "wizards:textures/spell/frost_spikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/frost_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ },
+ "frost_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.frost_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "frost_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/frost_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:frost_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu z tej szkoły.",
+   "color": "red"
+  }
+ }
+}

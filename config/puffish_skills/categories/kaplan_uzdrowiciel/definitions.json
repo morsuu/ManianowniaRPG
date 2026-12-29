@@ -1,0 +1,456 @@
+{
+ "start": {
+  "title": "Uzdrowiciel",
+  "description": {
+   "text": "+4% mocy leczenia i światła",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glistering_melon_slice"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+4% mocy leczenia i światła",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+3% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "priest_tier_3_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_3_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_3_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/priest_tier_3_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_3_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_3_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_3_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_3_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/circle_of_healing.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_3_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_3_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_3_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_3_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/circle_of_healing.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_3_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_3_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_3_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_3_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/circle_of_healing.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_3_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_4_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_4_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_4_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/lightwell.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_4_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_4_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_4_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_4_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/lightwell.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_4_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "priest_tier_4_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.priest_tier_4_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "priest_tier_4_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/lightwell.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:priest_tier_4_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+4% mocy leczenia i światła",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_apple"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+3% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Cud",
+  "description": {
+   "text": "+18% mocy leczenia i światła\n+5% szansy na krytyk czarem",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.18,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:critical_chance",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

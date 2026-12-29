@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Władca bestii",
+  "description": {
+   "text": "+2% obrażeń dystansowych\n+2% szybkości naciągu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bone"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+2% obrażeń dystansowych\n+2% szybkości naciągu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_stew"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "archer_tier_3_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_3_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_3_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/archer_tier_3_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_3_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_3_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_3_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_3_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/spirit_wolf.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_3_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_3_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_3_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_3_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/spirit_wolf.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_3_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_3_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_3_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_3_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/spirit_wolf.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_3_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_4_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_4_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_4_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/rain_of_arrows.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_4_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_4_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_4_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_4_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/rain_of_arrows.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_4_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "archer_tier_4_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.archer_tier_4_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "archer_tier_4_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "archers:textures/spell/rain_of_arrows.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:archer_tier_4_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+2% obrażeń dystansowych\n+2% szybkości naciągu",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_stew"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Alfa stada",
+  "description": {
+   "text": "+12% szybkości naciągu\n+6% obrażeń dystansowych",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wolf_armor"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:haste",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "ranged_weapon:damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

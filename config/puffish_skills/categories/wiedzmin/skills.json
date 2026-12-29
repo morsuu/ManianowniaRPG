@@ -1,0 +1,73 @@
+{
+ "start": {
+  "definition": "start",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "miecz": {
+  "definition": "miecz",
+  "x": -45,
+  "y": 35
+ },
+ "znaki": {
+  "definition": "znaki",
+  "x": 45,
+  "y": 35
+ },
+ "sunder": {
+  "definition": "sunder",
+  "x": -90,
+  "y": 70
+ },
+ "krwaw": {
+  "definition": "krwaw",
+  "x": 90,
+  "y": 70
+ },
+ "szybki": {
+  "definition": "szybki",
+  "x": -50,
+  "y": 110
+ },
+ "silny": {
+  "definition": "silny",
+  "x": -72,
+  "y": 148
+ },
+ "rend": {
+  "definition": "rend",
+  "x": -28,
+  "y": 148
+ },
+ "igni": {
+  "definition": "igni",
+  "x": 50,
+  "y": 110
+ },
+ "aard": {
+  "definition": "aard",
+  "x": 28,
+  "y": 148
+ },
+ "quen": {
+  "definition": "quen",
+  "x": 72,
+  "y": 148
+ },
+ "noga": {
+  "definition": "noga",
+  "x": -36,
+  "y": 190
+ },
+ "ogien": {
+  "definition": "ogien",
+  "x": 36,
+  "y": 190
+ },
+ "szczyt": {
+  "definition": "szczyt",
+  "x": 0,
+  "y": 230
+ }
+}

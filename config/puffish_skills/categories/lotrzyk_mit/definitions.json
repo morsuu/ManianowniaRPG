@@ -1,0 +1,156 @@
+{
+ "iskra": {
+  "title": "Mityczna iskra",
+  "description": {
+   "text": "+4 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "frame": "goal",
+  "cost": 0,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "size": 1.2
+ },
+ "niesmiertelny": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.arcane_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "arcane_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/arcane_tier_2_passive_2.png"
+   }
+  },
+  "frame": "challenge",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:arcane_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "size": 1.3,
+  "extra_description": {
+   "text": "Wybór mityczny: możesz mieć tylko jedną.",
+   "color": "light_purple"
+  }
+ },
+ "dwie_sciezki": {
+  "title": "Dwie ścieżki",
+  "description": {
+   "text": "Oszukujesz śmierć, a unik może odnowić wszystkie umiejętności: pasywki obu podklas naraz.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/rogue_tier_3_passive_1.png"
+   }
+  },
+  "frame": "challenge",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:rogue_tier_3_passive_1",
+        "skill_tree_rpgs:rogue_tier_3_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "size": 1.3,
+  "extra_description": {
+   "text": "Wybór mityczny: możesz mieć tylko jedną.",
+   "color": "light_purple"
+  }
+ },
+ "potega": {
+  "title": "Szczyt potęgi",
+  "description": {
+   "text": "+15% obrażeń wręcz\n+10% szybkości ataku\n+15% obrażeń krytycznych",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:dragon_head"
+   }
+  },
+  "frame": "challenge",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.3,
+  "extra_description": {
+   "text": "Wybór mityczny: możesz mieć tylko jedną.",
+   "color": "light_purple"
+  }
+ }
+}

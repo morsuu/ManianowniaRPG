@@ -1,0 +1,34 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "iskra",
+    "niesmiertelny"
+   ],
+   [
+    "iskra",
+    "dwie_sciezki"
+   ],
+   [
+    "iskra",
+    "potega"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": [
+   [
+    "niesmiertelny",
+    "dwie_sciezki"
+   ],
+   [
+    "niesmiertelny",
+    "potega"
+   ],
+   [
+    "dwie_sciezki",
+    "potega"
+   ]
+  ]
+ }
+}

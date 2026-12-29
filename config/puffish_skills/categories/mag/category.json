@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Mag",
+  "color": "aqua",
+  "bold": true
+ },
+ "description": {
+  "text": "Trzy szkoły magii. Mieszaj albo idź w jedną, podklasa pogłębi wybraną.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "wizards:staff_wizard"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

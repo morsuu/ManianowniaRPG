@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Berserker",
+  "color": "red",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Wojownik.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "rogues:golden_double_axe"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

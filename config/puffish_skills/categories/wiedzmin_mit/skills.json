@@ -1,0 +1,23 @@
+{
+ "iskra": {
+  "definition": "iskra",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "niesmiertelny": {
+  "definition": "niesmiertelny",
+  "x": -60,
+  "y": 60
+ },
+ "dwie_sciezki": {
+  "definition": "dwie_sciezki",
+  "x": 0,
+  "y": 75
+ },
+ "potega": {
+  "definition": "potega",
+  "x": 60,
+  "y": 60
+ }
+}

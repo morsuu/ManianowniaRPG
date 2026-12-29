@@ -1,0 +1,473 @@
+{
+ "start": {
+  "title": "Szkoła Niedźwiedzia",
+  "description": {
+   "text": "+1 pancerza\n+2% maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:bear_school_medallion"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+1 pancerza\n+2% maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+2% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:dark_steel_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "technika": {
+  "title": "Technika szkoły",
+  "description": {
+   "text": "Otrzymany cios zmniejsza kolejne obrażenia o 20% na 5 s (raz na 45 s).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:bear_school_medallion"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/bear_school_technique"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "str": {
+  "title": "Trening siłowy",
+  "description": {
+   "text": "Ciosy zwiększają obrażenia o 2,5% (do 5 razy).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/strong_attack.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/strength_training"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "und": {
+  "title": "Nieugięty",
+  "description": {
+   "text": "W transie bojowym spadek poniżej 20% zdrowia leczy połowę zdrowia (raz na 20 s).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/battle_trance.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/battle_trance_undying"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "refl": {
+  "title": "Refleks",
+  "description": {
+   "text": "Wiedźmiński refleks blokuje 2 dodatkowe ciosy.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/defensive_witcher_mechanics.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/witcher_reflexes_boost_a"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dis": {
+  "title": "Rozładowanie",
+  "description": {
+   "text": "Uderzenie w tarczę Quen rani atakującego.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/quen.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/quen_discharge"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "expl": {
+  "title": "Wybuchowa tarcza",
+  "description": {
+   "text": "Trafiony Quen odrzuca wrogów.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/quen_active_shield.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/quen_exploding_shield"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "shock": {
+  "title": "Fala uderzeniowa",
+  "description": {
+   "text": "Aard ma 15% szans ogłuszyć na 3 s.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/aard.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/aard_shockwave"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+1 pancerza\n+2% maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+2% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:dark_steel_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Furia niedźwiedzia",
+  "description": {
+   "text": "+12% obrażeń wręcz\n+4 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:honey_block"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.12,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 4,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

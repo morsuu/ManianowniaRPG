@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Wiedźmin",
+  "color": "gold",
+  "bold": true
+ },
+ "description": {
+  "text": "Miecz, znaki i adrenalina. Szkołę odblokowuje kampania.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "witcher_rpg:iron_witcher_sword"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

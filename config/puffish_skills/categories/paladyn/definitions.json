@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Paladyn",
+  "description": {
+   "text": "+4% mocy leczenia i światła",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "paladins:iron_mace"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "b1": {
+  "title": "Modlitwa",
+  "description": {
+   "text": "+4% mocy leczenia i światła",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "paladins:holy_wand"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": "Tarcza wiary",
+  "description": {
+   "text": "+1 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "paladins:iron_kite_shield"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 1,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "paladin_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/paladin_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/paladin_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/flash_heal.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/flash_heal.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/flash_heal.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/blessed_strikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/blessed_strikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "paladins:textures/spell/blessed_strikes.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "paladin_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/paladin_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "paladin_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.paladin_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "paladin_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/paladin_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:paladin_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "szczyt": {
+  "title": "Przysięga",
+  "description": {
+   "text": "+6% mocy leczenia i światła\n+6% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "paladins:golden_mace"
+   }
+  },
+  "frame": "challenge",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:healing",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ }
+}

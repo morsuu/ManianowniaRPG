@@ -1,0 +1,449 @@
+{
+ "start": {
+  "title": "Szkoła Gryfa",
+  "description": {
+   "text": "+5% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:griffin_school_medallion"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+5% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+3% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "technika": {
+  "title": "Technika szkoły",
+  "description": {
+   "text": "Rzucenie znaku skraca odnowienie pozostałych znaków o połowę.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:griffin_school_medallion"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/griffin_school_technique"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "pyro": {
+  "title": "Piroman",
+  "description": {
+   "text": "+20% krytycznych obrażeń Igni.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/igni.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/igni_pyromaniac"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "stream": {
+  "title": "Strumień ognia",
+  "description": {
+   "text": "Igni przypala wrogów na 3 s.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/igni_firestream.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/igni_firestreams"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "whirlw": {
+  "title": "Trąba powietrzna",
+  "description": {
+   "text": "Aard odrzuca 2x mocniej i ma +10% szansy na krytyk.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/aard_sweep.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/aard_whirlwind"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "glyph": {
+  "title": "Naładowane glify",
+  "description": {
+   "text": "Yrden zadaje obrażenia wrogom w kręgu.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/spell_modifiers/yrden_supercharged_glyphs.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/yrden_supercharged_glyphs"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "sust": {
+  "title": "Szerokie glify",
+  "description": {
+   "text": "Krąg Yrden jest większy o 3 bloki.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/yrden.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/yrden_sustained_glyphs"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "bind": {
+  "title": "Wiążące glify",
+  "description": {
+   "text": "Yrden ma 25% szans ogłuszyć nieumarłych na 3 s.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/spell_modifiers/yrden_binding_glyphs.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/yrden_binding_glyphs"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+5% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+3% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:clock"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Arcymistrz znaków",
+  "description": {
+   "text": "+20% mocy znaków\n+8% szybkości czarów",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:end_crystal"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.2,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "spell_power:haste",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

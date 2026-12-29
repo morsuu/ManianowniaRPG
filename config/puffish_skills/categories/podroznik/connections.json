@@ -1,0 +1,73 @@
+{
+ "normal": {
+  "bidirectional": [
+   [
+    "start",
+    "zdr1"
+   ],
+   [
+    "zdr1",
+    "zdr2"
+   ],
+   [
+    "zdr2",
+    "panc"
+   ],
+   [
+    "zdr2",
+    "odrz"
+   ],
+   [
+    "start",
+    "ruch"
+   ],
+   [
+    "ruch",
+    "upad"
+   ],
+   [
+    "upad",
+    "oddech"
+   ],
+   [
+    "start",
+    "rol1"
+   ],
+   [
+    "rol1",
+    "rol2"
+   ],
+   [
+    "rol2",
+    "rol3"
+   ],
+   [
+    "start",
+    "kop1"
+   ],
+   [
+    "kop1",
+    "kop2"
+   ],
+   [
+    "kop2",
+    "zasieg"
+   ],
+   [
+    "oddech",
+    "szcz"
+   ],
+   [
+    "odrz",
+    "szcz"
+   ],
+   [
+    "rol3",
+    "szcz"
+   ]
+  ]
+ },
+ "exclusive": {
+  "bidirectional": []
+ }
+}

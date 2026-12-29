@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Wojownik",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:iron_double_axe"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "b1": {
+  "title": "Siła",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_axe"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "b2": {
+  "title": "Wytrzymałość",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_chestplate"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "warrior_tier_1_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_1_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_1_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/warrior_tier_1_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_1_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_1_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_1_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_1_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/warrior_tier_1_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_1_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_1_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_1_root.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_1_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_1_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_1_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_1_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_1_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_1_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_1_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_1_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_1_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_1_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw_net.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw_net.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/throw_net.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_2_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/warrior_tier_2_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "warrior_tier_2_passive_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_2_passive_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_2_passive_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/warrior_tier_2_passive_2.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_2_passive_2"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "szczyt": {
+  "title": "Weteran",
+  "description": {
+   "text": "+6% obrażeń wręcz\n+8% obrażeń krytycznych",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:diamond_double_axe"
+   }
+  },
+  "frame": "challenge",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.06,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "critical_strike:damage",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ }
+}

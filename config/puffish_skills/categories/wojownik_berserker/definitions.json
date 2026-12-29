@@ -1,0 +1,480 @@
+{
+ "start": {
+  "title": "Berserker",
+  "description": {
+   "text": "+2% szybkości ataku\n+2% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "rogues:golden_double_axe"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+2% szybkości ataku\n+2% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:beef"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "warrior_tier_3_passive_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_3_passive_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_3_passive_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "skill_tree_rpgs:textures/spell/warrior_tier_3_passive_1.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_3_passive_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_3_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_3_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_3_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shout.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_3_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_3_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_3_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_3_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shout.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_3_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_3_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_3_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_3_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/shout.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_3_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_4_spell_2_root": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_4_spell_2_root.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_4_spell_2_root"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/last_stand.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_4_spell_2_root"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_4_spell_2_modifier_1": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_4_spell_2_modifier_1.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_4_spell_2_modifier_1"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/last_stand.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_4_spell_2_modifier_1"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "warrior_tier_4_spell_2_modifier_2": {
+  "title": {
+   "translate": "skill.skill_tree_rpgs.warrior_tier_4_spell_2_modifier_2.title"
+  },
+  "description": {
+   "skill_definition_id": "warrior_tier_4_spell_2_modifier_2"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "rogues:textures/spell/last_stand.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "skill_tree_rpgs:warrior_tier_4_spell_2_modifier_2"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+2% szybkości ataku\n+2% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_powder"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+2 maks. zdrowia",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:beef"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 2,
+     "operation": "addition"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Krwawy szał",
+  "description": {
+   "text": "+10% szybkości ataku\n+8% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_axe"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_speed",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

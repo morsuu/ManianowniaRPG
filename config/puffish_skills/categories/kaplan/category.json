@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Kapłan",
+  "color": "white",
+  "bold": true
+ },
+ "description": {
+  "text": "Leczy ekipę i pali wrogów światłem. Podklasę odblokowuje kampania.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "paladins:holy_staff"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Mit: Kapłan",
+  "color": "light_purple",
+  "bold": true
+ },
+ "description": {
+  "text": "Mityczna pasywka. Jeden wybór z trzech.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "paladins:holy_staff"
+  }
+ },
+ "background": "minecraft:textures/block/crying_obsidian.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

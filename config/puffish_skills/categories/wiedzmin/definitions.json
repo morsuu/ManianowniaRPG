@@ -1,0 +1,486 @@
+{
+ "start": {
+  "title": "Wiedźmin",
+  "description": {
+   "text": "+2% obrażeń wręcz\n+2% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:iron_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.02,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "miecz": {
+  "title": "Szkolenie mieczem",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:iron_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "znaki": {
+  "title": "Szkolenie znaków",
+  "description": {
+   "text": "+5% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "sunder": {
+  "title": "Kruszenie pancerza",
+  "description": {
+   "text": "Ciosy mieczem mają 25% szans osłabić pancerz celu na 6 s (do 3 razy).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/passives/strong_sunder_armor.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/strong_sunder_armor"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "krwaw": {
+  "title": "Okaleczające ciosy",
+  "description": {
+   "text": "Ciosy mieczem mają 25% szans wywołać krwawienie na 4 s (do 5 razy).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/passives/strong_crippling_strikes.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/strong_crippling_strikes"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "szybki": {
+  "title": "Precyzyjne cięcia",
+  "description": {
+   "text": "+8% szansy na krytyk szybkiego ataku.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/fast_attack.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/fast_precise_blows"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "silny": {
+  "title": "Miażdżące ciosy",
+  "description": {
+   "text": "+20% krytycznych obrażeń silnego ataku.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/strong_attack.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/strong_crushing_blows"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rend": {
+  "title": "Ciężki zamach",
+  "description": {
+   "text": "Rozdarcie ma 25% szans ogłuszyć cel na 3 s.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/rend.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/rend_heavy_swing"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "igni": {
+  "title": "Spalenie",
+  "description": {
+   "text": "Igni wywołuje wybuch ognia na płonących wrogach.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/igni.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/igni_combustion"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "aard": {
+  "title": "Daleki Aard",
+  "description": {
+   "text": "Aard sięga 4 bloki dalej.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/aard.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/aard_far_reach"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "quen": {
+  "title": "Trwały Quen",
+  "description": {
+   "text": "Quen działa 4 s dłużej.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/quen.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/quen_warding_shield"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "noga": {
+  "title": "Praca nóg",
+  "description": {
+   "text": "Przewrót ma 30% szans dać na 5 s 15% uniku i 20% szybkości.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/passives/footwork.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/footwork"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "ogien": {
+  "title": "Ognisty przewrót",
+  "description": {
+   "text": "Przewrót podpala wrogów wokół ciebie.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/passives/igni_roll.png"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/igni_roll"
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Możesz mieć tylko jedną technikę przewrotu.",
+   "color": "red"
+  }
+ },
+ "szczyt": {
+  "title": "Próba Traw",
+  "description": {
+   "text": "+5% obrażeń wręcz\n+8% mocy znaków\n+10% zysku adrenaliny",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:brewing_stand"
+   }
+  },
+  "frame": "challenge",
+  "cost": 2,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.05,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:adrenaline_modifier",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ }
+}

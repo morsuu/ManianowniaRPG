@@ -1,0 +1,73 @@
+{
+ "start": {
+  "definition": "start",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "b1": {
+  "definition": "b1",
+  "x": -45,
+  "y": 35
+ },
+ "b2": {
+  "definition": "b2",
+  "x": 45,
+  "y": 35
+ },
+ "warrior_tier_1_passive_1": {
+  "definition": "warrior_tier_1_passive_1",
+  "x": -90,
+  "y": 70
+ },
+ "warrior_tier_1_passive_2": {
+  "definition": "warrior_tier_1_passive_2",
+  "x": 90,
+  "y": 70
+ },
+ "warrior_tier_2_spell_1_root": {
+  "definition": "warrior_tier_2_spell_1_root",
+  "x": -50,
+  "y": 110
+ },
+ "warrior_tier_2_spell_1_modifier_1": {
+  "definition": "warrior_tier_2_spell_1_modifier_1",
+  "x": -72,
+  "y": 148
+ },
+ "warrior_tier_2_spell_1_modifier_2": {
+  "definition": "warrior_tier_2_spell_1_modifier_2",
+  "x": -28,
+  "y": 148
+ },
+ "warrior_tier_2_spell_2_root": {
+  "definition": "warrior_tier_2_spell_2_root",
+  "x": 50,
+  "y": 110
+ },
+ "warrior_tier_2_spell_2_modifier_1": {
+  "definition": "warrior_tier_2_spell_2_modifier_1",
+  "x": 28,
+  "y": 148
+ },
+ "warrior_tier_2_spell_2_modifier_2": {
+  "definition": "warrior_tier_2_spell_2_modifier_2",
+  "x": 72,
+  "y": 148
+ },
+ "warrior_tier_2_passive_1": {
+  "definition": "warrior_tier_2_passive_1",
+  "x": -36,
+  "y": 190
+ },
+ "warrior_tier_2_passive_2": {
+  "definition": "warrior_tier_2_passive_2",
+  "x": 36,
+  "y": 190
+ },
+ "szczyt": {
+  "definition": "szczyt",
+  "x": 0,
+  "y": 230
+ }
+}

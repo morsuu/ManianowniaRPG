@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Łotrzyk",
+  "color": "dark_green",
+  "bold": true
+ },
+ "description": {
+  "text": "Szybki, zwinny i zabójczy z zaskoczenia. Podklasę odblokowuje kampania.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "rogues:iron_dagger"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

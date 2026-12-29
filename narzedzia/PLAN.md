@@ -5,3 +5,5 @@
 - Nie za latwo, grind ma miec sens. 4 graczy, czasem 5-6. Najslabszy PC: i5-5200U, HD 5500, 8 GB.
 - Klawisze: po kazdej zmianie modow `python3 narzedzia/klawisze.py`; kazda zmiane skrotu wypisac graczom (options.txt nie nadpisuje sie sam).
 - Jeden system unikow: Combat Roll. Roll z Bosses'Rise wylaczony, wiec jego bonusy do liczby rolli w loocie trzeba zastapic.
+- Drzewka: `python3 narzedzia/drzewka.py` (NIE brac ze starej paczki). Efekty z modow skill-tree i witcher, wlasny uklad. Punkty: klasa 10, podklasa 11, Podroznik 11, zawsze MNIEJ niz koszt calego drzewka (trzeba wybierac).
+- Wybor klasy: kubejs/server_scripts/klasy.js, osobno dla kazdego gracza. Questy odblokowuja przez: `/rpg podklasa <gracz>` (koniec aktu I), `/rpg mit <gracz>` (akt IV), `/rpg zwrot <gracz>` (zwrot punktow). Mistrzowska ksiega wiedzmina (witcher_rpg:master_spell_book) = dobra nagroda z questa.

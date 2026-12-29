@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Mit: Łucznik",
+  "color": "light_purple",
+  "bold": true
+ },
+ "description": {
+  "text": "Mityczna pasywka. Jeden wybór z trzech.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "archers:composite_longbow"
+  }
+ },
+ "background": "minecraft:textures/block/crying_obsidian.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

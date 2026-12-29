@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Podróżnik",
+  "color": "gold",
+  "bold": true
+ },
+ "description": {
+  "text": "Przetrwanie, ruch i kopanie. Drzewko wspólne dla wszystkich klas.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:compass"
+  }
+ },
+ "background": "minecraft:textures/block/stripped_spruce_log.png",
+ "unlocked_by_default": true,
+ "starting_points": 1,
+ "exclusive_root": false
+}

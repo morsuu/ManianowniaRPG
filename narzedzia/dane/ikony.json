@@ -1,0 +1,1154 @@
+{
+"arcane_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_1_passive_1.png"
+}
+},
+"arcane_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_1_passive_2.png"
+}
+},
+"arcane_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_2_passive_1.png"
+}
+},
+"arcane_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_2_passive_2.png"
+}
+},
+"arcane_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_missile.png"
+}
+},
+"arcane_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_missile.png"
+}
+},
+"arcane_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_missile.png"
+}
+},
+"arcane_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_explosion.png"
+}
+},
+"arcane_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_explosion.png"
+}
+},
+"arcane_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_explosion.png"
+}
+},
+"arcane_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_3_passive_1.png"
+}
+},
+"arcane_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/arcane_tier_3_passive_2.png"
+}
+},
+"arcane_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_beam.png"
+}
+},
+"arcane_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_beam.png"
+}
+},
+"arcane_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_beam.png"
+}
+},
+"arcane_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_barrage.png"
+}
+},
+"arcane_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_barrage.png"
+}
+},
+"arcane_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_barrage.png"
+}
+},
+"arcane_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_blink.png"
+}
+},
+"arcane_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_blink.png"
+}
+},
+"arcane_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_blink.png"
+}
+},
+"arcane_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_evocation.png"
+}
+},
+"arcane_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_evocation.png"
+}
+},
+"arcane_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/arcane_evocation.png"
+}
+},
+"archer_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_1_passive_1.png"
+}
+},
+"archer_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_1_passive_2.png"
+}
+},
+"archer_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_2_passive_1.png"
+}
+},
+"archer_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_2_passive_2.png"
+}
+},
+"archer_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/power_shot.png"
+}
+},
+"archer_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/power_shot.png"
+}
+},
+"archer_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/power_shot.png"
+}
+},
+"archer_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/entangling_roots.png"
+}
+},
+"archer_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/entangling_roots.png"
+}
+},
+"archer_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/entangling_roots.png"
+}
+},
+"archer_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_3_passive_1.png"
+}
+},
+"archer_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/archer_tier_3_passive_2.png"
+}
+},
+"archer_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/barrage.png"
+}
+},
+"archer_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/barrage.png"
+}
+},
+"archer_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/barrage.png"
+}
+},
+"archer_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/spirit_wolf.png"
+}
+},
+"archer_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/spirit_wolf.png"
+}
+},
+"archer_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/spirit_wolf.png"
+}
+},
+"archer_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/rain_of_arrows.png"
+}
+},
+"archer_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/rain_of_arrows.png"
+}
+},
+"archer_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/rain_of_arrows.png"
+}
+},
+"archer_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/magic_arrow.png"
+}
+},
+"archer_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/magic_arrow.png"
+}
+},
+"archer_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "archers:textures/spell/magic_arrow.png"
+}
+},
+"fire_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_1_passive_1.png"
+}
+},
+"fire_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_1_passive_2.png"
+}
+},
+"fire_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_2_passive_1.png"
+}
+},
+"fire_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_2_passive_2.png"
+}
+},
+"fire_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_breath.png"
+}
+},
+"fire_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_breath.png"
+}
+},
+"fire_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_breath.png"
+}
+},
+"fire_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_slash.png"
+}
+},
+"fire_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_slash.png"
+}
+},
+"fire_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_slash.png"
+}
+},
+"fire_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_3_passive_1.png"
+}
+},
+"fire_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/fire_tier_3_passive_2.png"
+}
+},
+"fire_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_meteor.png"
+}
+},
+"fire_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_meteor.png"
+}
+},
+"fire_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_meteor.png"
+}
+},
+"fire_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_storm.png"
+}
+},
+"fire_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_storm.png"
+}
+},
+"fire_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_storm.png"
+}
+},
+"fire_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_wall.png"
+}
+},
+"fire_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_wall.png"
+}
+},
+"fire_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_wall.png"
+}
+},
+"fire_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_hydra.png"
+}
+},
+"fire_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_hydra.png"
+}
+},
+"fire_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/fire_hydra.png"
+}
+},
+"frost_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_1_passive_1.png"
+}
+},
+"frost_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_1_passive_2.png"
+}
+},
+"frost_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_2_passive_1.png"
+}
+},
+"frost_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_2_passive_2.png"
+}
+},
+"frost_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_nova.png"
+}
+},
+"frost_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_nova.png"
+}
+},
+"frost_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_nova.png"
+}
+},
+"frost_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_spikes.png"
+}
+},
+"frost_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_spikes.png"
+}
+},
+"frost_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_spikes.png"
+}
+},
+"frost_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_3_passive_1.png"
+}
+},
+"frost_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/frost_tier_3_passive_2.png"
+}
+},
+"frost_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_shield.png"
+}
+},
+"frost_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_shield.png"
+}
+},
+"frost_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_shield.png"
+}
+},
+"frost_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_lance.png"
+}
+},
+"frost_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_lance.png"
+}
+},
+"frost_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_lance.png"
+}
+},
+"frost_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_blizzard.png"
+}
+},
+"frost_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_blizzard.png"
+}
+},
+"frost_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_blizzard.png"
+}
+},
+"frost_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_elemental.png"
+}
+},
+"frost_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_elemental.png"
+}
+},
+"frost_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "wizards:textures/spell/frost_elemental.png"
+}
+},
+"paladin_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_1_passive_1.png"
+}
+},
+"paladin_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_1_passive_2.png"
+}
+},
+"paladin_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_2_passive_1.png"
+}
+},
+"paladin_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_2_passive_2.png"
+}
+},
+"paladin_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/flash_heal.png"
+}
+},
+"paladin_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/flash_heal.png"
+}
+},
+"paladin_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/flash_heal.png"
+}
+},
+"paladin_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/blessed_strikes.png"
+}
+},
+"paladin_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/blessed_strikes.png"
+}
+},
+"paladin_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/blessed_strikes.png"
+}
+},
+"paladin_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_3_passive_1.png"
+}
+},
+"paladin_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/paladin_tier_3_passive_2.png"
+}
+},
+"paladin_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/divine_protection.png"
+}
+},
+"paladin_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/divine_protection.png"
+}
+},
+"paladin_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/divine_protection.png"
+}
+},
+"paladin_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/judgement.png"
+}
+},
+"paladin_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/judgement.png"
+}
+},
+"paladin_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/judgement.png"
+}
+},
+"paladin_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/battle_banner.png"
+}
+},
+"paladin_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/battle_banner.png"
+}
+},
+"paladin_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/battle_banner.png"
+}
+},
+"paladin_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/immolation.png"
+}
+},
+"paladin_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/immolation.png"
+}
+},
+"paladin_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/immolation.png"
+}
+},
+"priest_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_1_passive_1.png"
+}
+},
+"priest_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_1_passive_2.png"
+}
+},
+"priest_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_2_passive_1.png"
+}
+},
+"priest_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_2_passive_2.png"
+}
+},
+"priest_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/holy_beam.png"
+}
+},
+"priest_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/holy_beam.png"
+}
+},
+"priest_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/holy_beam.png"
+}
+},
+"priest_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/levitate.png"
+}
+},
+"priest_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/levitate.png"
+}
+},
+"priest_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/levitate.png"
+}
+},
+"priest_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_3_passive_1.png"
+}
+},
+"priest_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/priest_tier_3_passive_2.png"
+}
+},
+"priest_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/circle_of_healing.png"
+}
+},
+"priest_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/circle_of_healing.png"
+}
+},
+"priest_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/circle_of_healing.png"
+}
+},
+"priest_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/penance.png"
+}
+},
+"priest_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/penance.png"
+}
+},
+"priest_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/penance.png"
+}
+},
+"priest_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/lightwell.png"
+}
+},
+"priest_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/lightwell.png"
+}
+},
+"priest_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/lightwell.png"
+}
+},
+"priest_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/barrier.png"
+}
+},
+"priest_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/barrier.png"
+}
+},
+"priest_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "paladins:textures/spell/barrier.png"
+}
+},
+"rogue_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_1_passive_1.png"
+}
+},
+"rogue_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_1_passive_2.png"
+}
+},
+"rogue_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_2_passive_1.png"
+}
+},
+"rogue_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_2_passive_2.png"
+}
+},
+"rogue_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shock_powder.png"
+}
+},
+"rogue_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shock_powder.png"
+}
+},
+"rogue_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shock_powder.png"
+}
+},
+"rogue_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/slice_and_dice.png"
+}
+},
+"rogue_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/slice_and_dice.png"
+}
+},
+"rogue_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/slice_and_dice.png"
+}
+},
+"rogue_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_3_passive_1.png"
+}
+},
+"rogue_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/rogue_tier_3_passive_2.png"
+}
+},
+"rogue_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shadow_step.png"
+}
+},
+"rogue_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shadow_step.png"
+}
+},
+"rogue_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shadow_step.png"
+}
+},
+"rogue_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/bear_trap.png"
+}
+},
+"rogue_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/bear_trap.png"
+}
+},
+"rogue_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/bear_trap.png"
+}
+},
+"rogue_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/vanish.png"
+}
+},
+"rogue_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/vanish.png"
+}
+},
+"rogue_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/vanish.png"
+}
+},
+"rogue_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mutilate.png"
+}
+},
+"rogue_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mutilate.png"
+}
+},
+"rogue_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mutilate.png"
+}
+},
+"warrior_tier_1_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_1_passive_1.png"
+}
+},
+"warrior_tier_1_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_1_passive_2.png"
+}
+},
+"warrior_tier_2_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_2_passive_1.png"
+}
+},
+"warrior_tier_2_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_2_passive_2.png"
+}
+},
+"warrior_tier_2_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw.png"
+}
+},
+"warrior_tier_2_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw.png"
+}
+},
+"warrior_tier_2_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw.png"
+}
+},
+"warrior_tier_2_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw_net.png"
+}
+},
+"warrior_tier_2_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw_net.png"
+}
+},
+"warrior_tier_2_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/throw_net.png"
+}
+},
+"warrior_tier_3_passive_1": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_3_passive_1.png"
+}
+},
+"warrior_tier_3_passive_2": {
+"type": "texture",
+"data": {
+"texture": "skill_tree_rpgs:textures/spell/warrior_tier_3_passive_2.png"
+}
+},
+"warrior_tier_3_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/charge.png"
+}
+},
+"warrior_tier_3_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/charge.png"
+}
+},
+"warrior_tier_3_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/charge.png"
+}
+},
+"warrior_tier_3_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shout.png"
+}
+},
+"warrior_tier_3_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shout.png"
+}
+},
+"warrior_tier_3_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/shout.png"
+}
+},
+"warrior_tier_4_spell_1_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mortal_strike.png"
+}
+},
+"warrior_tier_4_spell_1_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mortal_strike.png"
+}
+},
+"warrior_tier_4_spell_1_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/mortal_strike.png"
+}
+},
+"warrior_tier_4_spell_2_modifier_1": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/last_stand.png"
+}
+},
+"warrior_tier_4_spell_2_modifier_2": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/last_stand.png"
+}
+},
+"warrior_tier_4_spell_2_root": {
+"type": "texture",
+"data": {
+"texture": "rogues:textures/spell/last_stand.png"
+}
+}
+}

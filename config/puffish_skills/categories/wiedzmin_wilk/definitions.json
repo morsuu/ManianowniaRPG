@@ -1,0 +1,449 @@
+{
+ "start": {
+  "title": "Szkoła Wilka",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:wolf_school_medallion"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "size": 1.15
+ },
+ "w1": {
+  "title": "Wprawa",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:dark_steel_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w2": {
+  "title": "Doświadczenie",
+  "description": {
+   "text": "+4% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "technika": {
+  "title": "Technika szkoły",
+  "description": {
+   "text": "Po użyciu znaku twoje ciosy przez 8 s zadają dodatkowe obrażenia (raz na 45 s).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:wolf_school_medallion"
+   }
+  },
+  "frame": "goal",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:passives/wolf_school_technique"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "rend2": {
+  "title": "Druzgocące rozdarcie",
+  "description": {
+   "text": "+35% krytycznych obrażeń Rozdarcia.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/rend.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/rend_devastating_slash"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "mm": {
+  "title": "Pamięć mięśni",
+  "description": {
+   "text": "Ciosy zwiększają szybkość ataku o 5% (do 5 razy).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/fast_attack.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/muscle_memory"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "res": {
+  "title": "Determinacja",
+  "description": {
+   "text": "Trans bojowy zmniejsza otrzymywane obrażenia o 25% na 4 s.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/battle_trance.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/battle_trance_resolve"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "melt": {
+  "title": "Topiony pancerz",
+  "description": {
+   "text": "Igni osłabia pancerz wroga (do 5 razy).",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/igni.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/igni_melt_armor"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "dom": {
+  "title": "Dominacja",
+  "description": {
+   "text": "Axii działa mocniej i na dłużej.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/axii.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/axii_domination"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "frost": {
+  "title": "Mroźny Aard",
+  "description": {
+   "text": "Aard zadaje dodatkowe obrażenia mrozu i może zamrozić.",
+   "color": "green"
+  },
+  "icon": {
+   "type": "texture",
+   "data": {
+    "texture": "witcher_rpg:textures/spell/spell_modifiers/aard_frostbite.png"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "skill_tree_rpgs:spell",
+    "data": {
+     "containers": [
+      {
+       "access": "NONE",
+       "access_param": "",
+       "pool": "",
+       "slot": "",
+       "max_spell_count": 0,
+       "extra_tier_binding": 0,
+       "spell_ids": [
+        "witcher_rpg:spell_modifiers/aard_frostbite"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "w3": {
+  "title": "Biegłość",
+  "description": {
+   "text": "+3% obrażeń wręcz",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "witcher_rpg:dark_steel_witcher_sword"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.03,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "w4": {
+  "title": "Rutyna",
+  "description": {
+   "text": "+4% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "frame": "task",
+  "cost": 1,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.04,
+     "operation": "multiply_base"
+    }
+   }
+  ]
+ },
+ "szczyt_a": {
+  "title": "Biały Wilk",
+  "description": {
+   "text": "+8% obrażeń wręcz\n+10% mocy znaków",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wolf_armor"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.attack_damage",
+     "value": 0.08,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "witcher_rpg:sign_intensity",
+     "value": 0.1,
+     "operation": "multiply_base"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ },
+ "szczyt_b": {
+  "title": "Niezłomny",
+  "description": {
+   "text": "+15% maks. zdrowia\n+3 pancerza",
+   "color": "green"
+  },
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:netherite_chestplate"
+   }
+  },
+  "frame": "challenge",
+  "cost": 3,
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "value": 0.15,
+     "operation": "multiply_base"
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.armor",
+     "value": 3,
+     "operation": "addition"
+    }
+   }
+  ],
+  "extra_description": {
+   "text": "Wybierasz jeden z dwóch szczytów drzewka.",
+   "color": "gray"
+  },
+  "size": 1.2
+ }
+}

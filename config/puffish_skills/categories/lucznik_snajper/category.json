@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Snajper",
+  "color": "green",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Łucznik.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:spyglass"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

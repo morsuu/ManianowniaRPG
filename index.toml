@@ -9,6 +9,630 @@ file = "config/block_factorys_bosses-server.toml"
 hash = "38d8b232f39cafe536469d6160ad37118df7ad6adc8117a6b6ff15a82024527b"
 
 [[files]]
+file = "config/puffish_skills/categories/kaplan/category.json"
+hash = "f64e067c8d62b097be41225e6a6ae98f92250381ab9e8b30befa87f178708720"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan/connections.json"
+hash = "deafd71afa091d9a55a3548ae813c16717a89b2baacbb73d5aa9773e66802ad1"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan/definitions.json"
+hash = "66b8264ab5ef1cc99c5bba83f9c6e8b56eae319470e2d4fc573f480741be21e9"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan/skills.json"
+hash = "4f1e26d270ceb4ee35d15b32bfb7e86d7584d5c99f7542ccb8a6b726e05e049e"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_inkwizytor/category.json"
+hash = "9e015e4e257990c083136a7b8875b3c57745ef4304276b9a0b9b0f43fba9c266"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_inkwizytor/connections.json"
+hash = "f9a94c288fe6917c2ebe2cf2aca0ec9d827b3076b27441d58cf75c2ea935ae5a"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_inkwizytor/definitions.json"
+hash = "3f5e595356422fcaf9fb439db1aee1ca82de76e3fc862e98e71d13184ed37ef1"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_inkwizytor/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_inkwizytor/skills.json"
+hash = "e4e40e6c229942fafc131ae6f795348547fa035b4c10d0f6ba56c53d8c2d6f47"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_mit/category.json"
+hash = "2d3e200aff7dc9bf4762f83f26b1c105ea56c827643545399b44d0fe526ef940"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_mit/definitions.json"
+hash = "544bbe69cd6bd7294bb2d14266c7bc49aa679a9d0d15f94f41695ca7caa7477e"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_uzdrowiciel/category.json"
+hash = "cddca411e098d865839b4c3c410881b8c27e33eede3a8527406eaee7b7623652"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_uzdrowiciel/connections.json"
+hash = "d4f5a15b5f75b6abd7b9b11194318866c20673999e695da83e9caf03613a000e"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_uzdrowiciel/definitions.json"
+hash = "a8a8269d32d7a8786fe835acb9de8e792ee4e0b2acd95ec552eaef0ca535379a"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_uzdrowiciel/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/kaplan_uzdrowiciel/skills.json"
+hash = "89d11a126c837b72f159548ea6e8f9e2c18a31a9a06123b174d7d648b7e8b360"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk/category.json"
+hash = "1ae4c71e04e0296128dd0df269c14966b48e3c69c19c08d1948a639e23f4b5a6"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk/connections.json"
+hash = "598dc451cd44a48f569ccc9f5d736075e3b61f7a4c2570c0a9279ea1afbe33de"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk/definitions.json"
+hash = "65d41add780b6d96e72ef41d5c6e731fbd04f25451af6af09fc7c02dc4b50e61"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk/skills.json"
+hash = "bc7cea5723a37d8e8fd3a4a6c7a0e4589e71eed62d1e5d237ff88cb62cad3854"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_mit/category.json"
+hash = "3a2d8fc811b74c2a0d72070e9e316b1ef963c58106766437857e3564544e1949"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_mit/definitions.json"
+hash = "fbba3d35344eeebc2e2ed3e3ec73ec919d99669dab814b24685e55085fa62f8c"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_traper/category.json"
+hash = "6f421ecb0b24a67cbd7553901beb265983ea5695a537b89baebd1bf7746ec50f"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_traper/connections.json"
+hash = "ab8016704b481271daeb3963ad344fcdb7529456bb1de627d9bd40bd7032b46e"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_traper/definitions.json"
+hash = "24cf2066b502664c4bd5b73daddf7c6dbf77d544083f34d644ff348b45b95885"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_traper/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_traper/skills.json"
+hash = "4ccb23ed8a58a7086e7fc5f54c5636913c3263bb7a41339bd9f1d8bce21edb0d"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_zabojca/category.json"
+hash = "021712ac37957b0c768484ba658fb859c10790acbcaeebcc050af960468d975c"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_zabojca/connections.json"
+hash = "91d0c44c394ae78220537224f5d60dd0228547172b63465c9d1d487dfe94035c"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_zabojca/definitions.json"
+hash = "5ee4f29556e6b4534a49c439219f2fb8dd6186c52fb34cb94df9be9f773dbb04"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_zabojca/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/lotrzyk_zabojca/skills.json"
+hash = "99965672587aa034decd7ddd157bb55a0295c6c8f17517e9f93f2f313fcc8ff6"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik/category.json"
+hash = "a7afe0c297c56a15bf6b753ab870399fe33052296c2bb495ee59ea408b6a0217"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik/connections.json"
+hash = "c5e53d27905cb64827f4dcaa06bf10d4b7bbb192aac70ef58f5d8b2ed10430e0"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik/definitions.json"
+hash = "e946141181609dd7a497da3cf92c15fd5cc92ce1d72b6acfe6de957847ff382c"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik/skills.json"
+hash = "c87f947410881ed2c2e85ff2f5f8f33a34d6b15e32ae635dad776199df8bd067"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_bestie/category.json"
+hash = "265ccb6273279a19db9fc6cfc624244df0efc108af348bce96af2d6ab5978ead"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_bestie/connections.json"
+hash = "a1b18a1e997cc421d2019e6b484da785c285b4d47c54e61227ac368537182d31"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_bestie/definitions.json"
+hash = "88c49ad602fbed6802f5cda54f684f0f8857140ef1d8a94de402bd06d8ed0597"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_bestie/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_bestie/skills.json"
+hash = "518462018c209e9959c74e4fc06fd6396dd6879fbb847f91d6466cb594d221b8"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_mit/category.json"
+hash = "b95324530407cea5eca9ad5847f784724388de706d75e460de2b50caa73e3101"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_mit/definitions.json"
+hash = "1e98b006e44930a88441a3b0ff3560f7ab383f3fe748362dca3b6d4331a671a6"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_snajper/category.json"
+hash = "fc686e0c4c6f6fefe49181b516bd1e77ded9c40dda70784d9302cf658aeeb9c7"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_snajper/connections.json"
+hash = "a36fc0e9b6c8bfe29536cee2c6cff51c8a53b6816d8a3db4f7ebf46254be804b"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_snajper/definitions.json"
+hash = "44e579ee63eb2e954666494480fbccc69a0fc7ec7c54bb88634df61d9835a905"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_snajper/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/lucznik_snajper/skills.json"
+hash = "fb2b6ef37e934568126b41f9d23501951aff710308d01215fce0a0149b4a3952"
+
+[[files]]
+file = "config/puffish_skills/categories/mag/category.json"
+hash = "fcd52fa7938ea1a6dab58541c68a0a59485676f7af503674347aa393b12253cd"
+
+[[files]]
+file = "config/puffish_skills/categories/mag/connections.json"
+hash = "4b77d7530509c5770d59cade661d289fbe8aaf9207b315015d883bf84572dab9"
+
+[[files]]
+file = "config/puffish_skills/categories/mag/definitions.json"
+hash = "c2c508b883386f70de97002d773cde20b7362914953aa28c392e41328f899966"
+
+[[files]]
+file = "config/puffish_skills/categories/mag/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/mag/skills.json"
+hash = "18e222a39313440978606f51b417912f57b37ae0f62c6bc53c2b739f7ea35f4f"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_arkana/category.json"
+hash = "e089aa14b199ecb74bbf7bef7155eca7477200adbab08c1fb89b7077bb2e2dd2"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_arkana/connections.json"
+hash = "165133dc59343abeb179e886874f08739d60831b88b19acd4a192f2a644ee38c"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_arkana/definitions.json"
+hash = "54ae5b1d4e163eba03550459d535febccf2aaf4d2a4af3439e60b0f6dc6a150b"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_arkana/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_arkana/skills.json"
+hash = "fc0f353f4829e9aa1df0ea13a9c260ef5dfd277207b514cdde74759d5afbd4e7"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mit/category.json"
+hash = "4e1984f5163a42370d697f9730f3a985121e90b7917f404e6c0af11552500a76"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mit/definitions.json"
+hash = "4a3677a9401c6b8d8e6985bd2d0b7f36ec2c202ab89ed582f8c0a397e26af758"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mroz/category.json"
+hash = "8f77935c9515114b87346ab6753f473f728e9c2eb6eb0b88f8beb09009f2887a"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mroz/connections.json"
+hash = "e4fc80e3e1a0816d9c7d764cf919400e72b0ab0d1cc92df3a46d261effa35345"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mroz/definitions.json"
+hash = "2a9a0630f2a291f87fe588b0ce174082c006e6814b8d0be407b5565c3c927c1f"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mroz/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_mroz/skills.json"
+hash = "395a4d207199cdfe2ca025d5acb5cb66df8f6d24951b3ad2260ac31d914c28af"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_ogien/category.json"
+hash = "a4d126432830a1acfbb9cab40bc8a320f7d3bda4fc1f431ea407884131601135"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_ogien/connections.json"
+hash = "22a871c6e8ba5655c2cb04363f17762847df67ca7c66547512a0feff030d0380"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_ogien/definitions.json"
+hash = "f7a44fcc55ba9db5e7a1ad470ded4a374518af36d691513a9a8dfb3feed48658"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_ogien/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/mag_ogien/skills.json"
+hash = "f278964bfaabab4753237a173eac1768048d35e3b56d04c22553958250828928"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn/category.json"
+hash = "88bdcbfba6e49769443aee76147f29f1387bbb006cf223d39212feb42834e8b4"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn/connections.json"
+hash = "84e2a809d2c6217232f907c0a9892836d29ceec7e23a74b4f4b18da50a3ee461"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn/definitions.json"
+hash = "ccffd76fdc268b8c211b99648e8c0d05cd719dba196964a76d40ee4f1ac4b4c0"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn/skills.json"
+hash = "57a0d7903fb6aa1c23325dc1bc3767b6fb4c17a187665779e55e750882596949"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_mit/category.json"
+hash = "d092a77f29e4f38695b3cd8186131a4eceb269914847d88143f5c1adda102dc7"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_mit/definitions.json"
+hash = "5ec7e7d20978e2dc9354d43f94401a7e0e386407243f66a4c8e9224bb4ab469b"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_msciciel/category.json"
+hash = "49093a2819419b603497ea5dfcf95660f18f3d84e9a94708603a98175cd066c6"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_msciciel/connections.json"
+hash = "8499d356ead78f023204355112bb64e5f037025e781e6a94b7adbea3f0c40d3a"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_msciciel/definitions.json"
+hash = "afcb07ccb4f942bfc0cf06704a07b1b023e26007a57f0e68b45cf2e06f33f402"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_msciciel/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_msciciel/skills.json"
+hash = "f5204201c6328b0151022e6139424f87a9b64c61f9c713b148515d9a37b53be2"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_obronca/category.json"
+hash = "e3353f606e5c96a144a6ab9f69e68554ede8696309d962943ffaef8b21774507"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_obronca/connections.json"
+hash = "02f138c7f88acdc49144c2c1cfa44e611a739dde371d771d8c18aa6e0d438845"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_obronca/definitions.json"
+hash = "edb5c72b363af229c6d66ad2214dd8909de8aa836a9a1ea77b43ba2ce4a087b9"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_obronca/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/paladyn_obronca/skills.json"
+hash = "e0b19cff5a809cca16ac118255a276c03cc89398edcb7b6a1a3b22903b8b03af"
+
+[[files]]
+file = "config/puffish_skills/categories/podroznik/category.json"
+hash = "12736a4df9b9824addcd961e4738a88582a1315102c93f1e39a0e28dcb404bbe"
+
+[[files]]
+file = "config/puffish_skills/categories/podroznik/connections.json"
+hash = "2cefbdbe25f4abe84ed8d1ed2a4f3456712def8abb1a996fdf8863d6adafc778"
+
+[[files]]
+file = "config/puffish_skills/categories/podroznik/definitions.json"
+hash = "402d494de3cde28e70d8118827ee69e42e0c1fd0669c5173a9040627bf6a4771"
+
+[[files]]
+file = "config/puffish_skills/categories/podroznik/experience.json"
+hash = "a7ff59838f600ba5cf413e7ace4a7cc6649fd589f0f48bfe6b7f86ed8127c050"
+
+[[files]]
+file = "config/puffish_skills/categories/podroznik/skills.json"
+hash = "17702a6aedce5e9347727b08d2362ec79d2cae973f4309a261ba75b732793249"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin/category.json"
+hash = "e8d1549d2339d7ea6ac1c48e58142a2a151f955d11b761882f25695b26b67a1d"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin/connections.json"
+hash = "f6df94931c87e154cda9433a8f154957277317b1f1fc5a8e8ef4c2b757094baa"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin/definitions.json"
+hash = "9e946f724a0985e24aa531dd53e27c7639229f3e70e68f3d6760b98563bce623"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin/skills.json"
+hash = "ea156c33da214b16e1bde4c435c789faca254ef2cda9e7fbf1fcd4468b9614d2"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_gryf/category.json"
+hash = "f5b7807ad6b8a46d07262fec22fa319c064a032d44dda35a329a87fe74ebeffb"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_gryf/connections.json"
+hash = "28a476cd03edd4689db834280ea052472996d1785a7ee3a1748f721c8b106ae0"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_gryf/definitions.json"
+hash = "424fcb1e54e84aeef4640a409a87a04732bd70b8c6daef47bf0f39808ba510d6"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_gryf/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_gryf/skills.json"
+hash = "98b87bfedc36b7cac95a366b8ba1541a794f41b34113cfc2b83418ab2b03f187"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_kot/category.json"
+hash = "f28fff18e1f0346c842614a5bf55b9aad7408a39290f0306f0c23da5209ba18b"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_kot/connections.json"
+hash = "1b1e9ab852e23830641d086c0a0adf74ca4da55fa5ecd450c82fec9c10d44a1e"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_kot/definitions.json"
+hash = "b58d905c8028e1ce2bea6c549aed46f380b8194da0efa5716ce684beade8d93b"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_kot/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_kot/skills.json"
+hash = "279f0f11bc7df0ebd00f71031a6fa4500e6d7f19c56f352a9eb94e09fc6a68bc"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_mit/category.json"
+hash = "b5ee58cbb26c83596b1c702ad1b288f4b3413835cb7d35ece00e969b871d1f4d"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_mit/definitions.json"
+hash = "8624daf4f0727138f2c1974516bef21c93669426f402ce970d8eb55cd429d451"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/category.json"
+hash = "66e6ca6d40cf057bf80de088b49044d32868863a731a8f54c8a73b18148e8340"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/connections.json"
+hash = "67825d498b37b2979f70a37afd9bbc2fd490158b91bb3d25b09eaf2a670ba28d"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/definitions.json"
+hash = "75feeae0312c6ff0953e5d47aff6bd009b765a9a27602b46f12e347c804dfa7c"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_niedzwiedz/skills.json"
+hash = "9866b293679af0613810932b26173badc904434dc7c9316e0fa1c077038ad93c"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_wilk/category.json"
+hash = "70b01c891275da885dfdaacb9ff608c8af1635950fbc1cbf2d9e77342fd9d198"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_wilk/connections.json"
+hash = "ca992e93f32ae6f004979ec0c23b6ed2e7f3b81295b3c9412eabb40168c584b4"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_wilk/definitions.json"
+hash = "e9f74c35570b0aa86541fe84bb736b792f19e7b7566053a4feafd20add5c01b5"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_wilk/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wiedzmin_wilk/skills.json"
+hash = "efb09ea9a749b066f3441aea5f14a0e6b163128039983e8b5e18b5c875507b1c"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik/category.json"
+hash = "468235beba579a8965be3c9565825a6aa082a9c017e272d8eba32786c5d02db0"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik/connections.json"
+hash = "ff3b12258e90c1e3df73ba15e6a762a90f7399ec6146ab3ca2347d8cd17418fa"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik/definitions.json"
+hash = "e349598bb386f7ce6eff946267596ce12e9e7c948858ea2693294ee4d56a311d"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik/experience.json"
+hash = "ea62433aba126a0cbda4fca52eece2797637c10c6615b617d549960790e7e264"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik/skills.json"
+hash = "e0a293e21d2db2b65203c52e633f874263ec285c83ea58e5656785e762b501bb"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_berserker/category.json"
+hash = "80d6b63f273778e1ed328b5f3b5392a90d8e66543d76712b8a5e18be9217059b"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_berserker/connections.json"
+hash = "dd0c092271f3736a8ecbd5cd5c6d2fd242966ab01e09d0253883e2f06aa89f16"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_berserker/definitions.json"
+hash = "aa7c7e88d1fc3219aaeab351a159ff4f28f340f68062eb5844acba26ac8b32df"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_berserker/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_berserker/skills.json"
+hash = "52d5fd48f49318776428eef09e45befe2927c1e708ed479df203afe5b779b8f4"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_gladiator/category.json"
+hash = "f98ccef36b4f5558698a3d1ccfe4242659ab222a1cf2046420c07ba0df68d8e7"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_gladiator/connections.json"
+hash = "2b4d9ef338fa25908e8d8be25d777063855182f996f6971f19603fb1d1f5f3aa"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_gladiator/definitions.json"
+hash = "33b6591171a32bd7e20608dfae9aba2f664fb38cff95ac4b36632a0698964409"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_gladiator/experience.json"
+hash = "7f86952c3dcc7fc655ddca764bd7d34180b55bbce854b55eb96c5680e3514688"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_gladiator/skills.json"
+hash = "2c8a4c33293b71c28697b107ef0b410d5d42dddfef04dc856c3b92dd6548a310"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_mit/category.json"
+hash = "eb470155236a596d7e1e692616aa1fd05e1ce06a7b2a9115b6f82ef4a786ccd7"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_mit/connections.json"
+hash = "f586ab389bb6442b9be7519607b907c6ea8b85b549a60a96eb04b03c27d3da20"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_mit/definitions.json"
+hash = "9567f4091e8f7d516c07bf31fb1bb66344c3ed76b96a99c027b2e179502c100a"
+
+[[files]]
+file = "config/puffish_skills/categories/wojownik_mit/skills.json"
+hash = "a8460ede840978c2a0946c6552a9b16b77badc918d607f84d42baa2102fec05e"
+
+[[files]]
+file = "config/puffish_skills/config.json"
+hash = "09036fbc52f21e9eaa947d220d59b6eb5e6d6b5abcc4b082f262f74e32a1d335"
+
+[[files]]
+file = "kubejs/data/skill_tree_rpgs/puffish_skills/config.json"
+hash = "c2dc5a2306672668ea64be12d6ceaee262599b8b03264c9ed811e45b975ff132"
+
+[[files]]
+file = "kubejs/server_scripts/klasy.js"
+hash = "07c636374f032a72d5bf8dbcfd987120984b96512011d50422b8b35f3c00e4ca"
+
+[[files]]
 file = "mods/aether.pw.toml"
 hash = "80c48e619b7f88abfb4f8eb53ffc42e077859db28f165523ee6eb24227b7f48d"
 metafile = true
@@ -126,6 +750,11 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "e96619b600ed9115e418d6de3f08d36ac4f15051306108877016e92471a3af66"
+metafile = true
+
+[[files]]
+file = "mods/critical-strike.pw.toml"
+hash = "5657e0396ae5b8b4a1954979604703b5502fe45fd69ef2afa07ef362551d2625"
 metafile = true
 
 [[files]]
@@ -441,6 +1070,11 @@ metafile = true
 [[files]]
 file = "mods/shield-api.pw.toml"
 hash = "81a2b8fb7f98576671f44acad6d96511ed0dc706ed6e085601cf9abeb6ea1866"
+metafile = true
+
+[[files]]
+file = "mods/skill-tree.pw.toml"
+hash = "28a3a2b2fc2306fb85a43213deebb82faa7b55bd1ff4c61ecff3256b627019a6"
 metafile = true
 
 [[files]]

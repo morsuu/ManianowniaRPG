@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Traper",
+  "color": "dark_green",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Łotrzyk.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:tripwire_hook"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

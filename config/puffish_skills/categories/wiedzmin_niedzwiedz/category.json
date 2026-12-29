@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Szkoła Niedźwiedzia",
+  "color": "gold",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Wiedźmin.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "witcher_rpg:bear_school_medallion"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

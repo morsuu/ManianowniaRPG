@@ -1,6 +1,6 @@
 # ManianowniaRPG
 
-RPG-owa paczka Manianowni na NeoForge 1.21.1: klasy, bossowie, zwiedzanie i kampania. **Na razie to szkielet do testu**: mody są, questów i balansu jeszcze nie ma.
+RPG-owa paczka Manianowni na NeoForge 1.21.1: klasy, bossowie, zwiedzanie i kampania. **Wersja testowa**: są klasy, podklasy i drzewka umiejętności, questów i pełnego balansu jeszcze nie ma.
 
 ## Instalacja (raz)
 1. Zainstaluj [Prism Launcher](https://prismlauncher.org/) i zaloguj się kontem Microsoft.

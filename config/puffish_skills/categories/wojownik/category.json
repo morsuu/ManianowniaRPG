@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Wojownik",
+  "color": "red",
+  "bold": true
+ },
+ "description": {
+  "text": "Pierwsza linia. Topory, okrzyki i furia. Podklasę odblokowuje kampania.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "rogues:iron_double_axe"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

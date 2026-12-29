@@ -1,0 +1,73 @@
+{
+ "start": {
+  "definition": "start",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "w1": {
+  "definition": "w1",
+  "x": -45,
+  "y": 35
+ },
+ "w2": {
+  "definition": "w2",
+  "x": 45,
+  "y": 35
+ },
+ "technika": {
+  "definition": "technika",
+  "x": 0,
+  "y": 70
+ },
+ "hands": {
+  "definition": "hands",
+  "x": -60,
+  "y": 115
+ },
+ "slash": {
+  "definition": "slash",
+  "x": -82,
+  "y": 153
+ },
+ "mm": {
+  "definition": "mm",
+  "x": -38,
+  "y": 153
+ },
+ "flood": {
+  "definition": "flood",
+  "x": 60,
+  "y": 115
+ },
+ "leth": {
+  "definition": "leth",
+  "x": 38,
+  "y": 153
+ },
+ "yroll": {
+  "definition": "yroll",
+  "x": 82,
+  "y": 153
+ },
+ "w3": {
+  "definition": "w3",
+  "x": -60,
+  "y": 195
+ },
+ "w4": {
+  "definition": "w4",
+  "x": 60,
+  "y": 195
+ },
+ "szczyt_a": {
+  "definition": "szczyt_a",
+  "x": -30,
+  "y": 240
+ },
+ "szczyt_b": {
+  "definition": "szczyt_b",
+  "x": 30,
+  "y": 240
+ }
+}

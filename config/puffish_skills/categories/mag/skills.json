@@ -1,0 +1,173 @@
+{
+ "start": {
+  "definition": "start",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "arcane_b": {
+  "definition": "arcane_b",
+  "x": -150,
+  "y": 45
+ },
+ "arcane_tier_1_passive_1": {
+  "definition": "arcane_tier_1_passive_1",
+  "x": -200,
+  "y": 75
+ },
+ "arcane_tier_1_passive_2": {
+  "definition": "arcane_tier_1_passive_2",
+  "x": -100,
+  "y": 75
+ },
+ "arcane_tier_2_spell_1_root": {
+  "definition": "arcane_tier_2_spell_1_root",
+  "x": -182,
+  "y": 115
+ },
+ "arcane_tier_2_spell_1_modifier_1": {
+  "definition": "arcane_tier_2_spell_1_modifier_1",
+  "x": -204,
+  "y": 153
+ },
+ "arcane_tier_2_spell_1_modifier_2": {
+  "definition": "arcane_tier_2_spell_1_modifier_2",
+  "x": -160,
+  "y": 153
+ },
+ "arcane_tier_2_spell_2_root": {
+  "definition": "arcane_tier_2_spell_2_root",
+  "x": -104,
+  "y": 115
+ },
+ "arcane_tier_2_spell_2_modifier_1": {
+  "definition": "arcane_tier_2_spell_2_modifier_1",
+  "x": -126,
+  "y": 153
+ },
+ "arcane_tier_2_spell_2_modifier_2": {
+  "definition": "arcane_tier_2_spell_2_modifier_2",
+  "x": -82,
+  "y": 153
+ },
+ "arcane_tier_2_passive_1": {
+  "definition": "arcane_tier_2_passive_1",
+  "x": -175,
+  "y": 195
+ },
+ "arcane_tier_2_passive_2": {
+  "definition": "arcane_tier_2_passive_2",
+  "x": -115,
+  "y": 195
+ },
+ "fire_b": {
+  "definition": "fire_b",
+  "x": 0,
+  "y": 45
+ },
+ "fire_tier_1_passive_1": {
+  "definition": "fire_tier_1_passive_1",
+  "x": -50,
+  "y": 75
+ },
+ "fire_tier_1_passive_2": {
+  "definition": "fire_tier_1_passive_2",
+  "x": 50,
+  "y": 75
+ },
+ "fire_tier_2_spell_1_root": {
+  "definition": "fire_tier_2_spell_1_root",
+  "x": -32,
+  "y": 115
+ },
+ "fire_tier_2_spell_1_modifier_1": {
+  "definition": "fire_tier_2_spell_1_modifier_1",
+  "x": -54,
+  "y": 153
+ },
+ "fire_tier_2_spell_1_modifier_2": {
+  "definition": "fire_tier_2_spell_1_modifier_2",
+  "x": -10,
+  "y": 153
+ },
+ "fire_tier_2_spell_2_root": {
+  "definition": "fire_tier_2_spell_2_root",
+  "x": 46,
+  "y": 115
+ },
+ "fire_tier_2_spell_2_modifier_1": {
+  "definition": "fire_tier_2_spell_2_modifier_1",
+  "x": 24,
+  "y": 153
+ },
+ "fire_tier_2_spell_2_modifier_2": {
+  "definition": "fire_tier_2_spell_2_modifier_2",
+  "x": 68,
+  "y": 153
+ },
+ "fire_tier_2_passive_1": {
+  "definition": "fire_tier_2_passive_1",
+  "x": -25,
+  "y": 195
+ },
+ "fire_tier_2_passive_2": {
+  "definition": "fire_tier_2_passive_2",
+  "x": 35,
+  "y": 195
+ },
+ "frost_b": {
+  "definition": "frost_b",
+  "x": 150,
+  "y": 45
+ },
+ "frost_tier_1_passive_1": {
+  "definition": "frost_tier_1_passive_1",
+  "x": 100,
+  "y": 75
+ },
+ "frost_tier_1_passive_2": {
+  "definition": "frost_tier_1_passive_2",
+  "x": 200,
+  "y": 75
+ },
+ "frost_tier_2_spell_1_root": {
+  "definition": "frost_tier_2_spell_1_root",
+  "x": 118,
+  "y": 115
+ },
+ "frost_tier_2_spell_1_modifier_1": {
+  "definition": "frost_tier_2_spell_1_modifier_1",
+  "x": 96,
+  "y": 153
+ },
+ "frost_tier_2_spell_1_modifier_2": {
+  "definition": "frost_tier_2_spell_1_modifier_2",
+  "x": 140,
+  "y": 153
+ },
+ "frost_tier_2_spell_2_root": {
+  "definition": "frost_tier_2_spell_2_root",
+  "x": 196,
+  "y": 115
+ },
+ "frost_tier_2_spell_2_modifier_1": {
+  "definition": "frost_tier_2_spell_2_modifier_1",
+  "x": 174,
+  "y": 153
+ },
+ "frost_tier_2_spell_2_modifier_2": {
+  "definition": "frost_tier_2_spell_2_modifier_2",
+  "x": 218,
+  "y": 153
+ },
+ "frost_tier_2_passive_1": {
+  "definition": "frost_tier_2_passive_1",
+  "x": 125,
+  "y": 195
+ },
+ "frost_tier_2_passive_2": {
+  "definition": "frost_tier_2_passive_2",
+  "x": 185,
+  "y": 195
+ }
+}

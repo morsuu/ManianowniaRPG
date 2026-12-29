@@ -1,0 +1,78 @@
+{
+ "start": {
+  "definition": "start",
+  "x": 0,
+  "y": 0,
+  "root": true
+ },
+ "zdr1": {
+  "definition": "zdr1",
+  "x": -90,
+  "y": 40
+ },
+ "zdr2": {
+  "definition": "zdr2",
+  "x": -90,
+  "y": 85
+ },
+ "panc": {
+  "definition": "panc",
+  "x": -120,
+  "y": 125
+ },
+ "odrz": {
+  "definition": "odrz",
+  "x": -60,
+  "y": 125
+ },
+ "ruch": {
+  "definition": "ruch",
+  "x": -30,
+  "y": 40
+ },
+ "upad": {
+  "definition": "upad",
+  "x": -30,
+  "y": 85
+ },
+ "oddech": {
+  "definition": "oddech",
+  "x": 0,
+  "y": 125
+ },
+ "rol1": {
+  "definition": "rol1",
+  "x": 30,
+  "y": 40
+ },
+ "rol2": {
+  "definition": "rol2",
+  "x": 30,
+  "y": 85
+ },
+ "rol3": {
+  "definition": "rol3",
+  "x": 60,
+  "y": 125
+ },
+ "kop1": {
+  "definition": "kop1",
+  "x": 90,
+  "y": 40
+ },
+ "kop2": {
+  "definition": "kop2",
+  "x": 90,
+  "y": 85
+ },
+ "zasieg": {
+  "definition": "zasieg",
+  "x": 120,
+  "y": 125
+ },
+ "szcz": {
+  "definition": "szcz",
+  "x": 0,
+  "y": 175
+ }
+}

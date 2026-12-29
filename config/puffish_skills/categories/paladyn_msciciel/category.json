@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Mściciel",
+  "color": "yellow",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Paladyn.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "paladins:iron_claymore"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}

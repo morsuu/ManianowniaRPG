@@ -1,0 +1,21 @@
+{
+ "title": {
+  "text": "Uzdrowiciel",
+  "color": "white",
+  "bold": true
+ },
+ "description": {
+  "text": "Podklasa: Kapłan.",
+  "color": "gray"
+ },
+ "icon": {
+  "type": "item",
+  "data": {
+   "item": "minecraft:glistering_melon_slice"
+  }
+ },
+ "background": "minecraft:textures/block/deepslate_bricks.png",
+ "unlocked_by_default": false,
+ "starting_points": 1,
+ "exclusive_root": false
+}
