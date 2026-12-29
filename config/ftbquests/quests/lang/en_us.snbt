@@ -43,6 +43,13 @@
 		""
 		"Wrócisz tu z każdego Kamienia podróżnego, wybierając „Obóz Bogusza”."
 	]
+	"task.116713A8B0397855.title": "Widziałem"
+	"quest.521D4C999ABF6700.title": "Karta postaci"
+	"quest.521D4C999ABF6700.quest_desc": [
+		"Naciśnij P. Zobaczysz wszystkie swoje statystyki: życie, atak, magię, uniki. Najedź na wiersz, a karta pokaże, skąd bierze się premia."
+		""
+		"W zakładce „Tytuły” zakładasz jeden zdobyty tytuł. Każdy coś daje i widać go przy nicku. W „Paski HP” ustawisz paski nad mobami i graczami (szybko: F6 i F7)."
+	]
 	"task.5062D6FC65D5EEC4.title": "Księga założona"
 	"quest.15DFD45A4F0E68A4.title": "Pierwszy czar"
 	"quest.15DFD45A4F0E68A4.quest_desc": [
@@ -915,11 +922,30 @@
 	"chapter.1CFE40E2F8979B7D.chapter_subtitle": [
 		"Wydaj ciężko zarobione"
 	]
-	"quest.74338A5821E48978.title": "Monety"
+	"task.716D6C7BD9FAC182.title": "Rozumiem"
+	"quest.74338A5821E48978.title": "Monety i portfel"
 	"quest.74338A5821E48978.quest_desc": [
-		"Questy płacą monetami. 10 miedzianych = 1 żelazna, 10 żelaznych = 1 złota, 10 złotych = 1 szmaragdowa. Przeliczysz je bankomatem (ATM)."
+		"Questy płacą monetami. 10 miedzianych = 1 żelazna, 10 żelaznych = 1 złota, 10 złotych = 1 szmaragdowa."
 		""
-		"Pozycje poniżej kupujesz ile razy chcesz: klikasz zadanie, żeby oddać monety, a potem odbierasz towar."
+		"Załóż portfel w slot akcesoriów, a monety będą same do niego wpadać. Portfel otwierasz średnikiem ( ; )."
+		""
+		"Wzmocnione potwory (z gwiazdką ★ przy nazwie) też zostawiają monety."
+	]
+	"task.189AAB10EEFD96B2.title": "Idę na zakupy"
+	"quest.1545E16F774DE16B.title": "Sklep Manianowni"
+	"quest.1545E16F774DE16B.quest_desc": [
+		"Wpisz /sklep albo zapytaj kowalkę Dobrawę w obozie. Płacisz prosto z portfela."
+		""
+		"Kupisz tam runy, strzały, jabłka, totem, klejnoty i zwrot punktów. Jest też FTB Ultimine: kupujesz je RAZ i już zawsze kopiesz całe żyły naraz, trzymając ` (klawisz nad Tabem)."
+	]
+	"task.525EE6BC20942CFF.title": "Rozumiem"
+	"quest.5AD449A0769C6EF6.title": "Podróże za monety"
+	"quest.5AD449A0769C6EF6.quest_desc": [
+		"/spawn: do obozu za 5 miedzianych"
+		"/home: do domu za 5 miedzianych"
+		"/tpa nick: do gracza za 1 żelazną (on wpisuje /tpaccept)"
+		""
+		"Stój spokojnie przez 4 sekundy. W trakcie walki to nie działa."
 	]
 	"quest.16A41CCEABD250AC.title": "Bankomat"
 	"quest.16A41CCEABD250AC.quest_desc": [
@@ -928,67 +954,6 @@
 	"quest.1B7E3E60FE5422FA.title": "Własny sklep"
 	"quest.1B7E3E60FE5422FA.quest_desc": [
 		"Gablota sprzedaje innym graczom, gdy cię nie ma. Lepsze towary wymagają lepszych maszyn (vending machine)."
-	]
-	"reward.3D62541730E30B74.title": "Zwróć punkty"
-	"quest.767995F1AD76FC0B.title": "Zwrot punktów umiejętności"
-	"quest.767995F1AD76FC0B.quest_desc": [
-		"Oddaje wszystkie wydane punkty z drzewek."
-		""
-		"Cena: 5 x żelazna moneta."
-	]
-	"quest.321E484B0B81F88B.title": "Pakiet run"
-	"quest.321E484B0B81F88B.quest_desc": [
-		"Po 16 z każdej podstawowej."
-		""
-		"Cena: 2 x żelazna moneta."
-	]
-	"quest.35B0161BFA0505F8.title": "Kołczan strzał"
-	"quest.35B0161BFA0505F8.quest_desc": [
-		"64 zwykłe i 16 widmowych."
-		""
-		"Cena: 2 x żelazna moneta."
-	]
-	"quest.353EF43EC5FDA0D3.title": "Złote jabłka"
-	"quest.353EF43EC5FDA0D3.quest_desc": [
-		"Cztery sztuki na trudną walkę."
-		""
-		"Cena: 4 x żelazna moneta."
-	]
-	"quest.32B5D38FB839C259.title": "Totem nieśmiertelności"
-	"quest.32B5D38FB839C259.quest_desc": [
-		"Drogo, ale śmierć kosztuje więcej."
-		""
-		"Cena: 2 x złota moneta."
-	]
-	"quest.1CCBAEF881281C6A.title": "Zakuta wiedza"
-	"quest.1CCBAEF881281C6A.quest_desc": [
-		"32 butelki doświadczenia."
-		""
-		"Cena: 5 x żelazna moneta."
-	]
-	"quest.1201CECC0FD239C3.title": "Losowe klejnoty"
-	"quest.1201CECC0FD239C3.quest_desc": [
-		"Rubin, szafir i topaz."
-		""
-		"Cena: 1 x złota moneta."
-	]
-	"quest.5FB295717D489678.title": "Sztabka netherytu"
-	"quest.5FB295717D489678.quest_desc": [
-		"Dla tych, którzy nie znoszą kopania."
-		""
-		"Cena: 4 x złota moneta."
-	]
-	"quest.115E7951844EDC01.title": "Odłamki duszy"
-	"quest.115E7951844EDC01.quest_desc": [
-		"Skrót do pieczęci dla bogatych."
-		""
-		"Cena: 3 x złota moneta."
-	]
-	"quest.1B8DAC36610DC333.title": "Mityczna esencja"
-	"quest.1B8DAC36610DC333.quest_desc": [
-		"Dla bardzo bogatych."
-		""
-		"Cena: 3 x szmaragdowa moneta."
 	]
 	"chapter.313FD5C982569C7E.title": "Odkrywca"
 	"chapter.313FD5C982569C7E.chapter_subtitle": [

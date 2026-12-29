@@ -28,6 +28,8 @@ key_gui.xaero_minimap_settings:key.keyboard.unknown
 key_key.legendary_monsters.mossy_chestplate_ability:key.keyboard.y
 key_key.cataclysm.boots_ability:key.keyboard.x
 key_key.legendary_monsters.roar_ability:key.keyboard.v
-key_supplementaries.keybind.quiver:key.keyboard.grave.accent
+key_supplementaries.keybind.quiver:key.keyboard.left.bracket
 key_key.lightmanscurrency.open_wallet:key.keyboard.semicolon
 key_key.aether.invisibility_toggle.desc:key.keyboard.apostrophe
+key_key.socialInteractions:key.keyboard.unknown
+key_key.ftbultimine:key.keyboard.grave.accent

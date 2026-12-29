@@ -58,6 +58,12 @@ POD_KOL={'mag_ogien':'d4582a','mag_mroz':'6fc7e8','mag_arkana':'a45bd6','wiedzmi
 for k in PD:
     c=POD_KOL.get(k) or '%02x%02x%02x'%mix(hx(KOL[k.split('_')[0]]),(255,255,255) if list(PD).index(k)%2 else CIEN,.18); glif('ch_'+k,choragiew(hx(c),18,72),35); glif('duza_'+k,choragiew(hx(c),54,72),17)
 glif('tak',przycisk(90,hx('3f9b4f'),0),107); glif('nie',przycisk(54,hx('6a5a7d'),0),107)
+def siatka(kol,wie):
+    im=Image.new('RGBA',(kol*18,wie*18)); d=ImageDraw.Draw(im)
+    for r in range(wie):
+        for c in range(kol): x,y=c*18,r*18; d.rectangle((x,y,x+17,y+17),fill=hx('221a2e'),outline=ZC); d.line((x+1,y+1,x+16,y+1),fill=CIEN); d.line((x+1,y+1,x+1,y+16),fill=CIEN)
+    return im
+glif('siatka',siatka(7,3),35)
 SP={}
 for i,n in enumerate((1,2,4,8,16,32,64,128,256)): SP[-n]=chr(0xE100+i); SP[n]=chr(0xE110+i)
 json.dump({'providers':[{'type':'space','advances':{v:k for k,v in SP.items()}}]+PR},open(A+'font/gui.json','w',encoding='utf-8'))
@@ -127,6 +133,7 @@ for k in KL:
         t=SKR.get(p,PD[p][0]); y=(112 if len(ps)==2 else 107 if j%2==0 else 116); 
         s.tekst(t,0,y,JASNY,max(6+sz(t)/2,min(170-sz(t)/2,16+18*UKL[k][p])))
     STR['pod_'+k]=s
+s=Strona(); s.tekst('Sklep Manianowni',0,7,ZLOTY,88); s.tekst('Kliknij towar, żeby kupić',0,20,SZARY,88); s.glif('siatka',25); s.tekst('Płacisz z portfela',0,107,JASNY,88); STR['sklep']=s
 D={'strony':{k:v.seg for k,v in STR.items()},'klasy':{k:{'nazwa':v[0],'opis':v[3]} for k,v in KL.items()},'pod':{k:{'nazwa':v[0],'opis':v[2]} for k,v in PD.items()},'uklad':UKL}
 open('kubejs/server_scripts/a_dane_gui.js','w',encoding='utf-8').write('// Generowane przez narzedzia/gui.py\nconst GUI = '+json.dumps(D,ensure_ascii=True)+'\n')
 R=['// Generowane przez narzedzia/gui.py: niewidoczne w EMI ikony okien',"StartupEvents.registry('item', e => {","  e.create('ui_pusty').texture('kubejs:item/ui_pusty')"]

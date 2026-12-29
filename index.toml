@@ -118,11 +118,11 @@ hash = "06e9d44a9d380d2d2f2581aee5de5c47b62abb39f3607bc271fe9f31e1ce9518"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/poczatek.snbt"
-hash = "aa8cea3adfd24a79fae18c7426d4d3db7771b7bd60914d15965d660565aed2b7"
+hash = "d79255b9a2d611eb6a505301159d9a012854a9b5fa23bb070258aa3291b3de08"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/sklep.snbt"
-hash = "b65d5bd463466b8a77a35484dbaab404e68ab0bc66b0077e2f405407998a6079"
+hash = "2767a598680b456ba11f276255da93aedbcf0d58391f47e2436d5da57da744d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wygoda.snbt"
@@ -134,15 +134,27 @@ hash = "620c167ee3f98846e83dc2a5327d9cd79f39c028383ae1a8732796ef117e90e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "312e8e989f74df0db9419808ad5a96a32eceb17e180694b53b63601ef91fb1a1"
+hash = "acfdbdb8ecd2a3fff08e4b14c19127a65f9a6f40e06ca279ed50ec1cfd63992c"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pl_pl.snbt"
-hash = "312e8e989f74df0db9419808ad5a96a32eceb17e180694b53b63601ef91fb1a1"
+hash = "acfdbdb8ecd2a3fff08e4b14c19127a65f9a6f40e06ca279ed50ec1cfd63992c"
+
+[[files]]
+file = "config/ftbultimine-client.snbt"
+hash = "a234745967074e6c69bacd72c6f92bc1159555eb174372ba72b12e7d10210211"
+
+[[files]]
+file = "config/ftbultimine-server.snbt"
+hash = "6e952ee7dcb38035ef06ef980c2895afdbbe31b387df8c394ee5388777239c3f"
 
 [[files]]
 file = "config/legendary_monsters-common.toml"
 hash = "8571628deb6636b8d667d18c7ecab260babc4b1d054e120e3f1a5b5d9e18fa70"
+
+[[files]]
+file = "config/lightmanscurrency-server.txt"
+hash = "09d821dc92abcdddd787be273f100a5e3c3f11022db71a020f6f3de3ee540207"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
@@ -769,6 +781,10 @@ file = "config/puffish_skills/config.json"
 hash = "09036fbc52f21e9eaa947d220d59b6eb5e6d6b5abcc4b082f262f74e32a1d335"
 
 [[files]]
+file = "config/sodiumdynamiclights-client.toml"
+hash = "65d464049c8beb3991cb43d7ae750d505aa507f00ec43509f9a7b648f71d512b"
+
+[[files]]
 file = "kubejs/assets/easy_npc/textures/gui/dialog/scene_large.png"
 hash = "9fd3f9623a82cd30d6ae59f32a74f90f212bb391e9a7cfb7d2a3e32155bb4b93"
 
@@ -798,7 +814,7 @@ hash = "80d474e93b0e35cd4ac1d8427839f0b59ae5b19bb48d5a475e504fb9e06da090"
 
 [[files]]
 file = "kubejs/assets/kubejs/font/gui.json"
-hash = "e1a94fb0c3ba1d4bfb2b977e611a15fa4a8aac7dc9c0f31b78908d6f98116387"
+hash = "0b05776f05a1cb178fdc38afd676ea4298504b3d56519653611f67f7baf7e610"
 
 [[files]]
 file = "kubejs/assets/kubejs/font/l105.json"
@@ -1089,6 +1105,10 @@ file = "kubejs/assets/kubejs/textures/gui/panel.png"
 hash = "52bffb776e5285313737ddab5721548973945d165397823814e635a022a1f156"
 
 [[files]]
+file = "kubejs/assets/kubejs/textures/gui/siatka.png"
+hash = "cc4e8c5d0c6deed7044014464589a59d57b99b7bdeb098f27fc780568a961747"
+
+[[files]]
 file = "kubejs/assets/kubejs/textures/gui/tak.png"
 hash = "0dabc143e11348e87f5b46f8eea7cb1d9d3e8691f2cde2e21588ae3ca6f078b1"
 
@@ -1170,7 +1190,7 @@ hash = "cee06aa427eb83b043c3cdf735354531586560260878f7ac7e0e3f2f3bd57b27"
 
 [[files]]
 file = "kubejs/assets/manianownia_pl/lang/pl_pl.json"
-hash = "3bf0718b50af3166519cbe4ba2d11b13fd2c443498f46ac3c3ddcbceed1f3f32"
+hash = "73ae225bb9b517ac81369909f3e9ef2e4e446605f360452011ac838fdbdab5d2"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
@@ -1533,6 +1553,14 @@ file = "kubejs/assets/witcher_rpg/lang/pl_pl.json"
 hash = "49a79799ed8b61b51b8029061b264833b5fe7b0aacc62b99098b6812ba1ecb8d"
 
 [[files]]
+file = "kubejs/assets/xaerobetterpvp/gui/minimap_frame.png"
+hash = "859491aaa4bc265bb4528cbf3d315f02575d9c32573b485eac916fe38c27d64a"
+
+[[files]]
+file = "kubejs/client_scripts/karta.js"
+hash = "a84daf0f707d494246899cdb5018a86336280dc85fb88ad83e7a204a48fde342"
+
+[[files]]
 file = "kubejs/client_scripts/ukryj.js"
 hash = "c7fa653a1185bedb412604b0641c6a14fc13dd8aef7258e51f6a1969761278fc"
 
@@ -1610,7 +1638,7 @@ hash = "89a3f42a3e8e95e7b29b359de77cddc55975fd64adc42fdc39f6fe39749b9a7b"
 
 [[files]]
 file = "kubejs/data/manianownia/easy_npc/preset/humanoid_slim/kowalka.npc.snbt"
-hash = "de1538847c852d256103e3e551a4c16fe7fc7e54c484fc599544fb5171963d63"
+hash = "8e7642156d92a5666ca1e9a0b299f9f8966e3be1c58f4ed4366327d87026c38c"
 
 [[files]]
 file = "kubejs/data/manianownia/easy_npc/preset/humanoid_slim/mira.npc.snbt"
@@ -1630,11 +1658,19 @@ hash = "9d6fd70167517f1cf3521c94ea4c314a3773cb47bd940e57b45353ba0759c27e"
 
 [[files]]
 file = "kubejs/server_scripts/a_dane_gui.js"
-hash = "39ef7de6777134e99b310c06d4d0619063dde2a81abbdfb5e95d69b9ba81f056"
+hash = "8823128f7ea8302daf2013c3acde01ce039aaccb55e0f98c6ef95f487a239af9"
 
 [[files]]
 file = "kubejs/server_scripts/a_dane_postaci.js"
 hash = "dd0ac5e1138a29e1f2ae89b5ad93fab91c2af4516393088ac89014d1ed1fb363"
+
+[[files]]
+file = "kubejs/server_scripts/a_monety.js"
+hash = "166c5f21baa2a1a2eaa44b038c9caad3307eb42782662791a77c8762bddc9411"
+
+[[files]]
+file = "kubejs/server_scripts/a_tytuly.js"
+hash = "fc94a738f83d20021d53b749e6fbc9a9663ed48684853751dee377ba5f79bea7"
 
 [[files]]
 file = "kubejs/server_scripts/bossowie.js"
@@ -1642,19 +1678,35 @@ hash = "48ff0a02e106ea7f5a3a27be09d1ca3890244de4e634c4aeca03efde03d3c748"
 
 [[files]]
 file = "kubejs/server_scripts/dom.js"
-hash = "f74a3b7d8fc3e6e176045df8cfda1b1bd86731ed992bc30ea8da809eb01468d0"
+hash = "fd6331b7b4cc0ad68e09b3f80269b2d74bd2734dea3e86934db23248115f9583"
+
+[[files]]
+file = "kubejs/server_scripts/elity.js"
+hash = "d09d8bbfe66bfe622a45df1c81bcb48e43a33d5788df18f0befd46949a104ffe"
 
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
 hash = "1631c8c7d2837b09b9791481be4451298b5521bf8b6dd2827c21efce151fefa3"
 
 [[files]]
+file = "kubejs/server_scripts/logi.js"
+hash = "3ae8dacabb870d9d4fc5913eab3780f78580c8b139478b23cf494413d09ae129"
+
+[[files]]
 file = "kubejs/server_scripts/oboz.js"
-hash = "44e2e6343e4bed938b48c87b9e22cffeb88a094bc664b16406059cc591a7fc14"
+hash = "0219feaaf5f6176b5ee6e3d2c2e1006e0fc5822a3723896e6037ebb580cf8b42"
 
 [[files]]
 file = "kubejs/server_scripts/okna.js"
-hash = "8e97759289ae606ce39a10adab35b3c427bfa6a05a3b8b7b6823ad06ab53f5e9"
+hash = "a78e30b8b6879643db56206bd18ade1d6036a976747472bddf7c3f7628058565"
+
+[[files]]
+file = "kubejs/server_scripts/podroze.js"
+hash = "725884dbe1ecca54a179220b986c57b1be6fbf4df74de69f244168a70934e29f"
+
+[[files]]
+file = "kubejs/server_scripts/sklep.js"
+hash = "3919c0a3ea2eaa6949b2af489c04629deaa69f0252ada51aa414d650a48b5b73"
 
 [[files]]
 file = "kubejs/startup_scripts/ikony_gui.js"
@@ -1663,6 +1715,10 @@ hash = "e882d18a529baffc476eefeb3d6861d033d0195d86f500d6520462c8e408b962"
 [[files]]
 file = "kubejs/startup_scripts/przedmioty.js"
 hash = "9394be2046514f69ccbddc930a2993578a1eed3e06d04f870cfef5de8fbdafd0"
+
+[[files]]
+file = "kubejs/startup_scripts/ultimine.js"
+hash = "15ed035e75859eda5b26e872f904ca9709e49eb94ecc61f154d69a0d09784239"
 
 [[files]]
 file = "mods/aether.pw.toml"
@@ -1790,6 +1846,11 @@ hash = "e40f9a379a9401202a5c3045b6180263739781c10d98270b1466b7d11acfece8"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "229d21827b9bf4027d8fb2253ce7f45a6f443b5f87cd3e66df3d274eb1c61cdd"
+metafile = true
+
+[[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "e96619b600ed9115e418d6de3f08d36ac4f15051306108877016e92471a3af66"
 metafile = true
@@ -1887,6 +1948,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams.pw.toml"
 hash = "13503c3581d91a1676b37abdbf16a5c62f7c3f1fb533803e7a32391a9e35364b"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine.pw.toml"
+hash = "adc1a44377cd2e9d6d801cf0720e8d36a52e6c7ad1ca5ea13439f46aee52f47a"
 metafile = true
 
 [[files]]
@@ -2010,6 +2076,10 @@ hash = "52c08f9615d2f2405927489a22bb4725caabfbf8af6b6dd2db8057e46beb5799"
 metafile = true
 
 [[files]]
+file = "mods/manianownia-ui-1.0.0.jar"
+hash = "8698898e2ba256696f32a8a052ace196b3d01a3d69727d546ae1a4c12bd3bffc"
+
+[[files]]
 file = "mods/mmmmmmmmmmmm.pw.toml"
 hash = "37692d1d56ae39f5c1cac0901b2b1c88a96e598238bdf9bb4ab6c4c7da951bf9"
 metafile = true
@@ -2115,6 +2185,11 @@ hash = "6aa4d5df4a0e0997ba1fd3af06ebfe362a331c4184f20c2d1dc165b3a66d2de5"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "b78bb734aa1eb7e00ee90a74321b075a31379ad14650bb53871cb45e4de67630"
+metafile = true
+
+[[files]]
 file = "mods/shield-api.pw.toml"
 hash = "81a2b8fb7f98576671f44acad6d96511ed0dc706ed6e085601cf9abeb6ea1866"
 metafile = true
@@ -2130,8 +2205,18 @@ hash = "1da5753e83ce49d95a00bd72f3d2ea8a5b696ee58a5995ca24ffb1ade51a491e"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "f1a7dae839e7cb9402a9c9fcc74abb2a15a0e22284b479063b9350ad1b2c138a"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "c9be6dd2ebcb3dcc271b5c7886439ee527fdb0784ef18dc454f1fa9bb9a3a699"
+metafile = true
+
+[[files]]
+file = "mods/sodium-options-api.pw.toml"
+hash = "102591d8b36e11db8296df3c4a0d1c731e2e66079d9c4e269f297ff9a31ccd1a"
 metafile = true
 
 [[files]]
@@ -2187,6 +2272,11 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "41e489a6745f9ed29deca2841adf906843351cb059be8521cd249665341ee847"
+metafile = true
+
+[[files]]
+file = "mods/txnilib.pw.toml"
+hash = "9827f298648732b84f625d88122976c4afacab027fa94af899521ff25267c059"
 metafile = true
 
 [[files]]
@@ -2266,5 +2356,5 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "e93e1688ce85c141b0ea63e8d42a7d69d202731d457d5b04f36e2ba820afa21a"
+hash = "dd62736e396fb852c5458a420a4c6a91de92762fde995dff27809e78ac4df47d"
 preserve = true

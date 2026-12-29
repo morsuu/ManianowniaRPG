@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="manianownia_ui"
+version="1.0.0"
+displayName="ManianowniaRPG: interfejs"
+description='''Paski zdrowia nad mobami i graczami oraz karta postaci (statystyki, tytuly, ustawienia).'''

@@ -41,11 +41,13 @@ const odswiezTytul = p => {
   const d = dane(p.server, p.uuid.toString()), kid = d.getString('klasa'), nick = String(p.username), sb = p.server.getScoreboard(), nt = 'rpg_' + p.uuid.toString().substring(0, 12)
   const nazwa = kid === '' ? '' : (d.getString('pod') === '' ? GUI.klasy[kid].nazwa : GUI.pod[kid + '_' + d.getString('pod')].nazwa) + ' ' + poziomPostaci(p, d)
   let t = sb.getPlayerTeam(nt)
-  if (ostatniTytul[nick] === nazwa && t && sb.getPlayersTeam(nick)) return nazwa
+  const tyt = TYTULY[d.getString('tytul')], pelna = nazwa + '|' + d.getString('tytul')
+  if (ostatniTytul[nick] === pelna && t && sb.getPlayersTeam(nick)) return nazwa
   if (!t) t = sb.addPlayerTeam(nt)
   t.setPlayerPrefix(nazwa === '' ? Text.of('') : Text.of('[' + nazwa + '] ').color(KLASY[kid].kolor))
+  t.setPlayerSuffix(tyt ? Text.of(' «' + tyt.nazwa + '»').color('#' + tyt.kolor) : Text.of(''))
   sb.addPlayerToTeam(nick, t)
-  ostatniTytul[nick] = nazwa
+  ostatniTytul[nick] = pelna
   return nazwa
 }
 PlayerEvents.loggedIn(e => { ostatniTytul[String(e.player.username)] = null; odswiezTytul(e.player) })

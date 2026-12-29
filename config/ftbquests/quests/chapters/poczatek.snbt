@@ -215,6 +215,35 @@
 			]
 		}
 		{
+			id: "521D4C999ABF6700"
+			icon: {
+				id: "minecraft:name_tag"
+				count: 1
+			}
+			tasks: [
+				{
+					type: "checkmark"
+					id: "116713A8B0397855"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						id: "lightmanscurrency:coin_copper"
+						count: 1
+					}
+					count: 20
+					id: "37F4E717B6A8D844"
+				}
+			]
+			x: 4.4d
+			y: -1.5d
+			dependencies: [
+				"387EBD65B9847525"
+			]
+		}
+		{
 			id: "15DFD45A4F0E68A4"
 			icon: {
 				id: "spell_engine:spell_binding"
@@ -243,7 +272,7 @@
 				}
 			]
 			x: 4.4d
-			y: -1.5d
+			y: 3.0d
 			dependencies: [
 				"387EBD65B9847525"
 			]
@@ -272,7 +301,7 @@
 				}
 			]
 			x: 4.4d
-			y: 3.0d
+			y: -3.0d
 			dependencies: [
 				"387EBD65B9847525"
 			]

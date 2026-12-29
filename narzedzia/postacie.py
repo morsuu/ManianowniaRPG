@@ -90,7 +90,7 @@ postac('kapitan','humanoid','KNIGHT_02','Kapitan Bogusz','#F2C86B',(1201,2044,-7
 # ===== KOWALKA: sprzet i naprawa =====
 NAPRAWA=guzik('napraw','Napraw (4 żel. monety)',[KONIEC,komenda('/rpg napraw @initiator')])
 DOM=guzik('dom','Znasz się na domach?',do('dom')); MAG=guzik('magazyn','Gdzie trzymać łupy?',do('magazyn'))
-ST=[NAPRAWA,DOM,MAG,PA()]
+ST=[NAPRAWA,guzik('sklep','Pokaż towar',[KONIEC,komenda('/rpg okno_sklep @initiator')]),DOM,MAG,PA()]
 K=[dialog('zelazo','Dobrawa, kowalka. Na początek żelazo, i to dużo.\n\nZbroja twojej klasy jest lepsza od zwykłej: wpisz jej nazwę w okienku EMI po prawej, a zobaczysz recepturę.',ST,60,etap('kowalka','zelazo',U(BM+'lich'))),
  dialog('diament','Żelazo już ci nie wystarczy. Teraz diament: zbroja i broń klasy z drugiego poziomu.\n\nRunę albo klejnot włożysz w gniazdo. Zawsze to parę procent więcej.',ST,50,etap('kowalka','diament',U(CT+'ancient_remnant'))),
  dialog('netheryt','Na piekło tylko netheryt. Szukaj pradawnych szczątków nisko, koło poziomu 15.\n\nPodnieś nim zbroję klasy na stole kowalskim.',ST,40,etap('kowalka','netheryt',U(CT+'ignis'))),

@@ -1438,5 +1438,77 @@
   "title": "Bookshelf",
   "client": "required",
   "server": "required"
+ },
+ "xv94TkTM": {
+  "cat": "klient",
+  "file": "Controlling-neoforge-1.21.1-19.0.7.jar",
+  "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/oxEkNE0l/Controlling-neoforge-1.21.1-19.0.7.jar",
+  "size": 77540,
+  "vt": "release",
+  "sha": "b7d2cec22a40642db9669fedd054a0277fb1f5c7750a89b5fbb3fabeae33e2a21ef1d89d1e87892c0b46fdaa4bdd4e74087bf375bf1d3f22f1492efa5406f916",
+  "slug": "controlling",
+  "title": "Controlling",
+  "client": "required",
+  "server": "unsupported"
+ },
+ "fuuu3xnx": {
+  "cat": "klient",
+  "file": "Searchables-neoforge-1.21.1-1.0.2.jar",
+  "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/iEE85X0w/Searchables-neoforge-1.21.1-1.0.2.jar",
+  "size": 77326,
+  "vt": "release",
+  "sha": "d0824bac1900142ac9a53e68f7ec3b4c0d33d9366bbd3f1d0d93eed860e5eb6b5e6f5a215a69bfffa70bcb48573ff49b5a12bbaa96096ceac6636000d506027a",
+  "slug": "searchables",
+  "title": "Searchables",
+  "client": "required",
+  "server": "unsupported"
+ },
+ "PxQSWIcD": {
+  "cat": "klient",
+  "file": "sodium_dynamic_lights-2.0.2+1.21.1-neoforge.jar",
+  "url": "https://cdn.modrinth.com/data/PxQSWIcD/versions/4cI3bWuZ/sodium_dynamic_lights-2.0.2%2B1.21.1-neoforge.jar",
+  "size": 510446,
+  "vt": "release",
+  "sha": "84f8b6246d91f69f7dd8c2b4a84566a4d9873e914be13cc3a45c0728c17f70c345de54f2b13a6bbd53e706dcb39e06c825c3d914a7a915aa838f1daaa0c0ce80",
+  "slug": "sodium-dynamic-lights",
+  "title": "Sodium Dynamic Lights",
+  "client": "required",
+  "server": "unsupported"
+ },
+ "Es5v4eyq": {
+  "cat": "klient",
+  "file": "sodium_options_api-2.2.1+1.21.1-neoforge.jar",
+  "url": "https://cdn.modrinth.com/data/Es5v4eyq/versions/EmO1J3rE/sodium_options_api-2.2.1%2B1.21.1-neoforge.jar",
+  "size": 404902,
+  "vt": "release",
+  "sha": "93c80491f152d12c2d9fa9dbeec74cf091664c04e9c7652297daeaff313afb8c98ce68186dfecab107cb00cee13c09a4d9d6847daa999ced80c15959ab249a2e",
+  "slug": "sodium-options-api",
+  "title": "Sodium Options API",
+  "client": "required",
+  "server": "unsupported"
+ },
+ "vBbPDuOs": {
+  "cat": "klient",
+  "file": "txnilib-2.1.0+1.21.1-neoforge.jar",
+  "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0%2B1.21.1-neoforge.jar",
+  "size": 718922,
+  "vt": "release",
+  "sha": "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f71564372474cf9d3f07f9697d8b37a174bc838c3054728f57a99f5518dec15c413",
+  "slug": "txnilib",
+  "title": "TxniLib",
+  "client": "required",
+  "server": "unsupported"
+ },
+ "ftb-ultimine": {
+  "cat": "narzedzia",
+  "file": "ftb-ultimine-neoforge-2101.1.17.jar",
+  "url": "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-ultimine-neoforge/2101.1.17/ftb-ultimine-neoforge-2101.1.17.jar",
+  "size": 188562,
+  "vt": "release",
+  "sha": "821fe73d32417169eba29b85ec202e8198e526f0b95a8cd173ac843f48fc2db28e40e4602b7f044c4c7d38d4ba5acf35120703ded4eff29a44951b1aeffb542b",
+  "slug": "ftb-ultimine",
+  "title": "FTB Ultimine",
+  "client": "required",
+  "server": "required"
  }
 }

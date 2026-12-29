@@ -4,7 +4,7 @@ const PRZESTRZEN = /air$|grass$|fern$|flower|poppy|dandelion|tulip|daisy|bluet|o
 const $HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types')
 const $WA = Java.loadClass('net.blay09.mods.waystones.api.WaystonesAPI')
 const $WV = Java.loadClass('net.blay09.mods.waystones.api.WaystoneVisibility')
-const obozDane = s => { const pd = s.persistentData; if (!pd.contains('mrpg_oboz')) pd.put('mrpg_oboz', {}); return pd.getCompound('mrpg_oboz') }
+const obozDane = s => { let pd = s.persistentData; if (!pd.contains('mrpg_oboz')) pd.put('mrpg_oboz', {}); return pd.getCompound('mrpg_oboz') }
 const ziemia = (l, x, z) => {
   let y = l.getHeight($HM.WORLD_SURFACE, x, z)
   for (let i = 0; i < 4 && y > l.minBuildHeight + 1 && PRZESTRZEN.test(String(l.getBlock(x, y - 1, z).id)); i++) y--
@@ -32,8 +32,8 @@ const szukajPlacu = (l, sx, sz) => {
   return naj && naj.r <= 5 ? naj : null
 }
 const postawOboz = (s, l, x, y, z) => {
-  const k = c => s.runCommandSilent('execute in ' + l.dimension + ' run ' + c)
-  const b = (dx, dy, dz, id) => k(`setblock ${x + dx} ${y + dy} ${z + dz} ${id}`)
+  let k = c => s.runCommandSilent('execute in ' + l.dimension + ' run ' + c)
+  let b = (dx, dy, dz, id) => k(`setblock ${x + dx} ${y + dy} ${z + dz} ${id}`)
   k(`forceload add ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
   k(`kill @e[tag=mrpg_oboz]`)
   k(`fill ${x - 4} ${y} ${z - 4} ${x + 4} ${y + 6} ${z + 4} air`)
@@ -64,19 +64,19 @@ const postawOboz = (s, l, x, y, z) => {
     k(`execute positioned ${gdzie} run tag @e[type=easy_npc:${n[0].split('/')[0]},distance=..1.5] add mrpg_oboz`)
   })
   k(`forceload remove ${x - 5} ${z - 5} ${x + 5} ${z + 5}`)
-  const d = obozDane(s); d.putBoolean('jest', true); d.putInt('x', x); d.putInt('y', y); d.putInt('z', z)
+  let d = obozDane(s); d.putBoolean('jest', true); d.putInt('x', x); d.putInt('y', y); d.putInt('z', z)
 }
 const gdzieOboz = p => {
-  const d = obozDane(p.server)
+  let d = obozDane(p.server)
   if (!d.getBoolean('jest')) { p.tell(Text.of('Nie ma jeszcze obozu. Admin postawi go komendą /rpg oboz.').yellow()); return 0 }
   p.tell(Text.of(`Obóz kapitana Bogusza: x ${d.getInt('x')}, z ${d.getInt('z')}. Wrócisz tu z każdego Kamienia podróżnego.`).gold()); return 1
 }
 PlayerEvents.loggedIn(e => {
-  const s = e.server, d = obozDane(s)
+  let s = e.server, d = obozDane(s)
   if (d.getBoolean('jest') || d.getInt('proby') >= 3) return
   s.scheduleInTicks(60, () => {
     if (d.getBoolean('jest')) return
-    const l = s.overworld(), sp = l.getSharedSpawnPos(), m = szukajPlacu(l, sp.getX(), sp.getZ())
+    let l = s.overworld(), sp = l.getSharedSpawnPos(), m = szukajPlacu(l, sp.getX(), sp.getZ())
     d.putInt('proby', d.getInt('proby') + 1)
     if (!m) { console.warn('Oboz: brak plaskiego miejsca przy starcie'); return }
     postawOboz(s, l, m.x, m.y, m.z)
@@ -84,28 +84,23 @@ PlayerEvents.loggedIn(e => {
   })
 })
 
-// oplaty w monetach
-const zaplac = (p, id, n) => {
-  if (p.inventory.count(id) < n) { p.tell(Text.of('Masz za mało monet w ekwipunku (wyjmij je z portfela).').red()); return false }
-  p.server.runCommandSilent(`clear ${p.username} ${id} ${n}`); return true
-}
 const napraw = p => {
-  const i = p.mainHandItem
+  let i = p.mainHandItem
   if (i.isEmpty() || !i.isDamageableItem()) { p.tell(Text.of('Weź do ręki to, co mam naprawić.').yellow()); return 0 }
   if (!i.isDamaged()) { p.tell(Text.of('Przecież to jest jak nowe.').yellow()); return 0 }
-  if (!zaplac(p, 'lightmanscurrency:coin_iron', 4)) return 0
+  if (!zaplac(p, 40)) return 0
   i.setDamageValue(0); p.server.runCommandSilent(`execute at ${p.username} run playsound minecraft:block.anvil.use player ${p.username} ~ ~ ~ 0.7 1`)
   p.tell(Text.of('Jak nowe. Następnym razem bij wroga, nie skały.').green()); return 1
 }
-const zwrotPlatny = p => zaplac(p, 'lightmanscurrency:coin_iron', 5) ? zwrotPunktow(p) : 0
+const zwrotPlatny = p => zaplac(p, 50) ? zwrotPunktow(p) : 0
 ServerEvents.commandRegistry(e => {
-  const C = e.commands, A = e.arguments
+  let C = e.commands, A = e.arguments
   e.register(C.literal('oboz').executes(c => gdzieOboz(c.source.playerOrException)))
-  const op = C.literal('rpg').requires(s => s.hasPermission(2))
-  const dla = (n, fn) => op.then(C.literal(n).then(C.argument('gracz', A.PLAYER.create(e)).executes(c => fn(A.PLAYER.getResult(c, 'gracz')))))
-  const jako = (n, kom) => dla(n, p => { p.server.scheduleInTicks(3, () => p.server.runCommandSilent(`execute as ${p.username} run ${kom}`)); return 1 })
+  let op = C.literal('rpg').requires(s => s.hasPermission(2))
+  let dla = (n, fn) => op.then(C.literal(n).then(C.argument('gracz', A.PLAYER.create(e)).executes(c => fn(A.PLAYER.getResult(c, 'gracz')))))
+  let jako = (n, kom) => dla(n, p => { p.server.scheduleInTicks(3, () => p.server.runCommandSilent(`execute as ${p.username} run ${kom}`)); return 1 })
   dla('napraw', napraw); dla('zwrot_platny', zwrotPlatny); jako('okno_klas', 'klasa'); jako('okno_podklas', 'podklasa'); jako('ksiega', 'ftbquests open_book')
-  op.then(C.literal('oboz').executes(c => { const p = c.source.playerOrException, q = p.blockPosition(); postawOboz(p.server, p.level, q.getX(), q.getY(), q.getZ()); return gdzieOboz(p) }))
+  op.then(C.literal('oboz').executes(c => { let p = c.source.playerOrException, q = p.blockPosition(); postawOboz(p.server, p.level, q.getX(), q.getY(), q.getZ()); return gdzieOboz(p) }))
   e.register(op)
 })
 

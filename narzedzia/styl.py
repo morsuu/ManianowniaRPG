@@ -72,6 +72,11 @@ if _en:
             o=Image.new('RGBA',im.size); d=ImageDraw.Draw(o)
             for i,k in enumerate((CI,ZC,ZL,CI)): d.rectangle((i,i,x1-i,y1-i),fill=NOC+(255,),outline=k+(255,))
             o=np.array(o); w=ma&~szare; w[:5]=w[y1-4:]=False; w[:,:5]=w[:,x1-4:]=False; o[w]=a[w]; zap(Image.fromarray(o),'kubejs/assets/easy_npc/textures/gui/dialog/'+n.split('/')[-1])
+# ramka minimapy (Xaero): szara rama -> zloto na ciemnym fiolecie; biale czesci zostaja, bo mod je barwi
+for _f in _gl.glob('/home/claude/srv/mods/xaerominimap*.jar'):
+    a=np.array(Image.open(_io.BytesIO(_zf.ZipFile(_f).read('assets/xaerobetterpvp/gui/minimap_frame.png'))).convert('RGBA')); l=a[...,:3].max(2); r=(a[...,3]>200)&(a[...,:3].min(2)<200)
+    for lo,hi,k in((0,25,CI),(25,60,ZC),(60,105,ZL),(105,200,ZJ)): a[r&(l>=lo)&(l<hi),:3]=k
+    zap(Image.fromarray(a),'kubejs/assets/xaerobetterpvp/textures/../gui/minimap_frame.png'.replace('textures/../',''))
 def pole(ks,ob):
     im=Image.new('RGBA',(26,26)); d=ImageDraw.Draw(im); w=mix(FIO,ZL,.38) if ob else FIO; k=ZJ if ob else mix(LILA,(255,255,255),.18)
     pt={'task':[(3,1),(22,1),(24,3),(24,22),(22,24),(3,24),(1,22),(1,3)],'goal':[(9,0),(16,0),(25,9),(25,16),(16,25),(9,25),(0,16),(0,9)],'challenge':[(12,0),(13,0),(17,3),(22,3),(22,8),(25,12),(25,13),(22,17),(22,22),(17,22),(13,25),(12,25),(8,22),(3,22),(3,17),(0,13),(0,12),(3,8),(3,3),(8,3)]}[ks]

@@ -172,3 +172,8 @@ key_key.legendary_monsters.mossy_chestplate_ability:key.keyboard.r
 key_key.legendary_monsters.roar_ability:key.keyboard.r
 key_key.legendary_monsters.helmet_ability:key.keyboard.c
 key_key.entityculling.toggle:key.keyboard.unknown
+
+key_key.ftbultimine:key.keyboard.grave.accent
+key_key.manianownia.karta:key.keyboard.p
+key_key.manianownia.paski_moby:key.keyboard.f6
+key_key.manianownia.paski_gracze:key.keyboard.f7

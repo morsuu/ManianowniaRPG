@@ -31,3 +31,11 @@
 - `tlumacz_reszte.py <katalog modów>`: ręczne napisy z `dane/tlumaczenia/*.txt` + składane nazwy mebli i dachów -> kubejs/assets/manianownia_pl. Pilnuje kluczy i znaczników (%s, {x}). Celowo pominięte: ustawienia modów, jaja spawnujące, podpisy dźwięków.
 - `postacie.py`: presety Easy NPC (Bogusz, Dobrawa, Mira). Presety MUSZĄ leżeć w `data/<ns>/easy_npc/preset/`. Easy NPC sprawdza tylko, że gracz MA tag, więc etapy rozmów liczy `oboz.js` (`etap_*`, dane w `a_dane_postaci.js`).
 - `oboz.js`: obóz stawia się sam przy pierwszym wejściu gracza, do 56 kratek od startu, na płaskim i niezabudowanym terenie. `/oboz` podaje miejsce, `/rpg oboz` (OP) stawia go tam, gdzie stoisz.
+
+## 0.8.0: lista 14 punktów
+- `narzedzia/ui/`: własny mod kliencki (Java, `zbuduj.sh <libraries klienta>` -> mods/manianownia-ui-1.0.0.jar): paski HP (F6/F7), karta postaci (P). Dane z serwera: `wyslijKarte` w `a_tytuly.js` -> `client_scripts/karta.js` -> `Dane.ustaw`. Jar jest też na serwerze (klasa `Pamiec` dla dziennika lagów).
+- Płatności: `a_monety.js`, `zaplac(gracz, miedziaki)` bierze z portfela, potem z ekwipunku. Portfele zbierają monety od najtańszego (config lightmanscurrency-server.txt), dlatego sklep to teraz okno /sklep, a nie questy.
+- `elity.js`: 6% potworów (9% poza światem), z tego 8% prastarych. Nazwa zaczyna się od ★ i po tym poznaje je mod UI.
+- `logi.js`: kubejs/logi/lagi.json (ZACIECIE > 2 s, LAG < 15 TPS przez minutę, PAD po nieczystym zamknięciu), `/rpg lagi`.
+- Rhino: w funkcjach wołanych wiele razy `let`, nie `const`. `java.lang.Runtime` i `getGameTime()` są niedostępne (`level.time`).
+- Na NeoForge nie ma pluginów Bukkit, więc komendy i ekonomia muszą być w paczce.
