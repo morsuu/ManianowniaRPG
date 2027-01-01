@@ -80,3 +80,7 @@
 ## 0.9.8: ladne osiagniecia na Discordzie
 - `server_scripts/osiagniecia.js`: karta (EMBED) z glowa gracza; nazwe po polsku podaje gra gracza (kanal `manianownia_os`), po 3 s bez odpowiedzi idzie angielska. Subskrypcja kanalu: `osiagniecie` (zamiast `player_advancement`).
 - Na serwerze dwa bloki [[Channels.Channel]] z tym samym id: czat = WEBHOOK, reszta = EMBED.
+
+## 0.9.9: naprawa ekonomii
+- Lightman's Currency samo dorzucalo monety: zombie sr. 20 miedz., enderman 230, skrzynia z lochu 1300, bastion 80 000. Lup z mobow wylaczony (`loot.entities.enabled=false`), skrzynie tylko T1 (sr. 16) i T2 (sr. 110). Zwykly potwor: 25% na 1-2 miedziaki (elity.js).
+- Skrzynie Lootr sa osobne dla kazdego gracza, wiec kazda moneta w skrzyni liczy sie razy liczba graczy.

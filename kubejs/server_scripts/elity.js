@@ -29,10 +29,10 @@ EntityEvents.spawned(e => {
 EntityEvents.death(e => {
   let x = e.entity
   if (x.level.isClientSide()) return
-  let id = x.persistentData.getString('elita')
-  if (!id) return
-  let p = e.source.actual && e.source.actual.isPlayer() ? e.source.actual : null
+  let id = x.persistentData.getString('elita'), p = e.source.actual && e.source.actual.isPlayer() ? e.source.actual : null
   if (!p) return
+  // zwykly potwor: co czwarty daje 1-2 miedziaki (lup monet z moda wylaczony, bo zombie dawal srednio 31)
+  if (!id) { if (x instanceof $Enemy && !BOSSOWIE_DANE[String(x.type)] && Math.random() < 0.25 * (1 + SZCZ_MONETY * szczescie(p))) x.block.popItem(Item.of('lightmanscurrency:coin_copper', Math.random() < 0.5 ? 1 : 2)); return }
   let d = dane(p.server, p.uuid.toString()), pr = id === 'prastary', n = Math.max(1, Math.round((pr ? 3 : 4 + Math.floor(Math.random() * 5)) * (1 + SZCZ_MONETY * szczescie(p))))
   d.putInt('elity', d.getInt('elity') + 1)
   x.block.popItem(Item.of(pr ? 'lightmanscurrency:coin_iron' : 'lightmanscurrency:coin_copper', n))

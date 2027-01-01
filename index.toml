@@ -154,7 +154,7 @@ hash = "8571628deb6636b8d667d18c7ecab260babc4b1d054e120e3f1a5b5d9e18fa70"
 
 [[files]]
 file = "config/lightmanscurrency-common.txt"
-hash = "363a73336bc5fbcef219991837b30d3765b079db5307ec4fb34cf67293c9d439"
+hash = "ed689544a9548b267c8b386251fc2c9c4d76e408e3605ae71244324b1438e0fa"
 
 [[files]]
 file = "config/lightmanscurrency-server.txt"
@@ -1802,7 +1802,7 @@ hash = "a707d2253f806280939939c23329ddb71abf30d78032e693de24989cca5de52f"
 
 [[files]]
 file = "kubejs/server_scripts/elity.js"
-hash = "08b1fc398f17acb610abfab9ed5f2cab4aac532aa6004155965ce2727b4556dc"
+hash = "8e55fc7138497fe3bad9dc83253e448e21631efa2a5c27a74d294ebe93568c78"
 
 [[files]]
 file = "kubejs/server_scripts/klasy.js"
