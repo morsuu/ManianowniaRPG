@@ -76,3 +76,7 @@
 ## 0.9.7: czat gra <-> Discord
 - mc2discord (side = "server" w lock.json, gracze go nie pobieraja). Ustawienia z tokenem istnieja TYLKO na serwerze w config/mc2discord.toml, NIGDY w repo (publiczne).
 - broadcast_commands bez tellraw, bo skrypty wysylaja nim prywatne komunikaty.
+
+## 0.9.8: ladne osiagniecia na Discordzie
+- `server_scripts/osiagniecia.js`: karta (EMBED) z glowa gracza; nazwe po polsku podaje gra gracza (kanal `manianownia_os`), po 3 s bez odpowiedzi idzie angielska. Subskrypcja kanalu: `osiagniecie` (zamiast `player_advancement`).
+- Na serwerze dwa bloki [[Channels.Channel]] z tym samym id: czat = WEBHOOK, reszta = EMBED.

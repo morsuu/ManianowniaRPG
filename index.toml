@@ -1662,7 +1662,7 @@ hash = "859491aaa4bc265bb4528cbf3d315f02575d9c32573b485eac916fe38c27d64a"
 
 [[files]]
 file = "kubejs/client_scripts/karta.js"
-hash = "6ebb637d8d113ff19088e65cd820502e57218ae3764607819874c690e136130b"
+hash = "9108e5a4137fe4d10966d8407b95b702ecf7735e680d64cd74656cc5c92badbb"
 
 [[files]]
 file = "kubejs/client_scripts/ukryj.js"
@@ -1823,6 +1823,10 @@ hash = "502ec0018ff9becc97faed38734b00763d2f6d1a87e7cf57c4177be0ddcc8feb"
 [[files]]
 file = "kubejs/server_scripts/okna.js"
 hash = "a78e30b8b6879643db56206bd18ade1d6036a976747472bddf7c3f7628058565"
+
+[[files]]
+file = "kubejs/server_scripts/osiagniecia.js"
+hash = "d1e2d8b7e94e550e254d17e524a47ac6938625e12c08333e57bbf2970f9fd3e6"
 
 [[files]]
 file = "kubejs/server_scripts/podroze.js"
